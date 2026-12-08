@@ -36,7 +36,7 @@
     "turn_brake"
   ],
   "runs_per_scenario": 50,
-  "completed_episodes": 250,
+  "completed_episodes": 286,
   "pid": 36923,
   "created_at_utc": "2026-12-08T08:20:19.944027+00:00",
   "source_sha256": {
@@ -12327,12 +12327,1776 @@
       "time_scale": 1.1811173366408183,
       "delay_s": 0.7496244968987561,
       "brake_scale": 0.9982877678647537,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.4001008004721197
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.07805846921736137,
+          "max": 0.07806423006864799
+        },
+        "body_pitch_rad": {
+          "min": -0.031607852954379935,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.010307957222901351,
+          "max": 0.009352229360390847
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.14841002445236737,
+          "max": 0.15297430143435534
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.018972944969496447,
+          "max": 12.493108723835862
+        },
+        "v_lateral_m_s": {
+          "min": -0.12969218392405135,
+          "max": 0.13436581172600257
+        }
+      }
+    },
+    {
+      "file": "252_turn_brake_020.csv",
+      "scenario": "turn_brake",
+      "description": "Enter a turn, then progressively brake",
+      "variant": 20,
+      "throttle_scale": 1.223147008778914,
+      "steering_scale": 1.1816162315314052,
+      "time_scale": 1.1981121997031876,
+      "delay_s": 0.6950097150508254,
+      "brake_scale": 1.0150022298932042,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5137217436871439
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.4567510034519419
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.11816162315314052
+        },
+        "body_pitch_rad": {
+          "min": -0.03905027363219976,
+          "max": 0.04572821681754533
+        },
+        "body_roll_rad": {
+          "min": -0.0057306777318800114,
+          "max": 0.016113854462780203
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.0122721203510942,
+          "max": 0.2533119991183826
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.3045861267432972,
+          "max": 11.104063199514869
+        },
+        "v_lateral_m_s": {
+          "min": -0.040665299104259124,
+          "max": 0.21637265004467665
+        }
+      }
+    },
+    {
+      "file": "253_accelerate_coast_021.csv",
+      "scenario": "accelerate_coast",
+      "description": "Straight acceleration followed by coasting",
+      "variant": 21,
+      "throttle_scale": 0.9008550127036343,
+      "steering_scale": 0.8608677945144192,
+      "time_scale": 1.0852240619206825,
+      "delay_s": 0.1557447965932628,
+      "brake_scale": 0.7062570520504698,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.3783591053355264
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.030069951923663043,
+          "max": 0.0052860720538286015
+        },
+        "body_roll_rad": {
+          "min": -0.004037260563882168,
+          "max": 0.0003938256845058555
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.014786341911203696,
+          "max": 0.00916072190550286
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.008506555574139443,
+          "max": 11.12607238554197
+        },
+        "v_lateral_m_s": {
+          "min": -0.0024623517073195157,
+          "max": 0.006651121992153895
+        }
+      }
+    },
+    {
+      "file": "254_accelerate_brake_021.csv",
+      "scenario": "accelerate_brake",
+      "description": "Straight acceleration followed by braking to a stop",
+      "variant": 21,
+      "throttle_scale": 0.9937048255288171,
+      "steering_scale": 0.5547062488354416,
+      "time_scale": 1.1049635631511328,
+      "delay_s": 0.10907748335109224,
+      "brake_scale": 1.1119729457027854,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.41735602672210315
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.611585120136532
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.03283810366793201,
+          "max": 0.05485446544247794
+        },
+        "body_roll_rad": {
+          "min": -0.004521502533966159,
+          "max": 0.0020375277923954985
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.029050376036273577,
+          "max": 0.028559212646841182
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.3620276914726086,
+          "max": 10.901220877885164
+        },
+        "v_lateral_m_s": {
+          "min": -0.038455701465872634,
+          "max": 0.03321687999373711
+        }
+      }
+    },
+    {
+      "file": "255_left_turn_021.csv",
+      "scenario": "left_turn",
+      "description": "Progressively enter and exit a left turn",
+      "variant": 21,
+      "throttle_scale": 1.3832005697984744,
+      "steering_scale": 0.7508547477314541,
+      "time_scale": 1.161516784623065,
+      "delay_s": 0.5038163265139417,
+      "brake_scale": 0.7340220859788835,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5809442393153592
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.09010256972777449
+        },
+        "body_pitch_rad": {
+          "min": -0.04301060999749942,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.006758347428308556,
+          "max": 0.018049219126748377
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.019333005777261048,
+          "max": 0.235925711156127
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.015059180008846932,
+          "max": 17.817132495141397
+        },
+        "v_lateral_m_s": {
+          "min": -0.017666193052029083,
+          "max": 0.14027676193884242
+        }
+      }
+    },
+    {
+      "file": "256_right_turn_021.csv",
+      "scenario": "right_turn",
+      "description": "Progressively enter and exit a right turn",
+      "variant": 21,
+      "throttle_scale": 1.1124736930163444,
+      "steering_scale": 1.186765752365873,
+      "time_scale": 1.0363399138330882,
+      "delay_s": 0.05432415418298597,
+      "brake_scale": 1.088211439622635,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.46723895106686464
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.14241189028390475,
+          "max": -0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.03619972069937792,
+          "max": 0.005240251835570858
+        },
+        "body_roll_rad": {
+          "min": -0.02720275047234389,
+          "max": 8.505032565488149e-05
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.3355429639504504,
+          "max": 0.005851701042747703
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.006651330313520223,
+          "max": 15.155748421660645
+        },
+        "v_lateral_m_s": {
+          "min": -0.23330900364976556,
+          "max": 0.01065636087221465
+        }
+      }
+    },
+    {
+      "file": "257_slalom_021.csv",
+      "scenario": "slalom",
+      "description": "Smooth alternating steering at moderate speed",
+      "variant": 21,
+      "throttle_scale": 0.687200152791936,
+      "steering_scale": 0.973367916483753,
+      "time_scale": 0.9161052751303939,
+      "delay_s": 0.5120757418566655,
+      "brake_scale": 0.8999162028907135,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.2886240641726131
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.08272593004815668,
+          "max": 0.0827359776227963
+        },
+        "body_pitch_rad": {
+          "min": -0.022995323709425336,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.00803506547035042,
+          "max": 0.007657635128804916
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.13140617995839887,
+          "max": 0.14748892304769054
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.01542936953945117,
+          "max": 9.455599779730349
+        },
+        "v_lateral_m_s": {
+          "min": -0.1335785773861464,
+          "max": 0.13634892961518064
+        }
+      }
+    },
+    {
+      "file": "258_lane_change_021.csv",
+      "scenario": "lane_change",
+      "description": "One left-right steering manoeuvre",
+      "variant": 21,
+      "throttle_scale": 1.0558464501516678,
+      "steering_scale": 0.6846490037829057,
+      "time_scale": 1.123321777473458,
+      "delay_s": 0.11393755932802796,
+      "brake_scale": 0.9550301965916881,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.44345550906370046
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.06846172804458132,
+          "max": 0.0684622124140045
+        },
+        "body_pitch_rad": {
+          "min": -0.03460430002501148,
+          "max": 0.005277990009348478
+        },
+        "body_roll_rad": {
+          "min": -0.010615643335649958,
+          "max": 0.006903780235625161
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.15000235733862669,
+          "max": 0.12440403824462452
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.00793728600609279,
+          "max": 14.417190406357786
+        },
+        "v_lateral_m_s": {
+          "min": -0.11212251933104017,
+          "max": 0.11382098722652396
+        }
+      }
+    },
+    {
+      "file": "259_lane_change_right_021.csv",
+      "scenario": "lane_change_right",
+      "description": "One right-left steering manoeuvre",
+      "variant": 21,
+      "throttle_scale": 1.220091734924381,
+      "steering_scale": 1.209161513199887,
+      "time_scale": 0.8531740096466519,
+      "delay_s": 0.29554464102253064,
+      "brake_scale": 0.6669027893282554,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.51243852866824
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.12091442596294702,
+          "max": 0.12091614691069348
+        },
+        "body_pitch_rad": {
+          "min": -0.038979636759685445,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.023874702755794047,
+          "max": 0.02814822625850251
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.29257321282104304,
+          "max": 0.3238623993531546
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.01133931866817966,
+          "max": 17.00929527706821
+        },
+        "v_lateral_m_s": {
+          "min": -0.16177606277751144,
+          "max": 0.10423841348180607
+        }
+      }
+    },
+    {
+      "file": "260_throttle_steps_021.csv",
+      "scenario": "throttle_steps",
+      "description": "Changing accelerator levels with smooth transitions",
+      "variant": 21,
+      "throttle_scale": 0.9896161162008794,
+      "steering_scale": 1.1288350255485797,
+      "time_scale": 1.2244529813853604,
+      "delay_s": 0.531799821470388,
+      "brake_scale": 0.7735811299648612,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5146003804244573
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.039036000003611966,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.0056622073058695795,
+          "max": 9.53881413192696e-05
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.016792699593816802,
+          "max": 0.01089290256610096
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.01599510862716226,
+          "max": 17.330939138601053
+        },
+        "v_lateral_m_s": {
+          "min": -0.0037420593473123354,
+          "max": 0.0121914985126815
+        }
+      }
+    },
+    {
+      "file": "261_throttle_pulses_021.csv",
+      "scenario": "throttle_pulses",
+      "description": "Repeated acceleration and coasting intervals",
+      "variant": 21,
+      "throttle_scale": 1.180754048603315,
+      "steering_scale": 0.8956281166792521,
+      "time_scale": 0.9390928830316619,
+      "delay_s": 0.8179989235470327,
+      "brake_scale": 0.6165189632477873,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5903770243016575
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.04354454037132106,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.006734377675849561,
+          "max": 0.00044648422540036176
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.017086746247765336,
+          "max": 0.008019968891170117
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.020136803196924024,
+          "max": 19.544542793281646
+        },
+        "v_lateral_m_s": {
+          "min": -0.004366531518091933,
+          "max": 0.01810354023759681
+        }
+      }
+    },
+    {
+      "file": "262_brake_pulses_021.csv",
+      "scenario": "brake_pulses",
+      "description": "Repeated braking and re-acceleration",
+      "variant": 21,
+      "throttle_scale": 1.0236755326953735,
+      "steering_scale": 1.1365737562153426,
+      "time_scale": 1.0702763282671344,
+      "delay_s": 0.07128284266882357,
+      "brake_scale": 0.7787990485761757,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.42994372373205686
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.42833947671689665
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.0337367690922714,
+          "max": 0.043463228795950874
+        },
+        "body_roll_rad": {
+          "min": -0.004707197533625741,
+          "max": 0.0007935526012427528
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.016184321832134897,
+          "max": 0.013005798526817675
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.006788812890376552,
+          "max": 10.418180532937814
+        },
+        "v_lateral_m_s": {
+          "min": -0.005062579648004096,
+          "max": 0.008567578749841074
+        }
+      }
+    },
+    {
+      "file": "263_steering_sweep_021.csv",
+      "scenario": "steering_sweep",
+      "description": "Steering oscillations with increasing frequency",
+      "variant": 21,
+      "throttle_scale": 0.7135555170835385,
+      "steering_scale": 1.0490800320328768,
+      "time_scale": 1.1401254686288405,
+      "delay_s": 0.06303030600112414,
+      "brake_scale": 0.8829350631100106,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.2996933171750861
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.08917087903942245,
+          "max": 0.08917178472146813
+        },
+        "body_pitch_rad": {
+          "min": -0.022719625680895656,
+          "max": 0.005240815713417374
+        },
+        "body_roll_rad": {
+          "min": -0.008472854370535923,
+          "max": 0.0076583074465532055
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.14010624390406537,
+          "max": 0.14766050136346093
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.006949617526099184,
+          "max": 9.620893491400883
+        },
+        "v_lateral_m_s": {
+          "min": -0.14104928565476196,
+          "max": 0.14181290868277002
+        }
+      }
+    },
+    {
+      "file": "264_turn_brake_021.csv",
+      "scenario": "turn_brake",
+      "description": "Enter a turn, then progressively brake",
+      "variant": 21,
+      "throttle_scale": 1.4325537858801405,
+      "steering_scale": 0.6333917055613585,
+      "time_scale": 1.1903523688016342,
+      "delay_s": 0.5447618967914787,
+      "brake_scale": 0.7047727858538473,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.601672590069659
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.3171477536342313
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.06333917055613585
+        },
+        "body_pitch_rad": {
+          "min": -0.042278207759778676,
+          "max": 0.03597980105647796
+        },
+        "body_roll_rad": {
+          "min": -0.006769750507733257,
+          "max": 0.008937405714280654
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.042293905421560085,
+          "max": 0.13533943293497755
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.22800918736007844,
+          "max": 11.25698706767149
+        },
+        "v_lateral_m_s": {
+          "min": -0.014362471026574852,
+          "max": 0.11061936074985293
+        }
+      }
+    },
+    {
+      "file": "265_accelerate_coast_022.csv",
+      "scenario": "accelerate_coast",
+      "description": "Straight acceleration followed by coasting",
+      "variant": 22,
+      "throttle_scale": 1.0652305165223817,
+      "steering_scale": 1.0266526065142938,
+      "time_scale": 1.0382081383401298,
+      "delay_s": 0.19682584632367606,
+      "brake_scale": 0.9525676234676879,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.44739681693940025
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.034845762827348185,
+          "max": 0.005292626520736067
+        },
+        "body_roll_rad": {
+          "min": -0.00492784613311748,
+          "max": 0.00043350230931852234
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.015016678291693402,
+          "max": 0.00824133962731166
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.009300143718049974,
+          "max": 13.101309339412634
+        },
+        "v_lateral_m_s": {
+          "min": -0.0026488558845537517,
+          "max": 0.0091147942127924
+        }
+      }
+    },
+    {
+      "file": "266_accelerate_brake_022.csv",
+      "scenario": "accelerate_brake",
+      "description": "Straight acceleration followed by braking to a stop",
+      "variant": 22,
+      "throttle_scale": 0.703719024607026,
+      "steering_scale": 0.6802200649364017,
+      "time_scale": 1.0080163957238444,
+      "delay_s": 0.9267894447680708,
+      "brake_scale": 1.1201930646479665,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.2955619903349509
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.6161061855563816
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.023701897429204356,
+          "max": 0.054295452357277396
+        },
+        "body_roll_rad": {
+          "min": -0.0030010050293256987,
+          "max": 0.0010706543406615104
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.012341752404368612,
+          "max": 0.018669188322972298
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.3575180962171642,
+          "max": 8.728739665657333
+        },
+        "v_lateral_m_s": {
+          "min": -0.020177399367435133,
+          "max": 0.006849799732193845
+        }
+      }
+    },
+    {
+      "file": "267_left_turn_022.csv",
+      "scenario": "left_turn",
+      "description": "Progressively enter and exit a left turn",
+      "variant": 22,
+      "throttle_scale": 1.2126394101455888,
+      "steering_scale": 1.293681485751923,
+      "time_scale": 1.1505460177268154,
+      "delay_s": 0.4973430125691046,
+      "brake_scale": 0.9055894792246487,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5093085522611474
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.15524177829023075
+        },
+        "body_pitch_rad": {
+          "min": -0.03877715150431557,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.005542234971061011,
+          "max": 0.027458427340995725
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.01106635735811663,
+          "max": 0.3658359737793638
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.014583761677720828,
+          "max": 15.729551019361532
+        },
+        "v_lateral_m_s": {
+          "min": -0.013129168682192367,
+          "max": 0.2514040081410742
+        }
+      }
+    },
+    {
+      "file": "268_right_turn_022.csv",
+      "scenario": "right_turn",
+      "description": "Progressively enter and exit a right turn",
+      "variant": 22,
+      "throttle_scale": 0.9826580421966911,
+      "steering_scale": 0.7368295244410991,
+      "time_scale": 1.0402396749005256,
+      "delay_s": 0.46194381011521046,
+      "brake_scale": 0.6066719398187751,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.4127163777226102
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.08841954293293189,
+          "max": -0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.03251537073480555,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.014139215054314298,
+          "max": 9.53881413192696e-05
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.2002358975823724,
+          "max": 0.008638985340325783
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.01445481669282815,
+          "max": 13.398997628175863
+        },
+        "v_lateral_m_s": {
+          "min": -0.1502093433310594,
+          "max": 0.008078265079738604
+        }
+      }
+    },
+    {
+      "file": "269_slalom_022.csv",
+      "scenario": "slalom",
+      "description": "Smooth alternating steering at moderate speed",
+      "variant": 22,
+      "throttle_scale": 1.2760716286847165,
+      "steering_scale": 0.7737456497691957,
+      "time_scale": 0.8080598339125875,
+      "delay_s": 0.36707798693585925,
+      "brake_scale": 0.8093617709604369,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5359500840475809
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.06576752822335255,
+          "max": 0.06576709486968843
+        },
+        "body_pitch_rad": {
+          "min": -0.040364063583099394,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.017909129036241377,
+          "max": 0.013697202502806717
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.18976340243891104,
+          "max": 0.17601332713509937
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.012544743935349139,
+          "max": 17.9460633645736
+        },
+        "v_lateral_m_s": {
+          "min": -0.0834977878930095,
+          "max": 0.08948725463786977
+        }
+      }
+    },
+    {
+      "file": "270_lane_change_022.csv",
+      "scenario": "lane_change",
+      "description": "One left-right steering manoeuvre",
+      "variant": 22,
+      "throttle_scale": 0.7975825381086435,
+      "steering_scale": 0.8171227819084139,
+      "time_scale": 0.8370471970737482,
+      "delay_s": 0.7645613562015522,
+      "brake_scale": 0.6324115902821408,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.33498466600563026
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.08170852282666133,
+          "max": 0.08171197851204756
+        },
+        "body_pitch_rad": {
+          "min": -0.026754359063828868,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.011139646720386366,
+          "max": 0.007850833766104539
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.16943615302284562,
+          "max": 0.14226691021850804
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.019325093994365494,
+          "max": 11.347423821691276
+        },
+        "v_lateral_m_s": {
+          "min": -0.14055311550829172,
+          "max": 0.137486024439012
+        }
+      }
+    },
+    {
+      "file": "271_lane_change_right_022.csv",
+      "scenario": "lane_change_right",
+      "description": "One right-left steering manoeuvre",
+      "variant": 22,
+      "throttle_scale": 0.8178542965559064,
+      "steering_scale": 0.986944100487233,
+      "time_scale": 0.8418079736589202,
+      "delay_s": 0.36480593332389877,
+      "brake_scale": 0.6081068861461028,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.34349880455348064
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.0986927374781831,
+          "max": 0.0986944050147093
+        },
+        "body_pitch_rad": {
+          "min": -0.02739786773545155,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.011292635852426635,
+          "max": 0.012292450994348707
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.19153571191236984,
+          "max": 0.20845019912760854
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.012317198780098073,
+          "max": 11.872691388884407
+        },
+        "v_lateral_m_s": {
+          "min": -0.1644954062383547,
+          "max": 0.16457920114373126
+        }
+      }
+    },
+    {
+      "file": "272_throttle_steps_022.csv",
+      "scenario": "throttle_steps",
+      "description": "Changing accelerator levels with smooth transitions",
+      "variant": 22,
+      "throttle_scale": 1.0294800135369169,
+      "steering_scale": 1.2316270589777,
+      "time_scale": 1.1077014519585608,
+      "delay_s": 0.240022562652345,
+      "brake_scale": 0.6133336300011303,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5353296070391967
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.040285715084944725,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.0058579083235309574,
+          "max": 9.549898231466856e-05
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.013492406563203791,
+          "max": 0.009660781496071686
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.011786073634307153,
+          "max": 18.063281279253143
+        },
+        "v_lateral_m_s": {
+          "min": -0.004472738958525815,
+          "max": 0.012227453652617149
+        }
+      }
+    },
+    {
+      "file": "273_throttle_pulses_022.csv",
+      "scenario": "throttle_pulses",
+      "description": "Repeated acceleration and coasting intervals",
+      "variant": 22,
+      "throttle_scale": 1.0909384691317068,
+      "steering_scale": 0.6937065044228288,
+      "time_scale": 1.2286830701516664,
+      "delay_s": 0.8850797990947619,
+      "brake_scale": 1.1175451668376775,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5454692345658534
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.04085022588128376,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.006162514299519807,
+          "max": 0.0009822928428492865
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.021670378060137347,
+          "max": 0.009399101050677351
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.0204560955400219,
+          "max": 16.5289597347786
+        },
+        "v_lateral_m_s": {
+          "min": -0.004104270093717964,
+          "max": 0.012328210843444801
+        }
+      }
+    },
+    {
+      "file": "274_brake_pulses_022.csv",
+      "scenario": "brake_pulses",
+      "description": "Repeated braking and re-acceleration",
+      "variant": 22,
+      "throttle_scale": 1.2036309187687855,
+      "steering_scale": 0.8832083222944377,
+      "time_scale": 1.0198319343732098,
+      "delay_s": 0.13953997607105484,
+      "brake_scale": 0.6169128377460223,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5055249858828899
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.33930206076031233
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.03855827422626265,
+          "max": 0.03680770081954899
+        },
+        "body_roll_rad": {
+          "min": -0.0055568183593956285,
+          "max": 0.0004716119388906868
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.015400652832871915,
+          "max": 0.012744030322498316
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.008231672040232221,
+          "max": 12.222364855439691
+        },
+        "v_lateral_m_s": {
+          "min": -0.004347606917642719,
+          "max": 0.011395197408539443
+        }
+      }
+    },
+    {
+      "file": "275_steering_sweep_022.csv",
+      "scenario": "steering_sweep",
+      "description": "Steering oscillations with increasing frequency",
+      "variant": 22,
+      "throttle_scale": 0.7409821207776052,
+      "steering_scale": 0.9880979180643245,
+      "time_scale": 0.9357498675993106,
+      "delay_s": 0.8146034324923861,
+      "brake_scale": 0.7825952300409417,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.3112124907265942
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.08398832074096284,
+          "max": 0.08398574553074518
+        },
+        "body_pitch_rad": {
+          "min": -0.02490637014265647,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.009238651053188827,
+          "max": 0.008810823574064333
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.14443574781483676,
+          "max": 0.15851232471588209
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.020617326817189568,
+          "max": 10.084691415092335
+        },
+        "v_lateral_m_s": {
+          "min": -0.14052322554414495,
+          "max": 0.1428349641210721
+        }
+      }
+    },
+    {
+      "file": "276_turn_brake_022.csv",
+      "scenario": "turn_brake",
+      "description": "Enter a turn, then progressively brake",
+      "variant": 22,
+      "throttle_scale": 1.3005166549965612,
+      "steering_scale": 0.6161952830831103,
+      "time_scale": 0.9419810302779956,
+      "delay_s": 0.9663504277420016,
+      "brake_scale": 0.7087563812198414,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5462169950985557
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.3189403715489286
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.061619528308311036
+        },
+        "body_pitch_rad": {
+          "min": -0.04096012171549923,
+          "max": 0.035368652979814924
+        },
+        "body_roll_rad": {
+          "min": -0.006186964198746908,
+          "max": 0.012107593250301057
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.018324157932400505,
+          "max": 0.1521031313156056
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.022673333430076735,
+          "max": 13.737867824887566
+        },
+        "v_lateral_m_s": {
+          "min": -0.0019264993911507705,
+          "max": 0.11474495501858631
+        }
+      }
+    },
+    {
+      "file": "277_accelerate_coast_023.csv",
+      "scenario": "accelerate_coast",
+      "description": "Straight acceleration followed by coasting",
+      "variant": 23,
+      "throttle_scale": 0.6203173483261197,
+      "steering_scale": 1.2420515592600816,
+      "time_scale": 0.8597268744212727,
+      "delay_s": 0.8295614359680236,
+      "brake_scale": 0.7079322832256236,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.26053328629697026
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.020890919565003382,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.0025780119856597884,
+          "max": 0.00041196877504181607
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.011679318869051812,
+          "max": 0.011005885871667464
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.020945386103372658,
+          "max": 9.644631165197836
+        },
+        "v_lateral_m_s": {
+          "min": -0.001683640410152685,
+          "max": 0.004482486932862176
+        }
+      }
+    },
+    {
+      "file": "278_accelerate_brake_023.csv",
+      "scenario": "accelerate_brake",
+      "description": "Straight acceleration followed by braking to a stop",
+      "variant": 23,
+      "throttle_scale": 1.0467683636203051,
+      "steering_scale": 0.5888363530292013,
+      "time_scale": 1.1056604006274682,
+      "delay_s": 0.3912228378288757,
+      "brake_scale": 1.0044389883992046,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.43964271272052813
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.5524414436195626
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.03436101837047606,
+          "max": 0.05211253678783997
+        },
+        "body_roll_rad": {
+          "min": -0.0048091308754801875,
+          "max": 0.0010269152903383328
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.01560409806237377,
+          "max": 0.010681185084339134
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.34800007176922654,
+          "max": 11.35525934480596
+        },
+        "v_lateral_m_s": {
+          "min": -0.022992645294710613,
+          "max": 0.011028720122927625
+        }
+      }
+    },
+    {
+      "file": "279_left_turn_023.csv",
+      "scenario": "left_turn",
+      "description": "Progressively enter and exit a left turn",
+      "variant": 23,
+      "throttle_scale": 1.3009084247496534,
+      "steering_scale": 0.98244166859473,
+      "time_scale": 1.2028977556230835,
+      "delay_s": 0.4975749086969926,
+      "brake_scale": 1.0863611141719662,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5463815383948544
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.1178930002313676
+        },
+        "body_pitch_rad": {
+          "min": -0.04098818148601119,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.006194462601998118,
+          "max": 0.021085715150069007
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.021607270953190802,
+          "max": 0.28784878046836243
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.014048793214824629,
+          "max": 16.755250023044116
+        },
+        "v_lateral_m_s": {
+          "min": -0.013413232775162274,
+          "max": 0.1902590078095571
+        }
+      }
+    },
+    {
+      "file": "280_right_turn_023.csv",
+      "scenario": "right_turn",
+      "description": "Progressively enter and exit a right turn",
+      "variant": 23,
+      "throttle_scale": 1.3938844093349783,
+      "steering_scale": 1.0347340584138214,
+      "time_scale": 0.8378843247123963,
+      "delay_s": 0.6527480175660422,
+      "brake_scale": 0.9555887090500631,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5854314519206908
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.12416808700965856,
+          "max": -0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.0432376063848205,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.0398733929852176,
+          "max": 9.53881413192696e-05
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.35464153911413737,
+          "max": 0.004015591865840115
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.017734621508790006,
+          "max": 18.399274701791274
+        },
+        "v_lateral_m_s": {
+          "min": -0.1311623235346632,
+          "max": 0.11819576657153388
+        }
+      }
+    },
+    {
+      "file": "281_slalom_023.csv",
+      "scenario": "slalom",
+      "description": "Smooth alternating steering at moderate speed",
+      "variant": 23,
+      "throttle_scale": 1.2486566588712469,
+      "steering_scale": 1.1902857902485713,
+      "time_scale": 1.2397321583201706,
+      "delay_s": 0.2407367618807753,
+      "brake_scale": 0.9960013980591067,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5244357967259237
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.10117038438677195,
+          "max": 0.10117333392963318
+        },
+        "body_pitch_rad": {
+          "min": -0.03968255113103954,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.01673396147913562,
+          "max": 0.015940650794163402
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.23058719098280844,
+          "max": 0.22885481354182874
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.010991300010215942,
+          "max": 16.403383593612748
+        },
+        "v_lateral_m_s": {
+          "min": -0.16397828179444393,
+          "max": 0.16535568590898658
+        }
+      }
+    },
+    {
+      "file": "282_lane_change_023.csv",
+      "scenario": "lane_change",
+      "description": "One left-right steering manoeuvre",
+      "variant": 23,
+      "throttle_scale": 0.722632716597748,
+      "steering_scale": 0.745711693480646,
+      "time_scale": 1.1056667092674883,
+      "delay_s": 0.33751730282331904,
+      "brake_scale": 0.9925769848998824,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.30350574097105415
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.0745629688159506,
+          "max": 0.07457115752015415
+        },
+        "body_pitch_rad": {
+          "min": -0.023388738412453484,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.0069016021854745755,
+          "max": 0.0034015969709655495
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.10747371296881192,
+          "max": 0.09962818798385872
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.01222994862141581,
+          "max": 9.714400565584471
+        },
+        "v_lateral_m_s": {
+          "min": -0.11736385425866186,
+          "max": 0.10637395101738002
+        }
+      }
+    },
+    {
+      "file": "283_lane_change_right_023.csv",
+      "scenario": "lane_change_right",
+      "description": "One right-left steering manoeuvre",
+      "variant": 23,
+      "throttle_scale": 1.1912133159602996,
+      "steering_scale": 0.7658083157528881,
+      "time_scale": 0.8377738550343733,
+      "delay_s": 0.9015914354314069,
+      "brake_scale": 1.1925743515052707,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5003095927033258
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.07657447729061312,
+          "max": 0.07658026161525092
+        },
+        "body_pitch_rad": {
+          "min": -0.03825821545287368,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.01496816970169417,
+          "max": 0.0164917779392638
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.18717676292544433,
+          "max": 0.20716584940701413
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.02129738534407139,
+          "max": 16.323958663867373
+        },
+        "v_lateral_m_s": {
+          "min": -0.10724240652694546,
+          "max": 0.07149821935814674
+        }
+      }
+    },
+    {
+      "file": "284_throttle_steps_023.csv",
+      "scenario": "throttle_steps",
+      "description": "Changing accelerator levels with smooth transitions",
+      "variant": 23,
+      "throttle_scale": 1.3392911352282095,
+      "steering_scale": 0.8272360323478815,
+      "time_scale": 0.851244424351571,
+      "delay_s": 0.512819886698061,
+      "brake_scale": 0.6425357399718652,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.696431390318669
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.038936343356560627,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.0071523093205798725,
+          "max": 9.53881413192696e-05
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.016002006774457206,
+          "max": 0.009815823324523645
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.01577210194009615,
+          "max": 20.598989308889454
+        },
+        "v_lateral_m_s": {
+          "min": -0.0017155477494143856,
+          "max": 0.02341883155408987
+        }
+      }
+    },
+    {
+      "file": "285_throttle_pulses_023.csv",
+      "scenario": "throttle_pulses",
+      "description": "Repeated acceleration and coasting intervals",
+      "variant": 23,
+      "throttle_scale": 0.5847926216303653,
+      "steering_scale": 1.2220340609144227,
+      "time_scale": 1.104018332988102,
+      "delay_s": 0.22548468850376113,
+      "brake_scale": 0.9675530133231096,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.29239631081518264
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.023224898783941107,
+          "max": 0.005296175227478008
+        },
+        "body_roll_rad": {
+          "min": -0.002973106435200766,
+          "max": 0.0007727079203699816
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.012632046460511016,
+          "max": 0.011675305066952706
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.008998021028505861,
+          "max": 10.387084506301942
+        },
+        "v_lateral_m_s": {
+          "min": -0.006311027753151164,
+          "max": 0.004369608856192491
+        }
+      }
+    },
+    {
+      "file": "286_brake_pulses_023.csv",
+      "scenario": "brake_pulses",
+      "description": "Repeated braking and re-acceleration",
+      "variant": 23,
+      "throttle_scale": 1.148585537470457,
+      "steering_scale": 0.638656876280747,
+      "time_scale": 1.0539963236443226,
+      "delay_s": 0.2784381868049728,
+      "brake_scale": 1.1924735545287515,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.48240592573759195
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.6558604549908134
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.03713559004011536,
+          "max": 0.058668056356016664
+        },
+        "body_roll_rad": {
+          "min": -0.005817807110201592,
+          "max": 0.0016548791921063772
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.01463153070648512,
+          "max": 0.011659540285249176
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.01123780330770365,
+          "max": 11.499627861444669
+        },
+        "v_lateral_m_s": {
+          "min": -0.019399261286901354,
+          "max": 0.01018485637937668
+        }
+      }
+    },
+    {
+      "file": "287_steering_sweep_023.csv",
+      "scenario": "steering_sweep",
+      "description": "Steering oscillations with increasing frequency",
+      "variant": 23,
+      "throttle_scale": 1.1720797225976791,
+      "steering_scale": 0.7029904581416497,
+      "time_scale": 1.0025126183121749,
+      "delay_s": 0.07210592266790172,
+      "brake_scale": 1.095932759296739,
       "status": "running"
     }
   ],
-  "updated_at_utc": "2026-12-08T08:31:17.191192+00:00",
+  "updated_at_utc": "2026-12-08T08:32:55.911096+00:00",
   "github_upload": {
-    "uploaded_episodes": 12,
+    "uploaded_episodes": 20,
     "status": "in_progress"
   }
 }
