@@ -36,7 +36,7 @@
     "turn_brake"
   ],
   "runs_per_scenario": 50,
-  "completed_episodes": 351,
+  "completed_episodes": 353,
   "pid": 36923,
   "created_at_utc": "2026-12-08T08:20:19.944027+00:00",
   "source_sha256": {
@@ -17276,12 +17276,110 @@
       "time_scale": 0.8260117132043179,
       "delay_s": 0.09988888051908318,
       "brake_scale": 1.1786034391276723,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.3696659295931723
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.1501814574115464,
+          "max": -0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.029452193926605592,
+          "max": 0.005265958206960961
+        },
+        "body_roll_rad": {
+          "min": -0.025608347339950165,
+          "max": 9.20819469810894e-05
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.33079996948392976,
+          "max": 0.009025709332264462
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.008252990286497338,
+          "max": 12.726613120948038
+        },
+        "v_lateral_m_s": {
+          "min": -0.25301648630783563,
+          "max": 0.006333076530979334
+        }
+      }
+    },
+    {
+      "file": "353_slalom_029.csv",
+      "scenario": "slalom",
+      "description": "Smooth alternating steering at moderate speed",
+      "variant": 29,
+      "throttle_scale": 1.3278026829281382,
+      "steering_scale": 1.2178364955796486,
+      "time_scale": 0.8370034489892824,
+      "delay_s": 0.17377693403582073,
+      "brake_scale": 1.1351260244701673,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5576771268298181
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": -0.10351099917486817,
+          "max": 0.10351296216357228
+        },
+        "body_pitch_rad": {
+          "min": -0.041690591276682135,
+          "max": 0.005290329607621161
+        },
+        "body_roll_rad": {
+          "min": -0.028509227772430173,
+          "max": 0.029034135239673062
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.29259725829891037,
+          "max": 0.30322657162322125
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.009103974375015006,
+          "max": 18.42519858093437
+        },
+        "v_lateral_m_s": {
+          "min": -0.12543879674009503,
+          "max": 0.1346066100674691
+        }
+      }
+    },
+    {
+      "file": "354_lane_change_029.csv",
+      "scenario": "lane_change",
+      "description": "One left-right steering manoeuvre",
+      "variant": 29,
+      "throttle_scale": 1.1453736498028209,
+      "steering_scale": 0.6129995997667674,
+      "time_scale": 1.2389684379059744,
+      "delay_s": 0.8862054245724107,
+      "brake_scale": 0.650388578516928,
       "status": "running"
     }
   ],
-  "updated_at_utc": "2026-12-08T08:35:53.453448+00:00",
+  "updated_at_utc": "2026-12-08T08:36:04.220552+00:00",
   "github_upload": {
-    "uploaded_episodes": 60,
+    "uploaded_episodes": 68,
     "status": "in_progress"
   }
 }
