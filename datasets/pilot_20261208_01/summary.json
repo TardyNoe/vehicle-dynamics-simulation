@@ -1,0 +1,50 @@
+[
+  {
+    "scenario": "accelerate_coast",
+    "samples": 500,
+    "max_forward_kmh": 45.99,
+    "end_forward_kmh": 39.94,
+    "min_yaw_rate_rad_s": -0.011492675150392434,
+    "max_yaw_rate_rad_s": 0.008144992438423865
+  },
+  {
+    "scenario": "accelerate_brake",
+    "samples": 500,
+    "max_forward_kmh": 42.13,
+    "end_forward_kmh": 0.0,
+    "min_yaw_rate_rad_s": -0.01396983630331034,
+    "max_yaw_rate_rad_s": 0.009154506264204538
+  },
+  {
+    "scenario": "left_turn",
+    "samples": 500,
+    "max_forward_kmh": 50.19,
+    "end_forward_kmh": 50.19,
+    "min_yaw_rate_rad_s": -0.011492675150392434,
+    "max_yaw_rate_rad_s": 0.27745018404807553
+  },
+  {
+    "scenario": "right_turn",
+    "samples": 500,
+    "max_forward_kmh": 50.17,
+    "end_forward_kmh": 50.17,
+    "min_yaw_rate_rad_s": -0.2655799269601422,
+    "max_yaw_rate_rad_s": 0.008144992438423865
+  },
+  {
+    "scenario": "slalom",
+    "samples": 500,
+    "max_forward_kmh": 50.58,
+    "end_forward_kmh": 50.58,
+    "min_yaw_rate_rad_s": -0.17707996185721805,
+    "max_yaw_rate_rad_s": 0.1981717810829383
+  },
+  {
+    "scenario": "lane_change",
+    "samples": 500,
+    "max_forward_kmh": 50.57,
+    "end_forward_kmh": 50.57,
+    "min_yaw_rate_rad_s": -0.21264741072225662,
+    "max_yaw_rate_rad_s": 0.1963846827752664
+  }
+]
