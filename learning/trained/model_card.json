@@ -1,0 +1,27 @@
+{
+  "architecture": "Single-layer, 64-unit state-feedback LSTM with residual derivative output",
+  "parameters": 19781,
+  "sample_hz": 50,
+  "initial_state_only": true,
+  "checkpoint_epoch": 275,
+  "weight_sha256": "d25fd6b3afc1f2c601a982a2501cbe5bbb79f501de401f5c10e6d64d953eb8c8",
+  "train_episodes": 420,
+  "validation_episodes": 84,
+  "test_episodes": 96,
+  "test_metrics": {
+    "ade_m": 0.3582707941532135,
+    "fde_m": 1.0624704360961914,
+    "fde_p95_m": 2.76572322845459,
+    "worst_fde_m": 9.57209587097168,
+    "heading_final_mae_deg": 1.2430644035339355,
+    "state_mae": {
+      "body_roll_rad": 0.0010364779736846685,
+      "body_pitch_rad": 0.0026376664172858,
+      "yaw_rate_body_rad_s": 0.010098793543875217,
+      "v_longitudinal_m_s": 0.18190382421016693,
+      "v_lateral_m_s": 0.010763407684862614
+    }
+  },
+  "kinematic_projection": "Corrected flat-road inversion; matches Pygame viewer.",
+  "limitations": "One car, one surface, rest starts, ten-second horizons; worst test drift 9.57 m."
+}

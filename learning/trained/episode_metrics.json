@@ -1,0 +1,578 @@
+[
+  {
+    "file": "074_accelerate_brake_006.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.14584006369113922,
+    "fde_m": 0.22822879254817963
+  },
+  {
+    "file": "098_accelerate_brake_008.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.26408272981643677,
+    "fde_m": 0.14682844281196594
+  },
+  {
+    "file": "170_accelerate_brake_014.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.10773564130067825,
+    "fde_m": 0.20292635262012482
+  },
+  {
+    "file": "182_accelerate_brake_015.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.19983485341072083,
+    "fde_m": 0.4344726502895355
+  },
+  {
+    "file": "206_accelerate_brake_017.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.30929529666900635,
+    "fde_m": 0.8561088442802429
+  },
+  {
+    "file": "014_accelerate_brake_001.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.154221773147583,
+    "fde_m": 0.35774821043014526
+  },
+  {
+    "file": "086_accelerate_brake_007.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.09646310657262802,
+    "fde_m": 0.22437360882759094
+  },
+  {
+    "file": "482_accelerate_brake_040.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.20674030482769012,
+    "fde_m": 0.23810335993766785
+  },
+  {
+    "file": "469_accelerate_coast_039.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.18830041587352753,
+    "fde_m": 0.3491043448448181
+  },
+  {
+    "file": "481_accelerate_coast_040.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.13584350049495697,
+    "fde_m": 0.27858445048332214
+  },
+  {
+    "file": "217_accelerate_coast_018.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.12866097688674927,
+    "fde_m": 0.2880820333957672
+  },
+  {
+    "file": "421_accelerate_coast_035.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.3632200360298157,
+    "fde_m": 1.7023921012878418
+  },
+  {
+    "file": "061_accelerate_coast_005.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.33009105920791626,
+    "fde_m": 1.622296690940857
+  },
+  {
+    "file": "289_accelerate_coast_024.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.2542436718940735,
+    "fde_m": 0.5501967072486877
+  },
+  {
+    "file": "085_accelerate_coast_007.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 3.5346567630767822,
+    "fde_m": 9.57209587097168
+  },
+  {
+    "file": "409_accelerate_coast_034.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.1407247930765152,
+    "fde_m": 0.4034371078014374
+  },
+  {
+    "file": "310_brake_pulses_025.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.3482196629047394,
+    "fde_m": 1.645587682723999
+  },
+  {
+    "file": "382_brake_pulses_031.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.15975414216518402,
+    "fde_m": 0.3975980579853058
+  },
+  {
+    "file": "502_brake_pulses_041.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.4040044844150543,
+    "fde_m": 1.8495631217956543
+  },
+  {
+    "file": "598_brake_pulses_049.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.20386186242103577,
+    "fde_m": 1.4111796617507935
+  },
+  {
+    "file": "250_brake_pulses_020.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.13044700026512146,
+    "fde_m": 0.12874248623847961
+  },
+  {
+    "file": "550_brake_pulses_045.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.23350310325622559,
+    "fde_m": 0.4699401557445526
+  },
+  {
+    "file": "442_brake_pulses_036.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.14616802334785461,
+    "fde_m": 0.1505882292985916
+  },
+  {
+    "file": "166_brake_pulses_013.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.1789928823709488,
+    "fde_m": 0.9847832322120667
+  },
+  {
+    "file": "534_lane_change_044.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.28395217657089233,
+    "fde_m": 0.0623415969312191
+  },
+  {
+    "file": "138_lane_change_011.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.34099382162094116,
+    "fde_m": 0.8741767406463623
+  },
+  {
+    "file": "390_lane_change_032.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.3153122663497925,
+    "fde_m": 0.330893874168396
+  },
+  {
+    "file": "198_lane_change_016.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.17830565571784973,
+    "fde_m": 0.5089694857597351
+  },
+  {
+    "file": "558_lane_change_046.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.263276606798172,
+    "fde_m": 0.41391268372535706
+  },
+  {
+    "file": "006_lane_change_000.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.2393493354320526,
+    "fde_m": 0.3290570378303528
+  },
+  {
+    "file": "354_lane_change_029.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.195651575922966,
+    "fde_m": 0.7086464762687683
+  },
+  {
+    "file": "126_lane_change_010.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.14655935764312744,
+    "fde_m": 0.33483898639678955
+  },
+  {
+    "file": "259_lane_change_right_021.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.19785389304161072,
+    "fde_m": 0.3813733160495758
+  },
+  {
+    "file": "055_lane_change_right_004.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.1522427648305893,
+    "fde_m": 0.3671634793281555
+  },
+  {
+    "file": "175_lane_change_right_014.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.41442689299583435,
+    "fde_m": 1.3150080442428589
+  },
+  {
+    "file": "187_lane_change_right_015.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.1377202719449997,
+    "fde_m": 0.20921769738197327
+  },
+  {
+    "file": "091_lane_change_right_007.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.27987685799598694,
+    "fde_m": 1.3278907537460327
+  },
+  {
+    "file": "595_lane_change_right_049.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.2871670424938202,
+    "fde_m": 1.2027467489242554
+  },
+  {
+    "file": "403_lane_change_right_033.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.8831712007522583,
+    "fde_m": 2.0232081413269043
+  },
+  {
+    "file": "343_lane_change_right_028.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.0728757232427597,
+    "fde_m": 0.09616278111934662
+  },
+  {
+    "file": "339_left_turn_028.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.8088622093200684,
+    "fde_m": 2.5784108638763428
+  },
+  {
+    "file": "411_left_turn_034.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.20400579273700714,
+    "fde_m": 0.03844207525253296
+  },
+  {
+    "file": "543_left_turn_045.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.4058320224285126,
+    "fde_m": 1.1523739099502563
+  },
+  {
+    "file": "147_left_turn_012.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.3012734353542328,
+    "fde_m": 1.2271562814712524
+  },
+  {
+    "file": "183_left_turn_015.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.252228707075119,
+    "fde_m": 1.1369800567626953
+  },
+  {
+    "file": "075_left_turn_006.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.19679206609725952,
+    "fde_m": 0.2863539159297943
+  },
+  {
+    "file": "255_left_turn_021.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.46807822585105896,
+    "fde_m": 1.5026057958602905
+  },
+  {
+    "file": "555_left_turn_046.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.1718338280916214,
+    "fde_m": 0.4691718816757202
+  },
+  {
+    "file": "400_right_turn_033.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.35706743597984314,
+    "fde_m": 0.9620125889778137
+  },
+  {
+    "file": "388_right_turn_032.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.6036266684532166,
+    "fde_m": 2.7649524211883545
+  },
+  {
+    "file": "364_right_turn_030.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.13467718660831451,
+    "fde_m": 0.46744996309280396
+  },
+  {
+    "file": "448_right_turn_037.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.38110339641571045,
+    "fde_m": 1.5303047895431519
+  },
+  {
+    "file": "592_right_turn_049.csv",
+    "scenario": "right_turn",
+    "ade_m": 1.5063672065734863,
+    "fde_m": 5.532687187194824
+  },
+  {
+    "file": "040_right_turn_003.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.4395274221897125,
+    "fde_m": 1.6493942737579346
+  },
+  {
+    "file": "244_right_turn_020.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.23755475878715515,
+    "fde_m": 0.572364330291748
+  },
+  {
+    "file": "568_right_turn_047.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.3383585512638092,
+    "fde_m": 2.768035888671875
+  },
+  {
+    "file": "221_slalom_018.csv",
+    "scenario": "slalom",
+    "ade_m": 0.18598376214504242,
+    "fde_m": 0.07717650383710861
+  },
+  {
+    "file": "281_slalom_023.csv",
+    "scenario": "slalom",
+    "ade_m": 0.26440098881721497,
+    "fde_m": 0.7576159834861755
+  },
+  {
+    "file": "185_slalom_015.csv",
+    "scenario": "slalom",
+    "ade_m": 0.500856339931488,
+    "fde_m": 1.5618700981140137
+  },
+  {
+    "file": "053_slalom_004.csv",
+    "scenario": "slalom",
+    "ade_m": 0.46799436211586,
+    "fde_m": 0.5810762643814087
+  },
+  {
+    "file": "269_slalom_022.csv",
+    "scenario": "slalom",
+    "ade_m": 0.23568981885910034,
+    "fde_m": 0.728195309638977
+  },
+  {
+    "file": "101_slalom_008.csv",
+    "scenario": "slalom",
+    "ade_m": 0.11864025145769119,
+    "fde_m": 0.45549628138542175
+  },
+  {
+    "file": "197_slalom_016.csv",
+    "scenario": "slalom",
+    "ade_m": 0.31825292110443115,
+    "fde_m": 0.6832743287086487
+  },
+  {
+    "file": "389_slalom_032.csv",
+    "scenario": "slalom",
+    "ade_m": 0.3288201689720154,
+    "fde_m": 0.6259320974349976
+  },
+  {
+    "file": "119_steering_sweep_009.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.2689901292324066,
+    "fde_m": 0.8867765665054321
+  },
+  {
+    "file": "059_steering_sweep_004.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.26491135358810425,
+    "fde_m": 0.28412166237831116
+  },
+  {
+    "file": "095_steering_sweep_007.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.20286129415035248,
+    "fde_m": 0.7949758768081665
+  },
+  {
+    "file": "011_steering_sweep_000.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.25960642099380493,
+    "fde_m": 0.26988884806632996
+  },
+  {
+    "file": "599_steering_sweep_049.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.4296662509441376,
+    "fde_m": 1.5524299144744873
+  },
+  {
+    "file": "335_steering_sweep_027.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.09894554316997528,
+    "fde_m": 0.39711302518844604
+  },
+  {
+    "file": "551_steering_sweep_045.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.13696841895580292,
+    "fde_m": 0.5658068656921387
+  },
+  {
+    "file": "431_steering_sweep_035.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.10404905676841736,
+    "fde_m": 0.6029961705207825
+  },
+  {
+    "file": "237_throttle_pulses_019.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.26561689376831055,
+    "fde_m": 0.8860049247741699
+  },
+  {
+    "file": "273_throttle_pulses_022.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.4952239394187927,
+    "fde_m": 2.1320462226867676
+  },
+  {
+    "file": "357_throttle_pulses_029.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.20449906587600708,
+    "fde_m": 0.6395565867424011
+  },
+  {
+    "file": "153_throttle_pulses_012.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 3.0149829387664795,
+    "fde_m": 7.115660190582275
+  },
+  {
+    "file": "177_throttle_pulses_014.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 2.0670034885406494,
+    "fde_m": 5.938296794891357
+  },
+  {
+    "file": "369_throttle_pulses_030.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.26153936982154846,
+    "fde_m": 0.6307944059371948
+  },
+  {
+    "file": "033_throttle_pulses_002.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 1.0223627090454102,
+    "fde_m": 2.4150125980377197
+  },
+  {
+    "file": "297_throttle_pulses_024.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.15250925719738007,
+    "fde_m": 0.8524032235145569
+  },
+  {
+    "file": "236_throttle_steps_019.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.14723166823387146,
+    "fde_m": 0.5041443109512329
+  },
+  {
+    "file": "092_throttle_steps_007.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.24783705174922943,
+    "fde_m": 1.0861008167266846
+  },
+  {
+    "file": "584_throttle_steps_048.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.3145267367362976,
+    "fde_m": 0.4546901285648346
+  },
+  {
+    "file": "248_throttle_steps_020.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.1226116195321083,
+    "fde_m": 0.21150276064872742
+  },
+  {
+    "file": "476_throttle_steps_039.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.18520279228687286,
+    "fde_m": 0.8182705044746399
+  },
+  {
+    "file": "260_throttle_steps_021.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.14170365035533905,
+    "fde_m": 0.5252511501312256
+  },
+  {
+    "file": "512_throttle_steps_042.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.18740060925483704,
+    "fde_m": 1.0305613279342651
+  },
+  {
+    "file": "056_throttle_steps_004.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.23084388673305511,
+    "fde_m": 0.9160287976264954
+  },
+  {
+    "file": "192_turn_brake_015.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.28527480363845825,
+    "fde_m": 0.8278935551643372
+  },
+  {
+    "file": "036_turn_brake_002.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.20420904457569122,
+    "fde_m": 0.584250271320343
+  },
+  {
+    "file": "024_turn_brake_001.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.11937873810529709,
+    "fde_m": 0.0841594859957695
+  },
+  {
+    "file": "120_turn_brake_009.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.24503134191036224,
+    "fde_m": 0.8454012870788574
+  },
+  {
+    "file": "156_turn_brake_012.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.22979266941547394,
+    "fde_m": 0.993678629398346
+  },
+  {
+    "file": "180_turn_brake_014.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.17590372264385223,
+    "fde_m": 0.501457154750824
+  },
+  {
+    "file": "240_turn_brake_019.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.1709994077682495,
+    "fde_m": 0.9215729236602783
+  },
+  {
+    "file": "528_turn_brake_043.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.1548437923192978,
+    "fde_m": 0.6404144167900085
+  }
+]

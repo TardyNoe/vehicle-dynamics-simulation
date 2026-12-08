@@ -1,0 +1,6 @@
+{
+  "streaming_499_steps_median_s": 0.011844874999951571,
+  "model_parameters": 19781,
+  "inference_dependency": "NumPy only",
+  "future_ground_truth_columns_blank_test": "passed"
+}

@@ -1,0 +1,97 @@
+{
+  "protocol": "Same initial state and commands; no measured-state resets.",
+  "selection": "One median-ranked test episode per family, plus the worst test episode. No weight selection or retraining.",
+  "cases": [
+    {
+      "file": "482_accelerate_brake_040.csv",
+      "scenario": "accelerate_brake",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.20674030482769012,
+      "fde_m": 0.23810335993766785
+    },
+    {
+      "file": "289_accelerate_coast_024.csv",
+      "scenario": "accelerate_coast",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.2542436718940735,
+      "fde_m": 0.5501967072486877
+    },
+    {
+      "file": "166_brake_pulses_013.csv",
+      "scenario": "brake_pulses",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.1789928823709488,
+      "fde_m": 0.9847832322120667
+    },
+    {
+      "file": "558_lane_change_046.csv",
+      "scenario": "lane_change",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.263276606798172,
+      "fde_m": 0.41391268372535706
+    },
+    {
+      "file": "595_lane_change_right_049.csv",
+      "scenario": "lane_change_right",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.2871670424938202,
+      "fde_m": 1.2027467489242554
+    },
+    {
+      "file": "543_left_turn_045.csv",
+      "scenario": "left_turn",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.4058320224285126,
+      "fde_m": 1.1523739099502563
+    },
+    {
+      "file": "040_right_turn_003.csv",
+      "scenario": "right_turn",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.4395274221897125,
+      "fde_m": 1.6493942737579346
+    },
+    {
+      "file": "197_slalom_016.csv",
+      "scenario": "slalom",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.31825292110443115,
+      "fde_m": 0.6832743287086487
+    },
+    {
+      "file": "431_steering_sweep_035.csv",
+      "scenario": "steering_sweep",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.10404905676841736,
+      "fde_m": 0.6029961705207825
+    },
+    {
+      "file": "273_throttle_pulses_022.csv",
+      "scenario": "throttle_pulses",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.4952239394187927,
+      "fde_m": 2.1320462226867676
+    },
+    {
+      "file": "476_throttle_steps_039.csv",
+      "scenario": "throttle_steps",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.18520279228687286,
+      "fde_m": 0.8182705044746399
+    },
+    {
+      "file": "192_turn_brake_015.csv",
+      "scenario": "turn_brake",
+      "selection": "median-ranked within scenario family",
+      "ade_m": 0.28527480363845825,
+      "fde_m": 0.8278935551643372
+    },
+    {
+      "file": "085_accelerate_coast_007.csv",
+      "scenario": "accelerate_coast",
+      "selection": "worst held-out endpoint drift",
+      "ade_m": 3.5346567630767822,
+      "fde_m": 9.57209587097168
+    }
+  ]
+}

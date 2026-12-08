@@ -1,0 +1,211 @@
+{
+  "split": "test",
+  "episodes": 96,
+  "checkpoint_epoch": 275,
+  "model": {
+    "ade_m": 0.3582707941532135,
+    "fde_m": 1.0624704360961914,
+    "fde_p95_m": 2.76572322845459,
+    "worst_fde_m": 9.57209587097168,
+    "heading_final_mae_deg": 1.2430644035339355,
+    "state_mae": {
+      "body_roll_rad": 0.0010364779736846685,
+      "body_pitch_rad": 0.0026376664172858,
+      "yaw_rate_body_rad_s": 0.010098793543875217,
+      "v_longitudinal_m_s": 0.18190382421016693,
+      "v_lateral_m_s": 0.010763407684862614
+    }
+  },
+  "persistence_baseline": {
+    "ade_m": 26.700302124023438,
+    "fde_m": 73.88412475585938,
+    "fde_p95_m": 106.7733383178711,
+    "worst_fde_m": 114.58660125732422,
+    "heading_final_mae_deg": 13.67369556427002,
+    "state_mae": {
+      "body_roll_rad": 0.004002979490906,
+      "body_pitch_rad": 0.016963498666882515,
+      "yaw_rate_body_rad_s": 0.0412609800696373,
+      "v_longitudinal_m_s": 7.523046016693115,
+      "v_lateral_m_s": 0.028826797381043434
+    }
+  },
+  "fde_median_m": 0.6351754665374756,
+  "fde_p90_m": 1.9363856315612793,
+  "fraction_endpoint_under_1m": 0.7083333333333334,
+  "fraction_endpoint_under_2m": 0.8958333333333334,
+  "streaming_max_abs_difference": 4.76837158203125e-06,
+  "causality_test": "passed",
+  "max_abs_roll_pitch_rad": 0.05113402009010315,
+  "protocol": "One measured initial state, then commands only. Compare trajectories obtained by integrating ground-truth and predicted five-state signals with identical flat-road kinematics.",
+  "per_scenario": {
+    "accelerate_brake": {
+      "ade_m": 0.18552671372890472,
+      "fde_m": 0.3360987901687622,
+      "fde_p95_m": 0.7085361480712891,
+      "worst_fde_m": 0.8561088442802429,
+      "heading_final_mae_deg": 1.3787906169891357,
+      "state_mae": {
+        "body_roll_rad": 0.0006176754832267761,
+        "body_pitch_rad": 0.004178158938884735,
+        "yaw_rate_body_rad_s": 0.0066543808206915855,
+        "v_longitudinal_m_s": 0.19298115372657776,
+        "v_lateral_m_s": 0.005431421101093292
+      }
+    },
+    "accelerate_coast": {
+      "ade_m": 0.6344677209854126,
+      "fde_m": 1.8457735776901245,
+      "fde_p95_m": 6.817699432373047,
+      "worst_fde_m": 9.57209587097168,
+      "heading_final_mae_deg": 1.4250452518463135,
+      "state_mae": {
+        "body_roll_rad": 0.0005413971375674009,
+        "body_pitch_rad": 0.0019571157172322273,
+        "yaw_rate_body_rad_s": 0.007166656199842691,
+        "v_longitudinal_m_s": 0.23524555563926697,
+        "v_lateral_m_s": 0.004547897260636091
+      }
+    },
+    "brake_pulses": {
+      "ade_m": 0.2256188988685608,
+      "fde_m": 0.8797478079795837,
+      "fde_p95_m": 1.7781717777252197,
+      "worst_fde_m": 1.8495631217956543,
+      "heading_final_mae_deg": 0.3818506598472595,
+      "state_mae": {
+        "body_roll_rad": 0.0006416276446543634,
+        "body_pitch_rad": 0.004780921619385481,
+        "yaw_rate_body_rad_s": 0.006846066098660231,
+        "v_longitudinal_m_s": 0.20130303502082825,
+        "v_lateral_m_s": 0.004754799883812666
+      }
+    },
+    "lane_change": {
+      "ade_m": 0.24542509019374847,
+      "fde_m": 0.4453546106815338,
+      "fde_p95_m": 0.8162411451339722,
+      "worst_fde_m": 0.8741767406463623,
+      "heading_final_mae_deg": 0.6428155899047852,
+      "state_mae": {
+        "body_roll_rad": 0.000855653895996511,
+        "body_pitch_rad": 0.0017701956676319242,
+        "yaw_rate_body_rad_s": 0.01019098050892353,
+        "v_longitudinal_m_s": 0.14084962010383606,
+        "v_lateral_m_s": 0.010097498074173927
+      }
+    },
+    "lane_change_right": {
+      "ade_m": 0.30316680669784546,
+      "fde_m": 0.8653463125228882,
+      "fde_p95_m": 1.7798470258712769,
+      "worst_fde_m": 2.0232081413269043,
+      "heading_final_mae_deg": 0.5911182165145874,
+      "state_mae": {
+        "body_roll_rad": 0.0014132576761767268,
+        "body_pitch_rad": 0.0019245820585638285,
+        "yaw_rate_body_rad_s": 0.010837974026799202,
+        "v_longitudinal_m_s": 0.1228451058268547,
+        "v_lateral_m_s": 0.013358322903513908
+      }
+    },
+    "left_turn": {
+      "ade_m": 0.35111328959465027,
+      "fde_m": 1.0489368438720703,
+      "fde_p95_m": 2.2018790245056152,
+      "worst_fde_m": 2.5784108638763428,
+      "heading_final_mae_deg": 1.798520565032959,
+      "state_mae": {
+        "body_roll_rad": 0.0011683566262945533,
+        "body_pitch_rad": 0.0021925498731434345,
+        "yaw_rate_body_rad_s": 0.010556372813880444,
+        "v_longitudinal_m_s": 0.1886139214038849,
+        "v_lateral_m_s": 0.016112126410007477
+      }
+    },
+    "right_turn": {
+      "ade_m": 0.49978533387184143,
+      "fde_m": 2.030900239944458,
+      "fde_p95_m": 4.565059185028076,
+      "worst_fde_m": 5.532687187194824,
+      "heading_final_mae_deg": 2.6262481212615967,
+      "state_mae": {
+        "body_roll_rad": 0.00126187177374959,
+        "body_pitch_rad": 0.002213922096416354,
+        "yaw_rate_body_rad_s": 0.012307066470384598,
+        "v_longitudinal_m_s": 0.21734535694122314,
+        "v_lateral_m_s": 0.011896144598722458
+      }
+    },
+    "slalom": {
+      "ade_m": 0.3025798201560974,
+      "fde_m": 0.6838296055793762,
+      "fde_p95_m": 1.280381202697754,
+      "worst_fde_m": 1.5618700981140137,
+      "heading_final_mae_deg": 0.776461660861969,
+      "state_mae": {
+        "body_roll_rad": 0.0019524024100974202,
+        "body_pitch_rad": 0.0024433801881968975,
+        "yaw_rate_body_rad_s": 0.01927807554602623,
+        "v_longitudinal_m_s": 0.1349574476480484,
+        "v_lateral_m_s": 0.020071718841791153
+      }
+    },
+    "steering_sweep": {
+      "ade_m": 0.22074981033802032,
+      "fde_m": 0.6692636013031006,
+      "fde_p95_m": 1.3194512128829956,
+      "worst_fde_m": 1.5524299144744873,
+      "heading_final_mae_deg": 1.5467315912246704,
+      "state_mae": {
+        "body_roll_rad": 0.0012200752971693873,
+        "body_pitch_rad": 0.001544505124911666,
+        "yaw_rate_body_rad_s": 0.01433270052075386,
+        "v_longitudinal_m_s": 0.12448722124099731,
+        "v_lateral_m_s": 0.015342826955020428
+      }
+    },
+    "throttle_pulses": {
+      "ade_m": 0.9354671835899353,
+      "fde_m": 2.5762219429016113,
+      "fde_p95_m": 6.703582763671875,
+      "worst_fde_m": 7.115660190582275,
+      "heading_final_mae_deg": 1.2276071310043335,
+      "state_mae": {
+        "body_roll_rad": 0.0010280066635459661,
+        "body_pitch_rad": 0.00271852919831872,
+        "yaw_rate_body_rad_s": 0.00784103013575077,
+        "v_longitudinal_m_s": 0.30511757731437683,
+        "v_lateral_m_s": 0.006846511270850897
+      }
+    },
+    "throttle_steps": {
+      "ade_m": 0.1971697360277176,
+      "fde_m": 0.6933187246322632,
+      "fde_p95_m": 1.0666619539260864,
+      "worst_fde_m": 1.0861008167266846,
+      "heading_final_mae_deg": 0.921781063079834,
+      "state_mae": {
+        "body_roll_rad": 0.0006919251172803342,
+        "body_pitch_rad": 0.002055297838523984,
+        "yaw_rate_body_rad_s": 0.005672134459018707,
+        "v_longitudinal_m_s": 0.12740489840507507,
+        "v_lateral_m_s": 0.005410624202340841
+      }
+    },
+    "turn_brake": {
+      "ade_m": 0.1981791853904724,
+      "fde_m": 0.6748534440994263,
+      "fde_p95_m": 0.9684416055679321,
+      "worst_fde_m": 0.993678629398346,
+      "heading_final_mae_deg": 1.5998022556304932,
+      "state_mae": {
+        "body_roll_rad": 0.0010454525472596288,
+        "body_pitch_rad": 0.0038730548694729805,
+        "yaw_rate_body_rad_s": 0.009503438137471676,
+        "v_longitudinal_m_s": 0.1916976273059845,
+        "v_lateral_m_s": 0.01529199443757534
+      }
+    }
+  }
+}

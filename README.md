@@ -1,12 +1,14 @@
 # Vehicle dynamics simulation
 
-Two tools for recording and reconstructing vehicle motion:
+Tools for recording, learning and reconstructing vehicle motion:
 
 - **[`simulator/`](simulator/)**: drive a BMW E90 with the keyboard in PyChrono
   and save commands and vehicle states to a CSV at **50 Hz**.
 - **[`viz/`](viz/)**: a lightweight Pygame 3D viewer that reconstructs a car's
   trajectory using only pitch, roll, body yaw rate, and forward/lateral speeds.
   The viewer does not require PyChrono.
+- **[`learning/`](learning/)**: a NumPy LSTM trained on full recursive rollouts,
+  with the selected weights, evaluation results and comparison CSVs included.
 
 ```text
 simulator/
@@ -19,6 +21,12 @@ viz/
   requirements.txt         Pygame dependency
   data/                    Five-column sample CSV
   tests/                   Reconstruction tests
+  compare_lstm.py           Synchronized ground-truth / prediction comparison
+learning/
+  train_numpy.py            LSTM training with cumulative trajectory loss
+  predict_numpy.py          Streaming prediction from the initial state + commands
+  trained/                  Selected checkpoint, metrics, split and plots
+  examples/                 Thirteen held-out ground-truth / prediction pairs
 record_and_replay.py        Record a drive, then open its CSV in the viewer
 ```
 
@@ -72,3 +80,25 @@ python viz/replay_csv_3d.py --check
 
 Tested on macOS Apple Silicon. Viewer: Python 3.13 and Pygame 2.6.1.
 Simulator: Python 3.12 and PyChrono 10.0.0.
+
+## Compare the trained LSTM against ground truth
+
+Install the viewer requirements, then run from the repository root:
+
+```sh
+python -m pip install -r viz/requirements.txt
+python viz/compare_lstm.py --examples learning/examples --autoplay --start-case 0
+```
+
+The green car follows the integrated ground-truth CSV; the orange car follows
+the LSTM prediction. Both share the same coordinates, initial pose and clock.
+The sidebar shows live position error, the state values and a shared XY map.
+Thirteen cases cover all twelve scenario families and the worst held-out run.
+The sequence advances automatically; A toggles autoplay, N/P switches cases,
+Space pauses, and T switches the predicted car between ghost and solid.
+
+The selected model uses only one initial measured state followed by driver
+commands and its own predictions. On 96 held-out ten-second runs, average path
+error is 0.358 m and mean endpoint drift is 1.062 m, with a 2.766 m 95th percentile
+and a 9.572 m worst case. Some cumulative errors remain large.
+See [training, inference and reproduction instructions](learning/README.md).

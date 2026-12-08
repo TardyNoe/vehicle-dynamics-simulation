@@ -78,3 +78,40 @@ tilted velocity projections, invalid input, and independence from recorded
 positions. The included 9.98-second sample's endpoint differs from the original
 logged chassis reference point by about 0.40 m over roughly 71 m of motion.
 That comparison is approximate: the replay integrates COM motion.
+
+## Ground-truth vs LSTM comparison
+
+From the repository root:
+
+```sh
+python viz/compare_lstm.py --examples learning/examples --autoplay --start-case 0
+```
+
+Green is the integrated ground-truth CSV. Orange is the integrated learned
+prediction, drawn as a ghost by default. Both cars share world coordinates and
+the same timeline; there is no artificial visual offset between them. The viewer
+shows live position drift, pitch, roll, yaw rate, forward/lateral speeds, a shared
+top-down map and the complete error curve.
+
+The included comparisons contain one median-ranked held-out run per scenario
+family plus the worst held-out endpoint error. This gives thirteen cases across
+twelve families, rather than only favourable examples. The viewer sorts them
+by final position error, ending with the worst run.
+
+Comparison controls differ slightly from the single-car viewer:
+
+| Key | Action |
+|---|---|
+| A | Toggle automatic case progression |
+| N / P | Next / previous comparison |
+| Space | Pause / resume |
+| R | Restart current comparison |
+| Left / right | Seek by one second |
+| Up / down | Orbit the shared camera |
+| Wheel or +/- | Zoom |
+| T | Predicted car ghost / solid |
+| Escape | Close |
+
+Both sides integrate only the five state signals. Recorded world positions are
+not used in this comparison. The prediction is generated from the initial measured
+state and controls without later measured-state corrections.
