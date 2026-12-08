@@ -36,7 +36,7 @@
     "turn_brake"
   ],
   "runs_per_scenario": 50,
-  "completed_episodes": 347,
+  "completed_episodes": 351,
   "pid": 36923,
   "created_at_utc": "2026-12-08T08:20:19.944027+00:00",
   "source_sha256": {
@@ -17080,12 +17080,208 @@
       "time_scale": 0.8233160966762231,
       "delay_s": 0.5214558576209809,
       "brake_scale": 1.0663302616497663,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.3123172571711488
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.47984861774239485
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.08947155801942779
+        },
+        "body_pitch_rad": {
+          "min": -0.025013718930013275,
+          "max": 0.04896690520018444
+        },
+        "body_roll_rad": {
+          "min": -0.0032151408244663797,
+          "max": 0.009246992713409717
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.011467663498631661,
+          "max": 0.15148541986399125
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.3233995592110117,
+          "max": 9.272097929073169
+        },
+        "v_lateral_m_s": {
+          "min": -0.036452030995967694,
+          "max": 0.150181421819152
+        }
+      }
+    },
+    {
+      "file": "349_accelerate_coast_029.csv",
+      "scenario": "accelerate_coast",
+      "description": "Straight acceleration followed by coasting",
+      "variant": 29,
+      "throttle_scale": 0.9423880040015029,
+      "steering_scale": 1.1765187728112472,
+      "time_scale": 0.8091094235452468,
+      "delay_s": 0.7853424738906003,
+      "brake_scale": 0.6198742254202032,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.3958029616806312
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.031328568703778384,
+          "max": 0.005917594622061208
+        },
+        "body_roll_rad": {
+          "min": -0.004176600397389735,
+          "max": 0.0004268081711831939
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.014345738518236496,
+          "max": 0.008768071913842199
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.0207892680242412,
+          "max": 14.047456566385252
+        },
+        "v_lateral_m_s": {
+          "min": -0.0031079971949149045,
+          "max": 0.00699786061612576
+        }
+      }
+    },
+    {
+      "file": "350_accelerate_brake_029.csv",
+      "scenario": "accelerate_brake",
+      "description": "Straight acceleration followed by braking to a stop",
+      "variant": 29,
+      "throttle_scale": 0.7581881255707028,
+      "steering_scale": 1.1347338042059172,
+      "time_scale": 0.924567417945833,
+      "delay_s": 0.05004400440363399,
+      "brake_scale": 1.0212290152337509,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.31843901273969516
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.561675958378563
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "body_pitch_rad": {
+          "min": -0.025475085568224923,
+          "max": 0.053142435926897984
+        },
+        "body_roll_rad": {
+          "min": -0.003365182801116808,
+          "max": 0.0008542862103092314
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.011591103134685875,
+          "max": 0.009788584857457497
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.3485110649844291,
+          "max": 9.953582259855574
+        },
+        "v_lateral_m_s": {
+          "min": -0.009946644607491196,
+          "max": 0.008513525255080291
+        }
+      }
+    },
+    {
+      "file": "351_left_turn_029.csv",
+      "scenario": "left_turn",
+      "description": "Progressively enter and exit a left turn",
+      "variant": 29,
+      "throttle_scale": 1.4109952891244708,
+      "steering_scale": 0.753437128647416,
+      "time_scale": 0.9057634187609456,
+      "delay_s": 0.5964082803851105,
+      "brake_scale": 0.7725990454397583,
+      "status": "complete",
+      "samples": 500,
+      "first_time_s": 0.0,
+      "last_time_s": 9.98,
+      "ranges": {
+        "throttle": {
+          "min": 0.0,
+          "max": 0.5926180214322777
+        },
+        "brake": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "steering": {
+          "min": 0.0,
+          "max": 0.09041245543768991
+        },
+        "body_pitch_rad": {
+          "min": -0.042347115784492025,
+          "max": 0.005293559708576078
+        },
+        "body_roll_rad": {
+          "min": -0.006884223451420965,
+          "max": 0.023344779740495786
+        },
+        "yaw_rate_body_rad_s": {
+          "min": -0.044466518303780705,
+          "max": 0.2587664027252623
+        },
+        "v_longitudinal_m_s": {
+          "min": -0.0172342008540335,
+          "max": 17.731731525804502
+        },
+        "v_lateral_m_s": {
+          "min": -0.040761144980533424,
+          "max": 0.1320236486966457
+        }
+      }
+    },
+    {
+      "file": "352_right_turn_029.csv",
+      "scenario": "right_turn",
+      "description": "Progressively enter and exit a right turn",
+      "variant": 29,
+      "throttle_scale": 0.8801569752218388,
+      "steering_scale": 1.25151214509622,
+      "time_scale": 0.8260117132043179,
+      "delay_s": 0.09988888051908318,
+      "brake_scale": 1.1786034391276723,
       "status": "running"
     }
   ],
-  "updated_at_utc": "2026-12-08T08:35:41.350110+00:00",
+  "updated_at_utc": "2026-12-08T08:35:53.453448+00:00",
   "github_upload": {
-    "uploaded_episodes": 52,
+    "uploaded_episodes": 60,
     "status": "in_progress"
   }
 }
