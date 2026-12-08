@@ -94,7 +94,11 @@ def main():
     p.add_argument('--start-case',type=int,default=-1,help='Zero-based case index; default is median case.')
     p.add_argument('--snapshot-time',type=float,default=5)
     p.add_argument('--autoplay',action='store_true',help='Advance automatically through the examples.')
+    p.add_argument('--export-frames',type=Path,help='Export one case as deterministic PNG frames, without realtime waits.')
+    p.add_argument('--export-fps',type=int,default=10)
     args=p.parse_args();cases=load_cases(args.examples)
+    if args.export_fps<=0:p.error('--export-fps must be positive.')
+    if args.export_frames:args.export_frames.mkdir(parents=True,exist_ok=False)
     pygame.display.init();pygame.font.init()
     screen=pygame.display.set_mode((1440,860),pygame.RESIZABLE)
     pygame.display.set_caption('Ground truth vs LSTM — synchronized 3D comparison')
@@ -103,10 +107,11 @@ def main():
     clock=pygame.time.Clock();case_index=len(cases)//2 if args.start_case<0 else args.start_case%len(cases)
     t=0.;paused=False;orbit=-.45;distance=11.;ghost=True;running=True;autoplay=args.autoplay
     started=perf_counter();snapshot=args.snapshot
+    exported=0
     print(f'COMPARISON_OPEN: {len(cases)} held-out cases. Green: ground truth; orange: LSTM. N/P switch runs.',flush=True)
     try:
         while running:
-            dt=min(clock.tick(60)/1000,.1)
+            dt=1/args.export_fps if args.export_frames else min(clock.tick(60)/1000,.1)
             if args.duration is not None and perf_counter()-started>=args.duration:break
             case=cases[case_index]
             for event in pygame.event.get():
@@ -128,7 +133,10 @@ def main():
                     elif key==pygame.K_MINUS:distance=min(35,distance+1)
                 elif event.type==pygame.MOUSEWHEEL:distance=min(35,max(6,distance-event.y))
             case=cases[case_index];end=case['times'][-1]
-            if not paused:
+            if args.export_frames:
+                if exported>math.ceil((end+1.2)*args.export_fps):break
+                t=min(exported/args.export_fps,end)
+            elif not paused:
                 t+=dt
                 if t>=end+1.5:
                     t=0.
@@ -187,12 +195,20 @@ def main():
             screen.blit(small.render(f'0 to {ymax:.2f} m',True,(150,176,195)),(sx+8,gy+6))
             pygame.draw.rect(screen,(10,18,28),(0,h-80,w,80))
             status='PAUSED' if paused else ('AUTO' if autoplay else 'PLAYING')
-            screen.blit(font.render(f'{status}   SPACE pause   N/P next/previous   R restart   LEFT/RIGHT seek',True,(232,241,247)),(20,h-65))
-            screen.blit(small.render('A autoplay   UP/DOWN orbit   Wheel +/- zoom   T ghost/solid   ESC close | Same five-state integration.',True,(159,184,203)),(20,h-33))
+            footer=('GREEN: CSV ground truth   ORANGE: recursive LSTM prediction' if args.export_frames
+                    else f'{status}   SPACE pause   N/P next/previous   R restart   LEFT/RIGHT seek')
+            detail=('Initial measured state + driver commands only | Both trajectories use the same five-state integration.' if args.export_frames
+                    else 'A autoplay   UP/DOWN orbit   Wheel +/- zoom   T ghost/solid   ESC close | Same five-state integration.')
+            screen.blit(font.render(footer,True,(232,241,247)),(20,h-65))
+            screen.blit(small.render(detail,True,(159,184,203)),(20,h-33))
             pygame.display.flip()
+            if args.export_frames:
+                pygame.image.save(screen,str(args.export_frames/f'{exported:04d}.png'))
+                exported+=1
             if snapshot and now>=args.snapshot_time:
                 pygame.image.save(screen,str(snapshot));snapshot=None
     finally:pygame.quit()
+    if args.export_frames:print(f'EXPORTED {exported} frames at {args.export_fps} fps: {args.export_frames}',flush=True)
 
 
 if __name__=='__main__':main()

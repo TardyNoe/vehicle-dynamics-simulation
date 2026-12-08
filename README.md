@@ -10,6 +10,34 @@ Tools for recording, learning and reconstructing vehicle motion:
 - **[`learning/`](learning/)**: a NumPy LSTM trained on full recursive rollouts,
   with the selected weights, evaluation results and comparison CSVs included.
 
+## Animated comparisons
+
+Each clip shows a complete ten-second held-out run, followed by a brief pause.
+**Green is the integrated ground-truth CSV; orange is the recursive LSTM
+prediction.** The model starts from the first measured state and runs on the
+driver commands and its own predictions. Both cars share the same world coordinates.
+
+### Left turn — 1.15 m final drift
+
+Median-ranked held-out left-turn example.
+
+![Ground truth and LSTM left-turn comparison, ending 1.15 metres apart](docs/comparisons/left_turn.gif)
+
+### Slalom — 0.68 m final drift
+
+Median-ranked held-out slalom example.
+
+![Ground truth and LSTM slalom comparison, ending 0.68 metres apart](docs/comparisons/slalom.gif)
+
+### Worst held-out run — 9.57 m final drift
+
+An acceleration/coasting outlier, included to show the remaining cumulative-error
+failure mode alongside the closer comparisons.
+
+![Worst held-out acceleration and coasting comparison, ending 9.57 metres apart](docs/comparisons/worst_coast.gif)
+
+[GIF generation details and source recordings](docs/comparisons/README.md).
+
 ```text
 simulator/
   simulation_sol_plat.py    Driving simulator and CSV recorder
