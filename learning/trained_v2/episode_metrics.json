@@ -1,0 +1,1058 @@
+[
+  {
+    "file": "batch_600_20261208_01/074_accelerate_brake_006.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.1617284119129181,
+    "fde_m": 0.1804010272026062
+  },
+  {
+    "file": "batch_600_20261208_01/098_accelerate_brake_008.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.17868737876415253,
+    "fde_m": 0.04965565726161003
+  },
+  {
+    "file": "batch_600_20261208_01/170_accelerate_brake_014.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.15682931244373322,
+    "fde_m": 0.4330788552761078
+  },
+  {
+    "file": "batch_600_20261208_01/182_accelerate_brake_015.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.1914478838443756,
+    "fde_m": 0.13318347930908203
+  },
+  {
+    "file": "batch_600_20261208_01/206_accelerate_brake_017.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.289460688829422,
+    "fde_m": 0.7852359414100647
+  },
+  {
+    "file": "batch_600_20261208_01/014_accelerate_brake_001.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.20748969912528992,
+    "fde_m": 0.3332958221435547
+  },
+  {
+    "file": "batch_600_20261208_01/086_accelerate_brake_007.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.1703213006258011,
+    "fde_m": 0.2081647515296936
+  },
+  {
+    "file": "batch_600_20261208_01/482_accelerate_brake_040.csv",
+    "scenario": "accelerate_brake",
+    "ade_m": 0.34005650877952576,
+    "fde_m": 0.4421464800834656
+  },
+  {
+    "file": "batch_600_20261208_01/469_accelerate_coast_039.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.15030057728290558,
+    "fde_m": 0.3276679217815399
+  },
+  {
+    "file": "batch_600_20261208_01/481_accelerate_coast_040.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.21221430599689484,
+    "fde_m": 0.19307222962379456
+  },
+  {
+    "file": "batch_600_20261208_01/217_accelerate_coast_018.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.21728670597076416,
+    "fde_m": 0.21883346140384674
+  },
+  {
+    "file": "batch_600_20261208_01/421_accelerate_coast_035.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.3432368338108063,
+    "fde_m": 1.5763496160507202
+  },
+  {
+    "file": "batch_600_20261208_01/061_accelerate_coast_005.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.3148677349090576,
+    "fde_m": 1.4831299781799316
+  },
+  {
+    "file": "batch_600_20261208_01/289_accelerate_coast_024.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.6019033193588257,
+    "fde_m": 1.5616308450698853
+  },
+  {
+    "file": "batch_600_20261208_01/085_accelerate_coast_007.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 3.650486469268799,
+    "fde_m": 9.999731063842773
+  },
+  {
+    "file": "batch_600_20261208_01/409_accelerate_coast_034.csv",
+    "scenario": "accelerate_coast",
+    "ade_m": 0.42115458846092224,
+    "fde_m": 0.9708498120307922
+  },
+  {
+    "file": "batch_600_20261208_01/310_brake_pulses_025.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.6443417072296143,
+    "fde_m": 1.9635200500488281
+  },
+  {
+    "file": "batch_600_20261208_01/382_brake_pulses_031.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.2012670934200287,
+    "fde_m": 0.53242427110672
+  },
+  {
+    "file": "batch_600_20261208_01/502_brake_pulses_041.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.307623952627182,
+    "fde_m": 1.2550112009048462
+  },
+  {
+    "file": "batch_600_20261208_01/598_brake_pulses_049.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.4502113163471222,
+    "fde_m": 0.5194483399391174
+  },
+  {
+    "file": "batch_600_20261208_01/250_brake_pulses_020.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.25557219982147217,
+    "fde_m": 0.7673773169517517
+  },
+  {
+    "file": "batch_600_20261208_01/550_brake_pulses_045.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.5979637503623962,
+    "fde_m": 1.9058506488800049
+  },
+  {
+    "file": "batch_600_20261208_01/442_brake_pulses_036.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.48395317792892456,
+    "fde_m": 0.854708731174469
+  },
+  {
+    "file": "batch_600_20261208_01/166_brake_pulses_013.csv",
+    "scenario": "brake_pulses",
+    "ade_m": 0.2959039509296417,
+    "fde_m": 0.6479118466377258
+  },
+  {
+    "file": "batch_600_20261208_01/534_lane_change_044.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.5612755417823792,
+    "fde_m": 1.8162873983383179
+  },
+  {
+    "file": "batch_600_20261208_01/138_lane_change_011.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.59645015001297,
+    "fde_m": 1.6266846656799316
+  },
+  {
+    "file": "batch_600_20261208_01/390_lane_change_032.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.3219074606895447,
+    "fde_m": 0.5135315656661987
+  },
+  {
+    "file": "batch_600_20261208_01/198_lane_change_016.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.1968570202589035,
+    "fde_m": 0.4166373312473297
+  },
+  {
+    "file": "batch_600_20261208_01/558_lane_change_046.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.5686848163604736,
+    "fde_m": 1.0930252075195312
+  },
+  {
+    "file": "batch_600_20261208_01/006_lane_change_000.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.2581614851951599,
+    "fde_m": 0.6831437945365906
+  },
+  {
+    "file": "batch_600_20261208_01/354_lane_change_029.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.3540157973766327,
+    "fde_m": 0.47166842222213745
+  },
+  {
+    "file": "batch_600_20261208_01/126_lane_change_010.csv",
+    "scenario": "lane_change",
+    "ade_m": 0.21870331466197968,
+    "fde_m": 0.6103691458702087
+  },
+  {
+    "file": "batch_600_20261208_01/259_lane_change_right_021.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.26344189047813416,
+    "fde_m": 0.48073554039001465
+  },
+  {
+    "file": "batch_600_20261208_01/055_lane_change_right_004.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.23569925129413605,
+    "fde_m": 0.9476854205131531
+  },
+  {
+    "file": "batch_600_20261208_01/175_lane_change_right_014.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.4120814800262451,
+    "fde_m": 1.2551647424697876
+  },
+  {
+    "file": "batch_600_20261208_01/187_lane_change_right_015.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.24612167477607727,
+    "fde_m": 0.5977988839149475
+  },
+  {
+    "file": "batch_600_20261208_01/091_lane_change_right_007.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.23690162599086761,
+    "fde_m": 0.34226471185684204
+  },
+  {
+    "file": "batch_600_20261208_01/595_lane_change_right_049.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.3251502811908722,
+    "fde_m": 1.3569908142089844
+  },
+  {
+    "file": "batch_600_20261208_01/403_lane_change_right_033.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 1.3817192316055298,
+    "fde_m": 2.1497724056243896
+  },
+  {
+    "file": "batch_600_20261208_01/343_lane_change_right_028.csv",
+    "scenario": "lane_change_right",
+    "ade_m": 0.1798497885465622,
+    "fde_m": 0.4077179729938507
+  },
+  {
+    "file": "batch_600_20261208_01/339_left_turn_028.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.4926973581314087,
+    "fde_m": 0.3200824558734894
+  },
+  {
+    "file": "batch_600_20261208_01/411_left_turn_034.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.17413735389709473,
+    "fde_m": 0.31377118825912476
+  },
+  {
+    "file": "batch_600_20261208_01/543_left_turn_045.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.4303365647792816,
+    "fde_m": 0.7174696326255798
+  },
+  {
+    "file": "batch_600_20261208_01/147_left_turn_012.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.4060918092727661,
+    "fde_m": 0.74424809217453
+  },
+  {
+    "file": "batch_600_20261208_01/183_left_turn_015.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.7128272652626038,
+    "fde_m": 1.6489769220352173
+  },
+  {
+    "file": "batch_600_20261208_01/075_left_turn_006.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.1434309035539627,
+    "fde_m": 0.5099754929542542
+  },
+  {
+    "file": "batch_600_20261208_01/255_left_turn_021.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.5708831548690796,
+    "fde_m": 0.9991030693054199
+  },
+  {
+    "file": "batch_600_20261208_01/555_left_turn_046.csv",
+    "scenario": "left_turn",
+    "ade_m": 0.24463143944740295,
+    "fde_m": 0.2291163057088852
+  },
+  {
+    "file": "batch_600_20261208_01/400_right_turn_033.csv",
+    "scenario": "right_turn",
+    "ade_m": 1.0394765138626099,
+    "fde_m": 3.4334864616394043
+  },
+  {
+    "file": "batch_600_20261208_01/388_right_turn_032.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.20903047919273376,
+    "fde_m": 0.7599751949310303
+  },
+  {
+    "file": "batch_600_20261208_01/364_right_turn_030.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.30144479870796204,
+    "fde_m": 0.9679582715034485
+  },
+  {
+    "file": "batch_600_20261208_01/448_right_turn_037.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.2640165388584137,
+    "fde_m": 0.23840880393981934
+  },
+  {
+    "file": "batch_600_20261208_01/592_right_turn_049.csv",
+    "scenario": "right_turn",
+    "ade_m": 1.6359803676605225,
+    "fde_m": 3.4999375343322754
+  },
+  {
+    "file": "batch_600_20261208_01/040_right_turn_003.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.40471068024635315,
+    "fde_m": 0.8102667331695557
+  },
+  {
+    "file": "batch_600_20261208_01/244_right_turn_020.csv",
+    "scenario": "right_turn",
+    "ade_m": 0.12999944388866425,
+    "fde_m": 0.26972725987434387
+  },
+  {
+    "file": "batch_600_20261208_01/568_right_turn_047.csv",
+    "scenario": "right_turn",
+    "ade_m": 1.09918212890625,
+    "fde_m": 3.7575204372406006
+  },
+  {
+    "file": "batch_600_20261208_01/221_slalom_018.csv",
+    "scenario": "slalom",
+    "ade_m": 0.3123190701007843,
+    "fde_m": 0.19502845406532288
+  },
+  {
+    "file": "batch_600_20261208_01/281_slalom_023.csv",
+    "scenario": "slalom",
+    "ade_m": 0.5630148649215698,
+    "fde_m": 0.1465904712677002
+  },
+  {
+    "file": "batch_600_20261208_01/185_slalom_015.csv",
+    "scenario": "slalom",
+    "ade_m": 0.5648562908172607,
+    "fde_m": 0.8016787171363831
+  },
+  {
+    "file": "batch_600_20261208_01/053_slalom_004.csv",
+    "scenario": "slalom",
+    "ade_m": 0.6112322211265564,
+    "fde_m": 0.2885531485080719
+  },
+  {
+    "file": "batch_600_20261208_01/269_slalom_022.csv",
+    "scenario": "slalom",
+    "ade_m": 0.3662695586681366,
+    "fde_m": 0.6971080303192139
+  },
+  {
+    "file": "batch_600_20261208_01/101_slalom_008.csv",
+    "scenario": "slalom",
+    "ade_m": 0.35636430978775024,
+    "fde_m": 0.6505264639854431
+  },
+  {
+    "file": "batch_600_20261208_01/197_slalom_016.csv",
+    "scenario": "slalom",
+    "ade_m": 0.3853023052215576,
+    "fde_m": 0.5672896504402161
+  },
+  {
+    "file": "batch_600_20261208_01/389_slalom_032.csv",
+    "scenario": "slalom",
+    "ade_m": 0.485338032245636,
+    "fde_m": 1.0865225791931152
+  },
+  {
+    "file": "batch_600_20261208_01/119_steering_sweep_009.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.30724358558654785,
+    "fde_m": 0.47454380989074707
+  },
+  {
+    "file": "batch_600_20261208_01/059_steering_sweep_004.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.2580464482307434,
+    "fde_m": 0.07893997430801392
+  },
+  {
+    "file": "batch_600_20261208_01/095_steering_sweep_007.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.27588000893592834,
+    "fde_m": 0.9417824149131775
+  },
+  {
+    "file": "batch_600_20261208_01/011_steering_sweep_000.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.31013286113739014,
+    "fde_m": 0.078111931681633
+  },
+  {
+    "file": "batch_600_20261208_01/599_steering_sweep_049.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.5543601512908936,
+    "fde_m": 1.97063410282135
+  },
+  {
+    "file": "batch_600_20261208_01/335_steering_sweep_027.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.20433112978935242,
+    "fde_m": 0.5447532534599304
+  },
+  {
+    "file": "batch_600_20261208_01/551_steering_sweep_045.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.22998768091201782,
+    "fde_m": 0.9309321045875549
+  },
+  {
+    "file": "batch_600_20261208_01/431_steering_sweep_035.csv",
+    "scenario": "steering_sweep",
+    "ade_m": 0.1516517698764801,
+    "fde_m": 0.2422669231891632
+  },
+  {
+    "file": "batch_600_20261208_01/237_throttle_pulses_019.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.2059933841228485,
+    "fde_m": 0.23277674615383148
+  },
+  {
+    "file": "batch_600_20261208_01/273_throttle_pulses_022.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.6081910729408264,
+    "fde_m": 2.056220293045044
+  },
+  {
+    "file": "batch_600_20261208_01/357_throttle_pulses_029.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.43579840660095215,
+    "fde_m": 1.0194073915481567
+  },
+  {
+    "file": "batch_600_20261208_01/153_throttle_pulses_012.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.8373090624809265,
+    "fde_m": 0.9053362011909485
+  },
+  {
+    "file": "batch_600_20261208_01/177_throttle_pulses_014.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 2.7955050468444824,
+    "fde_m": 9.769011497497559
+  },
+  {
+    "file": "batch_600_20261208_01/369_throttle_pulses_030.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.4000528156757355,
+    "fde_m": 0.7483882904052734
+  },
+  {
+    "file": "batch_600_20261208_01/033_throttle_pulses_002.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.501071035861969,
+    "fde_m": 0.6949639320373535
+  },
+  {
+    "file": "batch_600_20261208_01/297_throttle_pulses_024.csv",
+    "scenario": "throttle_pulses",
+    "ade_m": 0.40529921650886536,
+    "fde_m": 0.8388000130653381
+  },
+  {
+    "file": "batch_600_20261208_01/236_throttle_steps_019.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.15533819794654846,
+    "fde_m": 0.5741711258888245
+  },
+  {
+    "file": "batch_600_20261208_01/092_throttle_steps_007.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.27105486392974854,
+    "fde_m": 1.3704891204833984
+  },
+  {
+    "file": "batch_600_20261208_01/584_throttle_steps_048.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.43254905939102173,
+    "fde_m": 0.8545183539390564
+  },
+  {
+    "file": "batch_600_20261208_01/248_throttle_steps_020.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.20356914401054382,
+    "fde_m": 0.5019412636756897
+  },
+  {
+    "file": "batch_600_20261208_01/476_throttle_steps_039.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.2279236763715744,
+    "fde_m": 0.7309648394584656
+  },
+  {
+    "file": "batch_600_20261208_01/260_throttle_steps_021.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.29801008105278015,
+    "fde_m": 1.3291313648223877
+  },
+  {
+    "file": "batch_600_20261208_01/512_throttle_steps_042.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.15926553308963776,
+    "fde_m": 0.8416303992271423
+  },
+  {
+    "file": "batch_600_20261208_01/056_throttle_steps_004.csv",
+    "scenario": "throttle_steps",
+    "ade_m": 0.13337072730064392,
+    "fde_m": 0.4454866647720337
+  },
+  {
+    "file": "batch_600_20261208_01/192_turn_brake_015.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.5472545027732849,
+    "fde_m": 1.1430879831314087
+  },
+  {
+    "file": "batch_600_20261208_01/036_turn_brake_002.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.30751603841781616,
+    "fde_m": 0.6043603420257568
+  },
+  {
+    "file": "batch_600_20261208_01/024_turn_brake_001.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.1658359318971634,
+    "fde_m": 0.2414245903491974
+  },
+  {
+    "file": "batch_600_20261208_01/120_turn_brake_009.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.3722020089626312,
+    "fde_m": 1.1610896587371826
+  },
+  {
+    "file": "batch_600_20261208_01/156_turn_brake_012.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.16938775777816772,
+    "fde_m": 0.20363131165504456
+  },
+  {
+    "file": "batch_600_20261208_01/180_turn_brake_014.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.7073332667350769,
+    "fde_m": 4.464222431182861
+  },
+  {
+    "file": "batch_600_20261208_01/240_turn_brake_019.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.515179455280304,
+    "fde_m": 1.814286470413208
+  },
+  {
+    "file": "batch_600_20261208_01/528_turn_brake_043.csv",
+    "scenario": "turn_brake",
+    "ade_m": 0.20902590453624725,
+    "fde_m": 0.5800695419311523
+  },
+  {
+    "file": "batch_500_20261214_01/0778_brake_avoid_017.csv",
+    "scenario": "v2_brake_avoid",
+    "ade_m": 1.2070711851119995,
+    "fde_m": 2.114156484603882
+  },
+  {
+    "file": "batch_500_20261214_01/1008_brake_avoid_040.csv",
+    "scenario": "v2_brake_avoid",
+    "ade_m": 1.5060635805130005,
+    "fde_m": 3.487767219543457
+  },
+  {
+    "file": "batch_500_20261214_01/0758_brake_avoid_015.csv",
+    "scenario": "v2_brake_avoid",
+    "ade_m": 0.8628899455070496,
+    "fde_m": 1.0602238178253174
+  },
+  {
+    "file": "batch_500_20261214_01/0768_brake_avoid_016.csv",
+    "scenario": "v2_brake_avoid",
+    "ade_m": 1.261440396308899,
+    "fde_m": 2.098020076751709
+  },
+  {
+    "file": "batch_500_20261214_01/0888_brake_avoid_028.csv",
+    "scenario": "v2_brake_avoid",
+    "ade_m": 1.4767543077468872,
+    "fde_m": 0.6711954474449158
+  },
+  {
+    "file": "batch_500_20261214_01/0908_brake_avoid_030.csv",
+    "scenario": "v2_brake_avoid",
+    "ade_m": 1.549489140510559,
+    "fde_m": 3.03851580619812
+  },
+  {
+    "file": "batch_500_20261214_01/1078_brake_avoid_047.csv",
+    "scenario": "v2_brake_avoid",
+    "ade_m": 0.8820018768310547,
+    "fde_m": 2.4006869792938232
+  },
+  {
+    "file": "batch_500_20261214_01/0708_brake_avoid_010.csv",
+    "scenario": "v2_brake_avoid",
+    "ade_m": 1.1680920124053955,
+    "fde_m": 0.36262738704681396
+  },
+  {
+    "file": "batch_500_20261214_01/0814_chicane_021.csv",
+    "scenario": "v2_chicane",
+    "ade_m": 2.3233816623687744,
+    "fde_m": 6.6033711433410645
+  },
+  {
+    "file": "batch_500_20261214_01/0844_chicane_024.csv",
+    "scenario": "v2_chicane",
+    "ade_m": 1.8667341470718384,
+    "fde_m": 3.184176445007324
+  },
+  {
+    "file": "batch_500_20261214_01/0614_chicane_001.csv",
+    "scenario": "v2_chicane",
+    "ade_m": 1.7110196352005005,
+    "fde_m": 3.583813428878784
+  },
+  {
+    "file": "batch_500_20261214_01/1094_chicane_049.csv",
+    "scenario": "v2_chicane",
+    "ade_m": 0.6730037331581116,
+    "fde_m": 2.9444634914398193
+  },
+  {
+    "file": "batch_500_20261214_01/0874_chicane_027.csv",
+    "scenario": "v2_chicane",
+    "ade_m": 2.781399965286255,
+    "fde_m": 6.91347599029541
+  },
+  {
+    "file": "batch_500_20261214_01/0774_chicane_017.csv",
+    "scenario": "v2_chicane",
+    "ade_m": 3.772991895675659,
+    "fde_m": 6.625443458557129
+  },
+  {
+    "file": "batch_500_20261214_01/0744_chicane_014.csv",
+    "scenario": "v2_chicane",
+    "ade_m": 3.031979560852051,
+    "fde_m": 7.617719650268555
+  },
+  {
+    "file": "batch_500_20261214_01/0914_chicane_031.csv",
+    "scenario": "v2_chicane",
+    "ade_m": 1.4825968742370605,
+    "fde_m": 1.739923357963562
+  },
+  {
+    "file": "batch_500_20261214_01/0675_double_apex_007.csv",
+    "scenario": "v2_double_apex",
+    "ade_m": 0.48604997992515564,
+    "fde_m": 1.8891944885253906
+  },
+  {
+    "file": "batch_500_20261214_01/1025_double_apex_042.csv",
+    "scenario": "v2_double_apex",
+    "ade_m": 0.9165115356445312,
+    "fde_m": 1.7552602291107178
+  },
+  {
+    "file": "batch_500_20261214_01/0905_double_apex_030.csv",
+    "scenario": "v2_double_apex",
+    "ade_m": 0.8426192402839661,
+    "fde_m": 1.8160401582717896
+  },
+  {
+    "file": "batch_500_20261214_01/0685_double_apex_008.csv",
+    "scenario": "v2_double_apex",
+    "ade_m": 0.7164886593818665,
+    "fde_m": 0.8241809010505676
+  },
+  {
+    "file": "batch_500_20261214_01/0755_double_apex_015.csv",
+    "scenario": "v2_double_apex",
+    "ade_m": 1.3275550603866577,
+    "fde_m": 0.7022247910499573
+  },
+  {
+    "file": "batch_500_20261214_01/0695_double_apex_009.csv",
+    "scenario": "v2_double_apex",
+    "ade_m": 0.9332507252693176,
+    "fde_m": 0.4734673500061035
+  },
+  {
+    "file": "batch_500_20261214_01/0995_double_apex_039.csv",
+    "scenario": "v2_double_apex",
+    "ade_m": 1.2094361782073975,
+    "fde_m": 0.6496965289115906
+  },
+  {
+    "file": "batch_500_20261214_01/0615_double_apex_001.csv",
+    "scenario": "v2_double_apex",
+    "ade_m": 1.0247983932495117,
+    "fde_m": 1.5208426713943481
+  },
+  {
+    "file": "batch_500_20261214_01/1016_lift_off_041.csv",
+    "scenario": "v2_lift_off",
+    "ade_m": 2.052751064300537,
+    "fde_m": 3.5701684951782227
+  },
+  {
+    "file": "batch_500_20261214_01/0936_lift_off_033.csv",
+    "scenario": "v2_lift_off",
+    "ade_m": 2.4170796871185303,
+    "fde_m": 2.522444009780884
+  },
+  {
+    "file": "batch_500_20261214_01/0716_lift_off_011.csv",
+    "scenario": "v2_lift_off",
+    "ade_m": 1.9999945163726807,
+    "fde_m": 1.5625630617141724
+  },
+  {
+    "file": "batch_500_20261214_01/0876_lift_off_027.csv",
+    "scenario": "v2_lift_off",
+    "ade_m": 1.4597032070159912,
+    "fde_m": 3.5319113731384277
+  },
+  {
+    "file": "batch_500_20261214_01/0696_lift_off_009.csv",
+    "scenario": "v2_lift_off",
+    "ade_m": 1.829888939857483,
+    "fde_m": 3.417253017425537
+  },
+  {
+    "file": "batch_500_20261214_01/1056_lift_off_045.csv",
+    "scenario": "v2_lift_off",
+    "ade_m": 2.0098214149475098,
+    "fde_m": 3.713850498199463
+  },
+  {
+    "file": "batch_500_20261214_01/0896_lift_off_029.csv",
+    "scenario": "v2_lift_off",
+    "ade_m": 1.766384482383728,
+    "fde_m": 1.05641508102417
+  },
+  {
+    "file": "batch_500_20261214_01/1006_lift_off_040.csv",
+    "scenario": "v2_lift_off",
+    "ade_m": 1.407923936843872,
+    "fde_m": 0.7679149508476257
+  },
+  {
+    "file": "batch_500_20261214_01/0883_opening_028.csv",
+    "scenario": "v2_opening",
+    "ade_m": 0.7841270565986633,
+    "fde_m": 0.8519111275672913
+  },
+  {
+    "file": "batch_500_20261214_01/1093_opening_049.csv",
+    "scenario": "v2_opening",
+    "ade_m": 1.7713427543640137,
+    "fde_m": 4.468043327331543
+  },
+  {
+    "file": "batch_500_20261214_01/1013_opening_041.csv",
+    "scenario": "v2_opening",
+    "ade_m": 0.9064374566078186,
+    "fde_m": 3.062206268310547
+  },
+  {
+    "file": "batch_500_20261214_01/0903_opening_030.csv",
+    "scenario": "v2_opening",
+    "ade_m": 1.95473313331604,
+    "fde_m": 2.683458089828491
+  },
+  {
+    "file": "batch_500_20261214_01/1043_opening_044.csv",
+    "scenario": "v2_opening",
+    "ade_m": 0.869946300983429,
+    "fde_m": 1.257344126701355
+  },
+  {
+    "file": "batch_500_20261214_01/0753_opening_015.csv",
+    "scenario": "v2_opening",
+    "ade_m": 1.9778027534484863,
+    "fde_m": 0.8497153520584106
+  },
+  {
+    "file": "batch_500_20261214_01/0953_opening_035.csv",
+    "scenario": "v2_opening",
+    "ade_m": 2.748507022857666,
+    "fde_m": 10.818807601928711
+  },
+  {
+    "file": "batch_500_20261214_01/0913_opening_031.csv",
+    "scenario": "v2_opening",
+    "ade_m": 1.9343003034591675,
+    "fde_m": 3.1576781272888184
+  },
+  {
+    "file": "batch_500_20261214_01/0640_power_s_bend_003.csv",
+    "scenario": "v2_power_s_bend",
+    "ade_m": 1.0403168201446533,
+    "fde_m": 1.9637521505355835
+  },
+  {
+    "file": "batch_500_20261214_01/0630_power_s_bend_002.csv",
+    "scenario": "v2_power_s_bend",
+    "ade_m": 2.5485336780548096,
+    "fde_m": 8.101527214050293
+  },
+  {
+    "file": "batch_500_20261214_01/0780_power_s_bend_017.csv",
+    "scenario": "v2_power_s_bend",
+    "ade_m": 1.1581311225891113,
+    "fde_m": 2.2526004314422607
+  },
+  {
+    "file": "batch_500_20261214_01/0690_power_s_bend_008.csv",
+    "scenario": "v2_power_s_bend",
+    "ade_m": 1.4763036966323853,
+    "fde_m": 3.3722872734069824
+  },
+  {
+    "file": "batch_500_20261214_01/0950_power_s_bend_034.csv",
+    "scenario": "v2_power_s_bend",
+    "ade_m": 5.536330699920654,
+    "fde_m": 10.491512298583984
+  },
+  {
+    "file": "batch_500_20261214_01/1060_power_s_bend_045.csv",
+    "scenario": "v2_power_s_bend",
+    "ade_m": 1.0061845779418945,
+    "fde_m": 1.0498197078704834
+  },
+  {
+    "file": "batch_500_20261214_01/0610_power_s_bend_000.csv",
+    "scenario": "v2_power_s_bend",
+    "ade_m": 0.4483758509159088,
+    "fde_m": 0.9025675058364868
+  },
+  {
+    "file": "batch_500_20261214_01/0800_power_s_bend_019.csv",
+    "scenario": "v2_power_s_bend",
+    "ade_m": 6.119665145874023,
+    "fde_m": 10.911785125732422
+  },
+  {
+    "file": "batch_500_20261214_01/1029_stop_restart_042.csv",
+    "scenario": "v2_stop_restart",
+    "ade_m": 0.668062686920166,
+    "fde_m": 1.6760896444320679
+  },
+  {
+    "file": "batch_500_20261214_01/0769_stop_restart_016.csv",
+    "scenario": "v2_stop_restart",
+    "ade_m": 0.6402027606964111,
+    "fde_m": 1.3991711139678955
+  },
+  {
+    "file": "batch_500_20261214_01/1069_stop_restart_046.csv",
+    "scenario": "v2_stop_restart",
+    "ade_m": 0.761875569820404,
+    "fde_m": 0.6394020318984985
+  },
+  {
+    "file": "batch_500_20261214_01/1009_stop_restart_040.csv",
+    "scenario": "v2_stop_restart",
+    "ade_m": 1.0904958248138428,
+    "fde_m": 1.4427775144577026
+  },
+  {
+    "file": "batch_500_20261214_01/0739_stop_restart_013.csv",
+    "scenario": "v2_stop_restart",
+    "ade_m": 1.2974094152450562,
+    "fde_m": 2.690545082092285
+  },
+  {
+    "file": "batch_500_20261214_01/0669_stop_restart_006.csv",
+    "scenario": "v2_stop_restart",
+    "ade_m": 1.0939679145812988,
+    "fde_m": 0.7993647456169128
+  },
+  {
+    "file": "batch_500_20261214_01/1079_stop_restart_047.csv",
+    "scenario": "v2_stop_restart",
+    "ade_m": 0.7901836037635803,
+    "fde_m": 0.5753257870674133
+  },
+  {
+    "file": "batch_500_20261214_01/0999_stop_restart_039.csv",
+    "scenario": "v2_stop_restart",
+    "ade_m": 0.9511468410491943,
+    "fde_m": 1.3873358964920044
+  },
+  {
+    "file": "batch_500_20261214_01/0941_tight_arc_034.csv",
+    "scenario": "v2_tight_arc",
+    "ade_m": 0.867058515548706,
+    "fde_m": 1.9877978563308716
+  },
+  {
+    "file": "batch_500_20261214_01/0921_tight_arc_032.csv",
+    "scenario": "v2_tight_arc",
+    "ade_m": 2.229464530944824,
+    "fde_m": 3.122480630874634
+  },
+  {
+    "file": "batch_500_20261214_01/0771_tight_arc_017.csv",
+    "scenario": "v2_tight_arc",
+    "ade_m": 0.8102917671203613,
+    "fde_m": 1.6985788345336914
+  },
+  {
+    "file": "batch_500_20261214_01/0851_tight_arc_025.csv",
+    "scenario": "v2_tight_arc",
+    "ade_m": 2.933936834335327,
+    "fde_m": 7.442282676696777
+  },
+  {
+    "file": "batch_500_20261214_01/1081_tight_arc_048.csv",
+    "scenario": "v2_tight_arc",
+    "ade_m": 2.057288408279419,
+    "fde_m": 1.1057002544403076
+  },
+  {
+    "file": "batch_500_20261214_01/0791_tight_arc_019.csv",
+    "scenario": "v2_tight_arc",
+    "ade_m": 2.945103168487549,
+    "fde_m": 1.000206708908081
+  },
+  {
+    "file": "batch_500_20261214_01/1041_tight_arc_044.csv",
+    "scenario": "v2_tight_arc",
+    "ade_m": 1.3905558586120605,
+    "fde_m": 4.9644975662231445
+  },
+  {
+    "file": "batch_500_20261214_01/0891_tight_arc_029.csv",
+    "scenario": "v2_tight_arc",
+    "ade_m": 0.7878691554069519,
+    "fde_m": 1.2391703128814697
+  },
+  {
+    "file": "batch_500_20261214_01/0622_tightening_002.csv",
+    "scenario": "v2_tightening",
+    "ade_m": 0.7085744142532349,
+    "fde_m": 0.3210677206516266
+  },
+  {
+    "file": "batch_500_20261214_01/0952_tightening_035.csv",
+    "scenario": "v2_tightening",
+    "ade_m": 1.1493836641311646,
+    "fde_m": 2.331552267074585
+  },
+  {
+    "file": "batch_500_20261214_01/0852_tightening_025.csv",
+    "scenario": "v2_tightening",
+    "ade_m": 1.6673182249069214,
+    "fde_m": 1.7140206098556519
+  },
+  {
+    "file": "batch_500_20261214_01/1022_tightening_042.csv",
+    "scenario": "v2_tightening",
+    "ade_m": 0.6782139539718628,
+    "fde_m": 2.0071136951446533
+  },
+  {
+    "file": "batch_500_20261214_01/0782_tightening_018.csv",
+    "scenario": "v2_tightening",
+    "ade_m": 1.4000262022018433,
+    "fde_m": 4.371567726135254
+  },
+  {
+    "file": "batch_500_20261214_01/0912_tightening_031.csv",
+    "scenario": "v2_tightening",
+    "ade_m": 2.270439863204956,
+    "fde_m": 4.717774391174316
+  },
+  {
+    "file": "batch_500_20261214_01/1042_tightening_044.csv",
+    "scenario": "v2_tightening",
+    "ade_m": 1.384948968887329,
+    "fde_m": 3.1043860912323
+  },
+  {
+    "file": "batch_500_20261214_01/0862_tightening_026.csv",
+    "scenario": "v2_tightening",
+    "ade_m": 3.1868398189544678,
+    "fde_m": 7.314460754394531
+  },
+  {
+    "file": "batch_500_20261214_01/0927_trail_braking_032.csv",
+    "scenario": "v2_trail_braking",
+    "ade_m": 2.8122949600219727,
+    "fde_m": 5.550753593444824
+  },
+  {
+    "file": "batch_500_20261214_01/0787_trail_braking_018.csv",
+    "scenario": "v2_trail_braking",
+    "ade_m": 1.984076738357544,
+    "fde_m": 4.563114166259766
+  },
+  {
+    "file": "batch_500_20261214_01/0917_trail_braking_031.csv",
+    "scenario": "v2_trail_braking",
+    "ade_m": 0.4755779504776001,
+    "fde_m": 1.365079402923584
+  },
+  {
+    "file": "batch_500_20261214_01/0697_trail_braking_009.csv",
+    "scenario": "v2_trail_braking",
+    "ade_m": 1.0179539918899536,
+    "fde_m": 1.534125804901123
+  },
+  {
+    "file": "batch_500_20261214_01/1017_trail_braking_041.csv",
+    "scenario": "v2_trail_braking",
+    "ade_m": 0.48275142908096313,
+    "fde_m": 1.9601582288742065
+  },
+  {
+    "file": "batch_500_20261214_01/1097_trail_braking_049.csv",
+    "scenario": "v2_trail_braking",
+    "ade_m": 0.8698015213012695,
+    "fde_m": 2.8721859455108643
+  },
+  {
+    "file": "batch_500_20261214_01/0897_trail_braking_029.csv",
+    "scenario": "v2_trail_braking",
+    "ade_m": 6.943539142608643,
+    "fde_m": 14.62841510772705
+  },
+  {
+    "file": "batch_500_20261214_01/0677_trail_braking_007.csv",
+    "scenario": "v2_trail_braking",
+    "ade_m": 1.6971884965896606,
+    "fde_m": 2.901489734649658
+  }
+]

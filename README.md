@@ -20,6 +20,34 @@ The steering wheel and the blue throttle / red brake gauges show the recorded
 commands shared by both cars. Pedal values are percentages; steering is signed
 and normalized, with positive values turning left. Wheel rotation is schematic.
 
+## LSTM v2 comparisons
+
+Fine-tuning on the expanded dataset reduced mean endpoint drift from **6.94 m to 1.98 m** across the same 176 test runs. On the original 96 runs it rose slightly from 1.06 m to 1.09 m. [See the checkpoint, results and replay commands](learning/trained_v2/).
+
+These five selected examples show different maneuvers from the 80 new test runs. The distances below measure the gap at the end of each run.
+
+### 127° right turn — 1.70 m
+
+![127° right turn, ground truth and LSTM v2](learning/trained_v2/gallery/tight_arc.gif)
+
+### Braking and avoidance — 0.36 m
+
+![Braking and avoidance, ground truth and LSTM v2](learning/trained_v2/gallery/brake_avoid.gif)
+
+### S-bend with acceleration — 1.96 m
+
+![S-bend with acceleration, ground truth and LSTM v2](learning/trained_v2/gallery/power_s_bend.gif)
+
+### Stop, restart and turn — 1.39 m
+
+![Stop, restart and turn, ground truth and LSTM v2](learning/trained_v2/gallery/stop_restart.gif)
+
+### Chicane — 6.60 m
+
+![Chicane, ground truth and LSTM v2](learning/trained_v2/gallery/chicane.gif)
+
+## Original LSTM comparisons
+
 ### Left turn — 1.15 m final drift
 
 Median-ranked held-out left-turn example.
@@ -62,7 +90,8 @@ viz/
 learning/
   train_numpy.py            LSTM training with cumulative trajectory loss
   predict_numpy.py          Streaming prediction from the initial state + commands
-  trained/                  Selected checkpoint, metrics, split and plots
+  trained/                  Original checkpoint, metrics, split and plots
+  trained_v2/               Fine-tuned checkpoint, comparisons and five replays
   examples/                 Thirteen held-out ground-truth / prediction pairs
 record_and_replay.py        Record a drive, then open its CSV in the viewer
 ```
@@ -134,7 +163,7 @@ Thirteen cases cover all twelve scenario families and the worst held-out run.
 The sequence advances automatically; A toggles autoplay, N/P switches cases,
 Space pauses, and T switches the predicted car between ghost and solid.
 
-The selected model uses only one initial measured state followed by driver
+The original model uses only one initial measured state followed by driver
 commands and its own predictions. On 96 held-out ten-second runs, average path
 error is 0.358 m and mean endpoint drift is 1.062 m, with a 2.766 m 95th percentile
 and a 9.572 m worst case. Some cumulative errors remain large.
