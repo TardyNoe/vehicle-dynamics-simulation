@@ -1,11 +1,5 @@
 # Vehicle dynamics simulation
 
-**[Drive the LSTM in your browser →](https://tardynoe.github.io/vehicle-dynamics-simulation/)**
-
-Use the arrow keys or touch controls to drive, or select a replay to compare the LSTM prediction with a recorded PyChrono run.
-
-[![Open the live simulator showing the LSTM and PyChrono cars on a hairpin turn](docs/live-demo.jpg)](https://tardynoe.github.io/vehicle-dynamics-simulation/)
-
 Tools for recording, learning and reconstructing vehicle motion:
 
 - **[`simulator/`](simulator/)**: drive a BMW E90 with the keyboard in PyChrono
@@ -22,9 +16,12 @@ Tools for recording, learning and reconstructing vehicle motion:
 
 Chase-camera view of an automated slalom in PyChrono. [Drive the BMW with the keyboard](#record-a-drive).
 
-## Animated comparisons
+## LSTM v2 comparisons
 
-Each clip shows a complete ten-second held-out run, followed by a brief pause.
+Fine-tuning on the expanded dataset reduced mean endpoint drift from **6.94 m to 1.98 m** across the same 176 test runs. On the original 96 runs it rose slightly from 1.06 m to 1.09 m. [See the checkpoint, results and replay commands](learning/trained_v2/).
+
+These five selected examples show different maneuvers from the 80 new test runs. Each clip shows a complete ten-second held-out run. The distances measure the gap at the end of each run.
+
 **Green is the integrated ground-truth CSV; orange is the recursive LSTM
 prediction.** The model starts from the first measured state and runs on the
 driver commands and its own predictions. Both cars share the same world coordinates.
@@ -32,60 +29,19 @@ The steering wheel and the blue throttle / red brake gauges show the recorded
 commands shared by both cars. Pedal values are percentages; steering is signed
 and normalized, with positive values turning left. Wheel rotation is schematic.
 
-## LSTM v2 comparisons
-
-Fine-tuning on the expanded dataset reduced mean endpoint drift from **6.94 m to 1.98 m** across the same 176 test runs. On the original 96 runs it rose slightly from 1.06 m to 1.09 m. [See the checkpoint, results and replay commands](learning/trained_v2/).
-
-These five selected examples show different maneuvers from the 80 new test runs. The distances below measure the gap at the end of each run.
-
-### 127° right turn — 1.70 m
-
-![127° right turn, ground truth and LSTM v2](learning/trained_v2/gallery/tight_arc.gif)
-
-### Braking and avoidance — 0.36 m
-
-![Braking and avoidance, ground truth and LSTM v2](learning/trained_v2/gallery/brake_avoid.gif)
-
-### S-bend with acceleration — 1.96 m
-
-![S-bend with acceleration, ground truth and LSTM v2](learning/trained_v2/gallery/power_s_bend.gif)
-
-### Stop, restart and turn — 1.39 m
-
-![Stop, restart and turn, ground truth and LSTM v2](learning/trained_v2/gallery/stop_restart.gif)
-
-### Chicane — 6.60 m
-
-![Chicane, ground truth and LSTM v2](learning/trained_v2/gallery/chicane.gif)
-
-## Original LSTM comparisons
-
-### Left turn — 1.15 m final drift
-
-Median-ranked held-out left-turn example.
-
-![Ground truth and LSTM left-turn comparison, ending 1.15 metres apart](docs/comparisons/left_turn.gif?v=20261214)
-
-### Slalom — 0.68 m final drift
-
-Median-ranked held-out slalom example.
-
-![Ground truth and LSTM slalom comparison, ending 0.68 metres apart](docs/comparisons/slalom.gif?v=20261214)
-
-### Acceleration and braking — 0.24 m final drift
-
-Includes brake application and a stop, with the pedal gauges showing the inputs.
-
-![Ground truth and LSTM braking comparison with live throttle and brake gauges](docs/comparisons/braking.gif?v=20261214)
-
-### Worst held-out run — 9.57 m final drift
-
-An acceleration/coasting outlier, included to show the remaining cumulative-error
-failure mode alongside the closer comparisons.
-
-![Worst held-out acceleration and coasting comparison, ending 9.57 metres apart](docs/comparisons/worst_coast.gif?v=20261214)
-
-[GIF generation details and source recordings](docs/comparisons/README.md).
+<table>
+<tr>
+<td width="50%" align="center"><img src="learning/trained_v2/gallery/tight_arc.gif" width="100%" alt="127° right turn, ground truth and LSTM v2"><br><b>127° right turn</b> — 1.70 m</td>
+<td width="50%" align="center"><img src="learning/trained_v2/gallery/brake_avoid.gif" width="100%" alt="Braking and avoidance, ground truth and LSTM v2"><br><b>Braking and avoidance</b> — 0.36 m</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="learning/trained_v2/gallery/power_s_bend.gif" width="100%" alt="S-bend with acceleration, ground truth and LSTM v2"><br><b>S-bend with acceleration</b> — 1.96 m</td>
+<td width="50%" align="center"><img src="learning/trained_v2/gallery/stop_restart.gif" width="100%" alt="Stop, restart and turn, ground truth and LSTM v2"><br><b>Stop, restart and turn</b> — 1.39 m</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="learning/trained_v2/gallery/chicane.gif" width="100%" alt="Chicane, ground truth and LSTM v2"><br><b>Chicane</b> — 6.60 m</td>
+</tr>
+</table>
 
 ```text
 simulator/
@@ -180,3 +136,11 @@ commands and its own predictions. On 96 held-out ten-second runs, average path
 error is 0.358 m and mean endpoint drift is 1.062 m, with a 2.766 m 95th percentile
 and a 9.572 m worst case. Some cumulative errors remain large.
 See [training, inference and reproduction instructions](learning/README.md).
+
+## Drive the LSTM in your browser
+
+**[Drive the LSTM in your browser →](https://tardynoe.github.io/vehicle-dynamics-simulation/)**
+
+Use the arrow keys or touch controls to drive, or select a replay to compare the LSTM prediction with a recorded PyChrono run.
+
+[![Open the live simulator showing the LSTM and PyChrono cars on a hairpin turn](docs/live-demo.jpg)](https://tardynoe.github.io/vehicle-dynamics-simulation/)
