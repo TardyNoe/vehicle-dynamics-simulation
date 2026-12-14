@@ -1,5 +1,11 @@
 # Vehicle dynamics simulation
 
+**[Drive the LSTM in your browser →](https://tardynoe.github.io/vehicle-dynamics-simulation/)**
+
+Use the arrow keys or touch controls to drive, or select a replay to compare the LSTM prediction with a recorded PyChrono run.
+
+[![Open the live simulator showing the LSTM and PyChrono cars on a hairpin turn](docs/live-demo.jpg)](https://tardynoe.github.io/vehicle-dynamics-simulation/)
+
 Tools for recording, learning and reconstructing vehicle motion:
 
 - **[`simulator/`](simulator/)**: drive a BMW E90 with the keyboard in PyChrono
