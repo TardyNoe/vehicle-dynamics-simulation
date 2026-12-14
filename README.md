@@ -10,6 +10,12 @@ Tools for recording, learning and reconstructing vehicle motion:
 - **[`learning/`](learning/)**: a NumPy LSTM trained on full recursive rollouts,
   with the selected weights, evaluation results and comparison CSVs included.
 
+## BMW E90 simulator
+
+![BMW E90 driving a slalom in PyChrono with live steering, speed and body motion telemetry](docs/bmw_e90.gif)
+
+Chase-camera view of an automated slalom in PyChrono. [Drive the BMW with the keyboard](#record-a-drive).
+
 ## Animated comparisons
 
 Each clip shows a complete ten-second held-out run, followed by a brief pause.
