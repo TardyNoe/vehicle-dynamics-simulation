@@ -2,33 +2,65 @@
   "source_sample_hz": 50,
   "display_fps": 6,
   "renderer": "viz/compare_lstm.py",
+  "driver_inputs": {
+    "source": "ground-truth CSV, matching prediction commands",
+    "display": "latest recorded sample at playback time",
+    "fields": [
+      "throttle",
+      "brake",
+      "steering"
+    ],
+    "pedal_range_percent": [
+      0,
+      100
+    ],
+    "positive_steering": "left",
+    "illustrative_wheel_degrees_at_full_command": 180
+  },
   "files": [
     {
       "file": "left_turn.gif",
+      "source_episode": "543_left_turn_045.csv",
+      "fde_m": 1.1523971225581686,
       "frames": 68,
       "duration_ms": 11340,
       "width": 1008,
       "height": 602,
-      "bytes": 2351646,
-      "sha256": "2a4ba5537a61a8ed570bf798f0275daa217168a8ad1d1cb22633ff8420b15c1e"
+      "bytes": 2294643,
+      "sha256": "bb8538b25a0450e5e6308dc3b83c1fc7c52cdf6a667d16e87ebd19febce5f846"
     },
     {
       "file": "slalom.gif",
+      "source_episode": "197_slalom_016.csv",
+      "fde_m": 0.6832765256139084,
       "frames": 68,
       "duration_ms": 11340,
       "width": 1008,
       "height": 602,
-      "bytes": 2386508,
-      "sha256": "ab60ddda1f95b8ee36d8605b7b192bea810c8303e3643b03be500ca81de1e644"
+      "bytes": 2359940,
+      "sha256": "b11e0a4884b9c9b6ec2cae7ec1f02dc8e668b26e0abff501facca51cc033a490"
     },
     {
       "file": "worst_coast.gif",
+      "source_episode": "085_accelerate_coast_007.csv",
+      "fde_m": 9.572122552569555,
       "frames": 68,
       "duration_ms": 11340,
       "width": 1008,
       "height": 602,
-      "bytes": 2656081,
-      "sha256": "855042b3a7964733c274bb6c4431bfab58c418a003f876955c6bc879412ee3b0"
+      "bytes": 2550830,
+      "sha256": "cb942973a0d252cd3cfaf720a49966db86f7b969d98888cf5d4e0390cc1e73be"
+    },
+    {
+      "file": "braking.gif",
+      "source_episode": "482_accelerate_brake_040.csv",
+      "fde_m": 0.2380977527366995,
+      "frames": 68,
+      "duration_ms": 11340,
+      "width": 1008,
+      "height": 602,
+      "bytes": 1743152,
+      "sha256": "151b20957fd8ba7228c8a9d1fcdb0a33b50fe3d0f4a61c592a4145f5778495ad"
     }
   ]
 }

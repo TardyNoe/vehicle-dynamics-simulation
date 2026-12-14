@@ -1,6 +1,7 @@
 """Synchronized ground-truth / learned-state CSV comparison in shared 3D space."""
 import argparse
 import bisect
+import csv
 import math
 from pathlib import Path
 from time import perf_counter
@@ -11,6 +12,68 @@ GREEN=(76,225,172)
 ORANGE=(255,169,83)
 
 
+def load_commands(path):
+    """Return recorded normalized controls, or None for state-only CSVs."""
+    fields=('throttle','brake','steering')
+    with path.open(newline='',encoding='utf-8-sig') as stream:
+        reader=csv.DictReader(stream)
+        if not set(fields).issubset(reader.fieldnames or []):return None
+        values=[tuple(float(row[k]) for k in fields) for row in reader]
+    for throttle,brake,steering in values:
+        if not all(math.isfinite(x) for x in (throttle,brake,steering)):
+            raise ValueError(f'Non-finite driver command: {path.name}')
+        if not (-1e-8<=throttle<=1+1e-8 and -1e-8<=brake<=1+1e-8 and abs(steering)<=1+1e-8):
+            raise ValueError(f'Driver command outside normalized range: {path.name}')
+    return values
+
+
+def draw_commands(surface,commands,font,small,title):
+    """Show actual CSV inputs; wheel rotation is a schematic normalized scale."""
+    import pygame
+    card=pygame.Rect(18,surface.get_height()-200,414,188)
+    panel=pygame.Surface(card.size,pygame.SRCALPHA)
+    panel.fill((13,23,35,238));surface.blit(panel,card.topleft)
+    surface.blit(title.render('DRIVER INPUTS',True,(237,244,249)),(card.x+16,card.y+10))
+    if commands is None:
+        surface.blit(small.render('Commands not included in this CSV',True,(185,205,220)),(card.x+16,card.y+49))
+        return
+    throttle,brake,steering=commands
+    throttle=min(1.,max(0.,throttle));brake=min(1.,max(0.,brake))
+    steering=min(1.,max(-1.,steering))
+    surface.blit(small.render('Recorded commands / shared by both cars',True,(162,185,203)),(card.x+16,card.y+39))
+    cx,cy=card.x+83,card.y+112;radius=42
+    rim=(222,231,239);accent=(109,186,255)
+    pygame.draw.line(surface,(116,139,159),(cx,cy-radius-9),(cx,cy-radius-3),2)
+    pygame.draw.circle(surface,rim,(cx,cy),radius,4)
+    # Positive steer means left: counterclockwise on the screen. This is not
+    # a measured steering-wheel angle; +/-1 maps to an illustrative +/-180 deg.
+    theta=-steering*math.pi
+    for base in (-math.pi/2,math.pi/6,5*math.pi/6):
+        angle=base+theta
+        point=(round(cx+math.cos(angle)*(radius-4)),round(cy+math.sin(angle)*(radius-4)))
+        pygame.draw.line(surface,rim,(cx,cy),point,4)
+    marker=(round(cx+math.cos(theta-math.pi/2)*radius),round(cy+math.sin(theta-math.pi/2)*radius))
+    pygame.draw.circle(surface,accent,marker,6)
+    pygame.draw.circle(surface,(44,64,82),(cx,cy),11)
+    pygame.draw.circle(surface,rim,(cx,cy),11,2)
+    surface.blit(small.render('L',True,(162,185,203)),(cx-radius-15,cy-7))
+    surface.blit(small.render('R',True,(162,185,203)),(cx+radius+7,cy-7))
+    text=font.render(f'Steer {steering:+.3f}',True,accent)
+    surface.blit(text,(cx-text.get_width()/2,card.y+159))
+    for center,value,label,color in [(card.x+228,throttle,'THROTTLE',(91,170,255)),
+                                     (card.x+338,brake,'BRAKE',(255,105,117))]:
+        text=font.render(label,True,(210,225,237))
+        surface.blit(text,(center-text.get_width()/2,card.y+60))
+        bar=pygame.Rect(center-24,card.y+83,48,66)
+        pygame.draw.rect(surface,(34,53,70),bar,border_radius=5)
+        if value>0:
+            height=max(1,round(bar.height*value))
+            pygame.draw.rect(surface,color,(bar.x,bar.bottom-height,bar.width,height),border_radius=3)
+        pygame.draw.rect(surface,(106,132,153),bar,1,border_radius=5)
+        text=font.render(f'{value*100:5.1f}%',True,color)
+        surface.blit(text,(center-text.get_width()/2,card.y+159))
+
+
 def load_cases(directory):
     cases=[]
     for truth in sorted(directory.glob('*_ground_truth.csv')):
@@ -19,11 +82,18 @@ def load_cases(directory):
         gt=load_csv(truth);pr=load_csv(pred)
         if len(gt)!=len(pr) or any(abs(a[0]-b[0])>1e-8 for a,b in zip(gt,pr)):
             raise ValueError(f'Time alignment mismatch: {truth.name}')
+        commands=load_commands(truth);pred_commands=load_commands(pred)
+        if commands is not None and len(commands)!=len(gt):
+            raise ValueError(f'Command/state sample count mismatch: {truth.name}')
+        if commands is not None and pred_commands is not None:
+            if len(commands)!=len(pred_commands) or any(abs(a-b)>1e-6 for u,v in zip(commands,pred_commands) for a,b in zip(u,v)):
+                raise ValueError(f'Ground-truth/prediction commands differ: {truth.name}')
         gposes,pposes=reconstruct(gt),reconstruct(pr)
         errors=[math.hypot(a[1]-b[1],a[2]-b[2]) for a,b in zip(gposes,pposes)]
         cases.append({'name':truth.name.replace('_ground_truth.csv',''),
                       'gt':gt,'pred':pr,'gposes':gposes,'pposes':pposes,
                       'times':[s[0] for s in gt],'errors':errors,
+                      'commands':commands,
                       'fde':errors[-1],'ade':sum(errors)/len(errors)})
     if not cases:raise ValueError('No matching ground-truth/prediction CSV pairs found.')
     return sorted(cases,key=lambda c:c['fde'])
@@ -152,6 +222,8 @@ def main():
             w,h=screen.get_size();side=420;view_w=max(400,w-side)
             scene=screen.subsurface((0,0,view_w,h-80))
             draw_scene(scene,gt,pr,case['gposes'],case['pposes'],index,orbit,distance,ghost)
+            commands=case['commands'][index] if case['commands'] is not None else None
+            draw_commands(scene,commands,font,small,title)
             header=pygame.Surface((view_w,90),pygame.SRCALPHA);header.fill((13,23,35,235));screen.blit(header,(0,0))
             screen.blit(title.render('GROUND TRUTH  /  LSTM',True,(237,244,249)),(20,14))
             screen.blit(font.render(f'{case_index+1}/{len(cases)}  {case["name"]}  |  {now:5.2f} / {end:.2f} s',True,(188,207,222)),(20,48))

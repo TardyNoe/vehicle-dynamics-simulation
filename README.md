@@ -16,25 +16,34 @@ Each clip shows a complete ten-second held-out run, followed by a brief pause.
 **Green is the integrated ground-truth CSV; orange is the recursive LSTM
 prediction.** The model starts from the first measured state and runs on the
 driver commands and its own predictions. Both cars share the same world coordinates.
+The steering wheel and the blue throttle / red brake gauges show the recorded
+commands shared by both cars. Pedal values are percentages; steering is signed
+and normalized, with positive values turning left. Wheel rotation is schematic.
 
 ### Left turn — 1.15 m final drift
 
 Median-ranked held-out left-turn example.
 
-![Ground truth and LSTM left-turn comparison, ending 1.15 metres apart](docs/comparisons/left_turn.gif)
+![Ground truth and LSTM left-turn comparison, ending 1.15 metres apart](docs/comparisons/left_turn.gif?v=20261214)
 
 ### Slalom — 0.68 m final drift
 
 Median-ranked held-out slalom example.
 
-![Ground truth and LSTM slalom comparison, ending 0.68 metres apart](docs/comparisons/slalom.gif)
+![Ground truth and LSTM slalom comparison, ending 0.68 metres apart](docs/comparisons/slalom.gif?v=20261214)
+
+### Acceleration and braking — 0.24 m final drift
+
+Includes brake application and a stop, with the pedal gauges showing the inputs.
+
+![Ground truth and LSTM braking comparison with live throttle and brake gauges](docs/comparisons/braking.gif?v=20261214)
 
 ### Worst held-out run — 9.57 m final drift
 
 An acceleration/coasting outlier, included to show the remaining cumulative-error
 failure mode alongside the closer comparisons.
 
-![Worst held-out acceleration and coasting comparison, ending 9.57 metres apart](docs/comparisons/worst_coast.gif)
+![Worst held-out acceleration and coasting comparison, ending 9.57 metres apart](docs/comparisons/worst_coast.gif?v=20261214)
 
 [GIF generation details and source recordings](docs/comparisons/README.md).
 

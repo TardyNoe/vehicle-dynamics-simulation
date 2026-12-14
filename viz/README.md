@@ -92,6 +92,10 @@ prediction, drawn as a ghost by default. Both cars share world coordinates and
 the same timeline; there is no artificial visual offset between them. The viewer
 shows live position drift, pitch, roll, yaw rate, forward/lateral speeds, a shared
 top-down map and the complete error curve.
+An animated steering wheel and blue throttle / red brake gauges show the latest
+recorded input commands shared by both cars. Pedals use percentages and steering
+uses a signed normalized value (positive left). The wheel rotation is schematic.
+State-only CSVs remain supported, with a commands-unavailable label.
 
 The included comparisons contain one median-ranked held-out run per scenario
 family plus the worst held-out endpoint error. This gives thirteen cases across
