@@ -144,3 +144,14 @@ See [training, inference and reproduction instructions](learning/README.md).
 Use the arrow keys or touch controls to drive, or select a replay to compare the LSTM prediction with a recorded PyChrono run.
 
 [![Open the live simulator showing the LSTM and PyChrono cars on a hairpin turn](docs/live-demo.jpg)](https://tardynoe.github.io/vehicle-dynamics-simulation/)
+
+## BMW E90 comparisons with heading and distance loss
+
+These three held-out 40-second drives compare the retrained LSTM with PyChrono. The steering wheel and pedal gauges show the recorded commands shared by both cars. Each clip plays at 2× speed.
+
+| Lift and power through a bend | Brake, avoid and recover | Release the brake near the apex |
+| --- | --- | --- |
+| [![Lift and power through a bend](docs/comparisons/heading-distance/lower-drift-lift-power-bend.webp)](docs/comparisons/heading-distance/lower-drift-lift-power-bend.gif) | [![Brake, avoid and recover](docs/comparisons/heading-distance/typical-drift-brake-avoid-recover.webp)](docs/comparisons/heading-distance/typical-drift-brake-avoid-recover.gif) | [![Brake release near the apex](docs/comparisons/heading-distance/higher-drift-brake-release-apex.webp)](docs/comparisons/heading-distance/higher-drift-brake-release-apex.gif) |
+| 36.2 m final drift | 60.2 m final drift | 104.5 m final drift |
+
+The examples show lower, typical, and higher final drift on the new maneuver combinations. Click a preview to play the GIF. [See the gallery and case details](docs/comparisons/heading-distance/README.md).

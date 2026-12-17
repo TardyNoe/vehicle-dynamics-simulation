@@ -1,0 +1,38 @@
+[
+  {
+    "case": "2490_lift_power_bend_077.csv",
+    "scenario": "lift_power_bend",
+    "selection": "lower-drift",
+    "checkpoint": "heading_distance_mixed_start",
+    "gif": "lower-drift-lift-power-bend.gif",
+    "poster": "lower-drift-lift-power-bend.webp",
+    "gif_bytes": 3027847,
+    "drift_30s_m": 15.42,
+    "drift_40s_m": 36.22,
+    "poster_bytes": 43762
+  },
+  {
+    "case": "2444_brake_avoid_recover_068.csv",
+    "scenario": "brake_avoid_recover",
+    "selection": "typical-drift",
+    "checkpoint": "heading_distance_mixed_start",
+    "gif": "typical-drift-brake-avoid-recover.gif",
+    "poster": "typical-drift-brake-avoid-recover.webp",
+    "gif_bytes": 3558196,
+    "drift_30s_m": 36.39,
+    "drift_40s_m": 60.22,
+    "poster_bytes": 49848
+  },
+  {
+    "case": "2178_brake_release_apex_015.csv",
+    "scenario": "brake_release_apex",
+    "selection": "higher-drift",
+    "checkpoint": "heading_distance_mixed_start",
+    "gif": "higher-drift-brake-release-apex.gif",
+    "poster": "higher-drift-brake-release-apex.webp",
+    "gif_bytes": 3630654,
+    "drift_30s_m": 63.96,
+    "drift_40s_m": 104.51,
+    "poster_bytes": 49566
+  }
+]
