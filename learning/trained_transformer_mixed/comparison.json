@@ -1,0 +1,378 @@
+{
+  "10s": {
+    "models": {
+      "LSTM before": {
+        "episodes": 176,
+        "ade_m": 0.9928556680679321,
+        "fde_m": 1.982925534248352,
+        "fde_p95_m": 7.34641695022583,
+        "worst_fde_m": 14.628410339355469,
+        "heading_final_mae_deg": 3.174262762069702,
+        "state_mae": {
+          "body_roll_rad": 0.002910797018557787,
+          "body_pitch_rad": 0.00451565021649003,
+          "yaw_rate_body_rad_s": 0.03203894942998886,
+          "v_longitudinal_m_s": 0.3747393786907196,
+          "v_lateral_m_s": 0.03479509800672531
+        },
+        "fde_median_m": 1.0897815227508545,
+        "fraction_endpoint_under_1m": 0.4659090909090909
+      },
+      "LSTM retrained": {
+        "episodes": 176,
+        "ade_m": 1.0133250951766968,
+        "fde_m": 2.334449529647827,
+        "fde_p95_m": 7.508536338806152,
+        "worst_fde_m": 11.652012825012207,
+        "heading_final_mae_deg": 3.313771963119507,
+        "state_mae": {
+          "body_roll_rad": 0.002941122278571129,
+          "body_pitch_rad": 0.0045509859919548035,
+          "yaw_rate_body_rad_s": 0.030607255175709724,
+          "v_longitudinal_m_s": 0.39894118905067444,
+          "v_lateral_m_s": 0.03447725251317024
+        },
+        "fde_median_m": 1.655226469039917,
+        "fraction_endpoint_under_1m": 0.2784090909090909
+      },
+      "Transformer before": {
+        "episodes": 176,
+        "ade_m": 0.6971784830093384,
+        "fde_m": 1.6133939027786255,
+        "fde_p95_m": 5.852933406829834,
+        "worst_fde_m": 17.240182876586914,
+        "heading_final_mae_deg": 2.5051755905151367,
+        "state_mae": {
+          "body_roll_rad": 0.0020134802907705307,
+          "body_pitch_rad": 0.003114549210295081,
+          "yaw_rate_body_rad_s": 0.025773944333195686,
+          "v_longitudinal_m_s": 0.32349205017089844,
+          "v_lateral_m_s": 0.026921913027763367
+        },
+        "fde_median_m": 0.9167381525039673,
+        "fraction_endpoint_under_1m": 0.5284090909090909
+      },
+      "Transformer retrained": {
+        "episodes": 176,
+        "ade_m": 1.0453094244003296,
+        "fde_m": 2.1086227893829346,
+        "fde_p95_m": 6.113217353820801,
+        "worst_fde_m": 14.195452690124512,
+        "heading_final_mae_deg": 3.083371877670288,
+        "state_mae": {
+          "body_roll_rad": 0.00237325974740088,
+          "body_pitch_rad": 0.004152406472712755,
+          "yaw_rate_body_rad_s": 0.030006444081664085,
+          "v_longitudinal_m_s": 0.48424002528190613,
+          "v_lateral_m_s": 0.03215795010328293
+        },
+        "fde_median_m": 1.5067059993743896,
+        "fraction_endpoint_under_1m": 0.2840909090909091
+      }
+    },
+    "transformer_minus_lstm_retrained": {
+      "ade_m": {
+        "mean": 0.03198418766260147,
+        "ci95": [
+          -0.06843793168663978,
+          0.13075380325317382
+        ],
+        "transformer_better": 63
+      },
+      "fde_m": {
+        "mean": -0.22582648694515228,
+        "ci95": [
+          -0.5244418710470199,
+          0.06979834232479332
+        ],
+        "transformer_better": 92
+      }
+    },
+    "per_scenario_fde_m": {
+      "accelerate_brake": {
+        "LSTM before": 0.32064512372016907,
+        "LSTM retrained": 0.8305552005767822,
+        "Transformer before": 0.5914316773414612,
+        "Transformer retrained": 0.6351714134216309
+      },
+      "accelerate_coast": {
+        "LSTM before": 2.0414083003997803,
+        "LSTM retrained": 2.9819321632385254,
+        "Transformer before": 1.6666934490203857,
+        "Transformer retrained": 2.189844846725464
+      },
+      "brake_pulses": {
+        "LSTM before": 1.055780053138733,
+        "LSTM retrained": 1.183892011642456,
+        "Transformer before": 0.9190948009490967,
+        "Transformer retrained": 1.4297857284545898
+      },
+      "lane_change": {
+        "LSTM before": 0.9039208889007568,
+        "LSTM retrained": 1.1342811584472656,
+        "Transformer before": 0.5759737491607666,
+        "Transformer retrained": 1.527243733406067
+      },
+      "lane_change_right": {
+        "LSTM before": 0.9422653317451477,
+        "LSTM retrained": 1.1074059009552002,
+        "Transformer before": 0.7522001266479492,
+        "Transformer retrained": 1.246798038482666
+      },
+      "left_turn": {
+        "LSTM before": 0.6853437423706055,
+        "LSTM retrained": 1.417871117591858,
+        "Transformer before": 0.7456250786781311,
+        "Transformer retrained": 1.9638426303863525
+      },
+      "right_turn": {
+        "LSTM before": 1.717157006263733,
+        "LSTM retrained": 1.8190451860427856,
+        "Transformer before": 1.3273565769195557,
+        "Transformer retrained": 2.1870951652526855
+      },
+      "slalom": {
+        "LSTM before": 0.5541625022888184,
+        "LSTM retrained": 1.6733014583587646,
+        "Transformer before": 0.6086852550506592,
+        "Transformer retrained": 0.9083258509635925
+      },
+      "steering_sweep": {
+        "LSTM before": 0.6577444672584534,
+        "LSTM retrained": 1.2879157066345215,
+        "Transformer before": 0.7303618788719177,
+        "Transformer retrained": 1.069185495376587
+      },
+      "throttle_pulses": {
+        "LSTM before": 2.0331125259399414,
+        "LSTM retrained": 1.2012465000152588,
+        "Transformer before": 1.3115626573562622,
+        "Transformer retrained": 1.5441522598266602
+      },
+      "throttle_steps": {
+        "LSTM before": 0.8310413956642151,
+        "LSTM retrained": 1.0074642896652222,
+        "Transformer before": 0.8608530759811401,
+        "Transformer retrained": 0.8286048173904419
+      },
+      "turn_brake": {
+        "LSTM before": 1.276519775390625,
+        "LSTM retrained": 1.5401690006256104,
+        "Transformer before": 0.9918215274810791,
+        "Transformer retrained": 1.8737907409667969
+      },
+      "v2_brake_avoid": {
+        "LSTM before": 1.9041465520858765,
+        "LSTM retrained": 4.370756149291992,
+        "Transformer before": 1.3567227125167847,
+        "Transformer retrained": 2.06270694732666
+      },
+      "v2_chicane": {
+        "LSTM before": 4.901551246643066,
+        "LSTM retrained": 4.693205833435059,
+        "Transformer before": 2.3543620109558105,
+        "Transformer retrained": 2.983670234680176
+      },
+      "v2_double_apex": {
+        "LSTM before": 1.2038633823394775,
+        "LSTM retrained": 1.3184335231781006,
+        "Transformer before": 1.088592529296875,
+        "Transformer retrained": 1.8701092004776
+      },
+      "v2_lift_off": {
+        "LSTM before": 2.5178122520446777,
+        "LSTM retrained": 2.083397388458252,
+        "Transformer before": 2.0085458755493164,
+        "Transformer retrained": 2.232192039489746
+      },
+      "v2_opening": {
+        "LSTM before": 3.3936538696289062,
+        "LSTM retrained": 4.402572154998779,
+        "Transformer before": 1.6892331838607788,
+        "Transformer retrained": 1.5737559795379639
+      },
+      "v2_power_s_bend": {
+        "LSTM before": 4.880732536315918,
+        "LSTM retrained": 4.023077964782715,
+        "Transformer before": 5.256746292114258,
+        "Transformer retrained": 5.456682205200195
+      },
+      "v2_stop_restart": {
+        "LSTM before": 1.3262529373168945,
+        "LSTM retrained": 1.6095569133758545,
+        "Transformer before": 0.8455548882484436,
+        "Transformer retrained": 1.403672456741333
+      },
+      "v2_tight_arc": {
+        "LSTM before": 2.8200902938842773,
+        "LSTM retrained": 3.806220054626465,
+        "Transformer before": 1.470672369003296,
+        "Transformer retrained": 2.428361415863037
+      },
+      "v2_tightening": {
+        "LSTM before": 3.235241651535034,
+        "LSTM retrained": 3.721942901611328,
+        "Transformer before": 3.4580235481262207,
+        "Transformer retrained": 3.5571322441101074
+      },
+      "v2_trail_braking": {
+        "LSTM before": 4.421916961669922,
+        "LSTM retrained": 4.143643379211426,
+        "Transformer before": 4.884552955627441,
+        "Transformer retrained": 5.417580604553223
+      }
+    }
+  },
+  "30s": {
+    "models": {
+      "LSTM before": {
+        "episodes": 80,
+        "ade_m": 17.578166961669922,
+        "fde_m": 47.276466369628906,
+        "fde_p95_m": 104.19645690917969,
+        "worst_fde_m": 125.14446258544922,
+        "heading_final_mae_deg": 18.318973541259766,
+        "state_mae": {
+          "body_roll_rad": 0.005068469792604446,
+          "body_pitch_rad": 0.006193260196596384,
+          "yaw_rate_body_rad_s": 0.03939120098948479,
+          "v_longitudinal_m_s": 1.455958604812622,
+          "v_lateral_m_s": 0.05709359049797058
+        },
+        "fde_median_m": 41.48666763305664,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM retrained": {
+        "episodes": 80,
+        "ade_m": 6.3598761558532715,
+        "fde_m": 15.824058532714844,
+        "fde_p95_m": 35.62559509277344,
+        "worst_fde_m": 50.161563873291016,
+        "heading_final_mae_deg": 6.958338737487793,
+        "state_mae": {
+          "body_roll_rad": 0.005120179150253534,
+          "body_pitch_rad": 0.005731414072215557,
+          "yaw_rate_body_rad_s": 0.030208216980099678,
+          "v_longitudinal_m_s": 0.7946619391441345,
+          "v_lateral_m_s": 0.05440318211913109
+        },
+        "fde_median_m": 13.851356506347656,
+        "fraction_endpoint_under_1m": 0.025
+      },
+      "Transformer before": {
+        "episodes": 80,
+        "ade_m": 40.56835174560547,
+        "fde_m": 139.25637817382812,
+        "fde_p95_m": 244.67979431152344,
+        "worst_fde_m": 290.9344177246094,
+        "heading_final_mae_deg": 401.0379333496094,
+        "state_mae": {
+          "body_roll_rad": 0.03243846073746681,
+          "body_pitch_rad": 0.054423533380031586,
+          "yaw_rate_body_rad_s": 0.28664469718933105,
+          "v_longitudinal_m_s": 3.2812864780426025,
+          "v_lateral_m_s": 0.36139923334121704
+        },
+        "fde_median_m": 134.4580841064453,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "Transformer retrained": {
+        "episodes": 80,
+        "ade_m": 17.2092342376709,
+        "fde_m": 32.00370407104492,
+        "fde_p95_m": 66.63343048095703,
+        "worst_fde_m": 95.99723052978516,
+        "heading_final_mae_deg": 77.94322204589844,
+        "state_mae": {
+          "body_roll_rad": 0.011874153278768063,
+          "body_pitch_rad": 0.014630298130214214,
+          "yaw_rate_body_rad_s": 0.1013040840625763,
+          "v_longitudinal_m_s": 2.01873517036438,
+          "v_lateral_m_s": 0.15072722733020782
+        },
+        "fde_median_m": 28.51256561279297,
+        "fraction_endpoint_under_1m": 0.0
+      }
+    },
+    "transformer_minus_lstm_retrained": {
+      "ade_m": {
+        "mean": 10.849357604980469,
+        "ci95": [
+          9.292432570457459,
+          12.567592358589172
+        ],
+        "transformer_better": 2
+      },
+      "fde_m": {
+        "mean": 16.17964744567871,
+        "ci95": [
+          12.068580889701844,
+          20.373991155624385
+        ],
+        "transformer_better": 16
+      }
+    },
+    "per_scenario_fde_m": {
+      "brake_release": {
+        "LSTM before": 24.478965759277344,
+        "LSTM retrained": 9.071078300476074,
+        "Transformer before": 88.75210571289062,
+        "Transformer retrained": 46.740013122558594
+      },
+      "coast_recovery": {
+        "LSTM before": 64.6957015991211,
+        "LSTM retrained": 25.38079833984375,
+        "Transformer before": 228.46060180664062,
+        "Transformer retrained": 39.90836715698242
+      },
+      "complex_bends": {
+        "LSTM before": 44.718727111816406,
+        "LSTM retrained": 16.530086517333984,
+        "Transformer before": 165.31268310546875,
+        "Transformer retrained": 24.554607391357422
+      },
+      "corner_lift": {
+        "LSTM before": 46.03874206542969,
+        "LSTM retrained": 13.822957992553711,
+        "Transformer before": 140.18112182617188,
+        "Transformer retrained": 31.975122451782227
+      },
+      "double_avoid": {
+        "LSTM before": 66.62458038330078,
+        "LSTM retrained": 18.9400634765625,
+        "Transformer before": 123.47428131103516,
+        "Transformer retrained": 26.42839813232422
+      },
+      "linked_hairpins": {
+        "LSTM before": 64.57408905029297,
+        "LSTM retrained": 21.01706314086914,
+        "Transformer before": 60.116302490234375,
+        "Transformer retrained": 40.597434997558594
+      },
+      "long_sweep": {
+        "LSTM before": 35.33055877685547,
+        "LSTM retrained": 8.351788520812988,
+        "Transformer before": 118.70278930664062,
+        "Transformer retrained": 26.016021728515625
+      },
+      "multi_stop": {
+        "LSTM before": 25.33304214477539,
+        "LSTM retrained": 6.392128944396973,
+        "Transformer before": 105.98250579833984,
+        "Transformer retrained": 24.6951904296875
+      },
+      "power_steps": {
+        "LSTM before": 16.552391052246094,
+        "LSTM retrained": 14.771000862121582,
+        "Transformer before": 140.10894775390625,
+        "Transformer retrained": 15.406818389892578
+      },
+      "variable_slalom": {
+        "LSTM before": 84.4178695678711,
+        "LSTM retrained": 23.963600158691406,
+        "Transformer before": 221.47247314453125,
+        "Transformer retrained": 43.71507263183594
+      }
+    }
+  }
+}
