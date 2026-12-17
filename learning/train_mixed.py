@@ -40,20 +40,21 @@ def prepare_mixed(dataset, seed):
 
 class LSTMTrainer:
     """Expose the NumPy LSTM's exact gradients to a PyTorch optimizer."""
+    cls = LSTM
     default, filename, clip, decay = HERE / 'trained_v2/best.npz', 'best.npz', 5., 1e-5
 
-    def __init__(self, checkpoint):
-        self.model = LSTM.load(checkpoint)[0]
+    def __init__(self, model):
+        self.model = model
         self.shared = {k: torch.from_numpy(v).requires_grad_() for k, v in self.model.p.items()}  # shared memory
 
     def parameters(self):
         return list(self.shared.values())
 
-    def backward(self, u, s):
+    def backward(self, u, s, drift=1.):
         prediction, cache = self.model.forward(u[:, :-1], s[:, 0], True)
         difference = (prediction - s) / self.model.std
         xy, heading, _ = np_geometry(s)
-        path_loss, path_gradient = trajectory_loss_gradient(prediction, xy, heading)
+        path_loss, path_gradient = trajectory_loss_gradient(prediction, xy, heading, drift)
         gradient = self.model.backward(2 * difference / (difference.size * self.model.std) + path_gradient, cache)
         for k, v in gradient.items():
             self.shared[k].grad = torch.from_numpy(np.asarray(v, np.float32))
@@ -64,19 +65,20 @@ class LSTMTrainer:
 
 
 class TransformerTrainer:
+    cls = DynamicsTransformer
     default, filename, clip, decay = HERE / 'trained_transformer/best.pt', 'best.pt', 1., .01
 
-    def __init__(self, checkpoint):
-        self.model = DynamicsTransformer.load(checkpoint)[0]
+    def __init__(self, model):
+        self.model = model
 
     def parameters(self):
         return list(self.model.parameters())
 
-    def backward(self, u, s):
+    def backward(self, u, s, drift=1.):
         self.model.train()
         u, s = torch.from_numpy(u), torch.from_numpy(s)
         prediction = self.model(u[:, :-1], s[:, 0])
-        loss = ((prediction - s) / self.model.std).square().mean() + trajectory_loss(prediction, *geometry(s))
+        loss = ((prediction - s) / self.model.std).square().mean() + drift * trajectory_loss(prediction, *geometry(s))
         loss.backward()
         return loss.item()
 
@@ -97,7 +99,7 @@ def main():
     torch.manual_seed(args.seed)
     rng = np.random.default_rng(args.seed)
     kind = {'lstm': LSTMTrainer, 'transformer': TransformerTrainer}[args.model]
-    trainer = kind(kind.default)
+    trainer = kind(kind.cls.load(kind.default)[0])
     splits, sets = prepare_mixed(args.dataset, args.seed)
     (args.output / 'split.json').write_text(json.dumps(
         {h: {k: [{'file': e['file'], 'scenario': e['scenario']} for e in v] for k, v in split.items()}
