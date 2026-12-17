@@ -1,0 +1,408 @@
+{
+  "train": [
+    {
+      "file": "021_long_sweep_02.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "041_long_sweep_04.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "051_long_sweep_05.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "081_long_sweep_08.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "031_long_sweep_03.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "061_long_sweep_06.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "011_long_sweep_01.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "032_multi_stop_03.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "072_multi_stop_07.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "002_multi_stop_00.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "052_multi_stop_05.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "092_multi_stop_09.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "022_multi_stop_02.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "012_multi_stop_01.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "013_linked_hairpins_01.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "083_linked_hairpins_08.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "063_linked_hairpins_06.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "053_linked_hairpins_05.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "033_linked_hairpins_03.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "073_linked_hairpins_07.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "003_linked_hairpins_00.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "024_double_avoid_02.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "064_double_avoid_06.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "014_double_avoid_01.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "084_double_avoid_08.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "044_double_avoid_04.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "094_double_avoid_09.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "034_double_avoid_03.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "055_coast_recovery_05.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "075_coast_recovery_07.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "025_coast_recovery_02.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "085_coast_recovery_08.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "005_coast_recovery_00.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "035_coast_recovery_03.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "095_coast_recovery_09.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "066_variable_slalom_06.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "016_variable_slalom_01.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "056_variable_slalom_05.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "086_variable_slalom_08.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "096_variable_slalom_09.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "006_variable_slalom_00.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "036_variable_slalom_03.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "017_brake_release_01.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "097_brake_release_09.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "047_brake_release_04.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "027_brake_release_02.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "057_brake_release_05.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "067_brake_release_06.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "037_brake_release_03.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "048_corner_lift_04.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "038_corner_lift_03.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "018_corner_lift_01.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "028_corner_lift_02.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "068_corner_lift_06.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "098_corner_lift_09.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "088_corner_lift_08.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "079_power_steps_07.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "009_power_steps_00.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "019_power_steps_01.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "089_power_steps_08.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "039_power_steps_03.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "069_power_steps_06.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "049_power_steps_04.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "040_complex_bends_03.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "010_complex_bends_00.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "030_complex_bends_02.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "090_complex_bends_08.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "020_complex_bends_01.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "070_complex_bends_06.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "100_complex_bends_09.csv",
+      "scenario": "complex_bends"
+    }
+  ],
+  "validation": [
+    {
+      "file": "001_long_sweep_00.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "062_multi_stop_06.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "093_linked_hairpins_09.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "074_double_avoid_07.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "065_coast_recovery_06.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "076_variable_slalom_07.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "007_brake_release_00.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "058_corner_lift_05.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "029_power_steps_02.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "050_complex_bends_04.csv",
+      "scenario": "complex_bends"
+    }
+  ],
+  "test": [
+    {
+      "file": "091_long_sweep_09.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "071_long_sweep_07.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "082_multi_stop_08.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "042_multi_stop_04.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "023_linked_hairpins_02.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "043_linked_hairpins_04.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "054_double_avoid_05.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "004_double_avoid_00.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "015_coast_recovery_01.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "045_coast_recovery_04.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "046_variable_slalom_04.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "026_variable_slalom_02.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "087_brake_release_08.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "077_brake_release_07.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "008_corner_lift_00.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "078_corner_lift_07.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "099_power_steps_09.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "059_power_steps_05.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "060_complex_bends_05.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "080_complex_bends_07.csv",
+      "scenario": "complex_bends"
+    }
+  ]
+}

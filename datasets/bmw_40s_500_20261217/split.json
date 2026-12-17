@@ -1,0 +1,2008 @@
+{
+  "train": [
+    {
+      "file": "1851_long_sweep_025.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1831_long_sweep_023.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1791_long_sweep_019.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1711_long_sweep_011.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1641_long_sweep_004.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2051_long_sweep_045.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1861_long_sweep_026.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1691_long_sweep_009.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1891_long_sweep_029.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1761_long_sweep_016.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1911_long_sweep_031.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1811_long_sweep_021.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1721_long_sweep_012.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1631_long_sweep_003.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1991_long_sweep_039.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1981_long_sweep_038.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1701_long_sweep_010.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1841_long_sweep_024.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1951_long_sweep_035.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1601_long_sweep_000.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2031_long_sweep_043.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1781_long_sweep_018.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1931_long_sweep_033.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2081_long_sweep_048.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2011_long_sweep_041.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1901_long_sweep_030.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1881_long_sweep_028.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1801_long_sweep_020.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1821_long_sweep_022.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2021_long_sweep_042.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2061_long_sweep_046.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1961_long_sweep_036.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1921_long_sweep_032.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2041_long_sweep_044.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1731_long_sweep_013.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2022_multi_stop_042.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "2012_multi_stop_041.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1732_multi_stop_013.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1692_multi_stop_009.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1792_multi_stop_019.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1892_multi_stop_029.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1612_multi_stop_001.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1602_multi_stop_000.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1752_multi_stop_015.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1632_multi_stop_003.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1882_multi_stop_028.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1702_multi_stop_010.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1982_multi_stop_038.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1822_multi_stop_022.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1762_multi_stop_016.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "2052_multi_stop_045.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "2082_multi_stop_048.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1772_multi_stop_017.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1852_multi_stop_025.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1972_multi_stop_037.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1902_multi_stop_030.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1812_multi_stop_021.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1922_multi_stop_032.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1912_multi_stop_031.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1872_multi_stop_027.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "2092_multi_stop_049.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1712_multi_stop_011.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1862_multi_stop_026.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1802_multi_stop_020.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1932_multi_stop_033.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1682_multi_stop_008.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "2072_multi_stop_047.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1662_multi_stop_006.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "2032_multi_stop_043.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "2062_multi_stop_046.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1823_linked_hairpins_022.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1783_linked_hairpins_018.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1703_linked_hairpins_010.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1743_linked_hairpins_014.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1773_linked_hairpins_017.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1793_linked_hairpins_019.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1663_linked_hairpins_006.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1903_linked_hairpins_030.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1833_linked_hairpins_023.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1603_linked_hairpins_000.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1863_linked_hairpins_026.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1813_linked_hairpins_021.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1973_linked_hairpins_037.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2003_linked_hairpins_040.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1993_linked_hairpins_039.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1923_linked_hairpins_032.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1723_linked_hairpins_012.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2033_linked_hairpins_043.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2073_linked_hairpins_047.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1653_linked_hairpins_005.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2063_linked_hairpins_046.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1883_linked_hairpins_028.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1633_linked_hairpins_003.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1613_linked_hairpins_001.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1843_linked_hairpins_024.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1623_linked_hairpins_002.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2083_linked_hairpins_048.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1933_linked_hairpins_033.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1643_linked_hairpins_004.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1673_linked_hairpins_007.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1713_linked_hairpins_011.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2023_linked_hairpins_042.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1873_linked_hairpins_027.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1983_linked_hairpins_038.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1943_linked_hairpins_034.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2084_double_avoid_048.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1884_double_avoid_028.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1654_double_avoid_005.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1734_double_avoid_013.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1974_double_avoid_037.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1844_double_avoid_024.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1824_double_avoid_022.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "2014_double_avoid_041.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1874_double_avoid_027.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1774_double_avoid_017.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1744_double_avoid_014.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1684_double_avoid_008.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1814_double_avoid_021.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1944_double_avoid_034.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "2054_double_avoid_045.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1644_double_avoid_004.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1914_double_avoid_031.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1904_double_avoid_030.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1994_double_avoid_039.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1624_double_avoid_002.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1784_double_avoid_018.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1954_double_avoid_035.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1614_double_avoid_001.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1674_double_avoid_007.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1964_double_avoid_036.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1854_double_avoid_025.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1864_double_avoid_026.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "2034_double_avoid_043.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1634_double_avoid_003.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1984_double_avoid_038.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1754_double_avoid_015.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1804_double_avoid_020.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "2074_double_avoid_047.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1934_double_avoid_033.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "2094_double_avoid_049.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1865_coast_recovery_026.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1905_coast_recovery_030.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1835_coast_recovery_023.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1785_coast_recovery_018.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1995_coast_recovery_039.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1855_coast_recovery_025.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1925_coast_recovery_032.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1695_coast_recovery_009.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1655_coast_recovery_005.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1735_coast_recovery_013.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1715_coast_recovery_011.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1895_coast_recovery_029.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "2085_coast_recovery_048.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1805_coast_recovery_020.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1725_coast_recovery_012.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1795_coast_recovery_019.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1845_coast_recovery_024.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1825_coast_recovery_022.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1915_coast_recovery_031.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1775_coast_recovery_017.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1665_coast_recovery_006.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "2055_coast_recovery_045.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "2025_coast_recovery_042.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1685_coast_recovery_008.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "2065_coast_recovery_046.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1765_coast_recovery_016.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1625_coast_recovery_002.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1705_coast_recovery_010.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1875_coast_recovery_027.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "2015_coast_recovery_041.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "2075_coast_recovery_047.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1945_coast_recovery_034.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1965_coast_recovery_036.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1635_coast_recovery_003.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "2035_coast_recovery_043.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1926_variable_slalom_032.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1706_variable_slalom_010.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1766_variable_slalom_016.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1786_variable_slalom_018.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1906_variable_slalom_030.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1696_variable_slalom_009.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1796_variable_slalom_019.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1996_variable_slalom_039.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "2016_variable_slalom_041.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "2086_variable_slalom_048.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1746_variable_slalom_014.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1866_variable_slalom_026.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "2036_variable_slalom_043.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1826_variable_slalom_022.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1956_variable_slalom_035.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1986_variable_slalom_038.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1916_variable_slalom_031.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1806_variable_slalom_020.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1856_variable_slalom_025.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1616_variable_slalom_001.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "2046_variable_slalom_044.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1936_variable_slalom_033.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1836_variable_slalom_023.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1966_variable_slalom_036.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1736_variable_slalom_013.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1656_variable_slalom_005.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1676_variable_slalom_007.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "2006_variable_slalom_040.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1846_variable_slalom_024.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1976_variable_slalom_037.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1626_variable_slalom_002.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1606_variable_slalom_000.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1636_variable_slalom_003.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "2076_variable_slalom_047.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "2026_variable_slalom_042.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1697_brake_release_009.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "2027_brake_release_042.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1917_brake_release_031.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1747_brake_release_014.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "2057_brake_release_045.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "2007_brake_release_040.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1607_brake_release_000.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1887_brake_release_028.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1987_brake_release_038.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1847_brake_release_024.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1957_brake_release_035.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1727_brake_release_012.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1777_brake_release_017.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1867_brake_release_026.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1827_brake_release_022.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1877_brake_release_027.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1997_brake_release_039.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "2087_brake_release_048.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1667_brake_release_006.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1687_brake_release_008.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "2017_brake_release_041.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1767_brake_release_016.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1837_brake_release_023.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "2047_brake_release_044.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1817_brake_release_021.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1737_brake_release_013.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1627_brake_release_002.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1897_brake_release_029.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1617_brake_release_001.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1797_brake_release_019.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1787_brake_release_018.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1947_brake_release_034.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1677_brake_release_007.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1857_brake_release_025.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1757_brake_release_015.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1898_corner_lift_029.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1868_corner_lift_026.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1878_corner_lift_027.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1658_corner_lift_005.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1718_corner_lift_011.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1628_corner_lift_002.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1678_corner_lift_007.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1728_corner_lift_012.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1858_corner_lift_025.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2068_corner_lift_046.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1808_corner_lift_020.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1618_corner_lift_001.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1968_corner_lift_036.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1738_corner_lift_013.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1748_corner_lift_014.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2028_corner_lift_042.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2048_corner_lift_044.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1918_corner_lift_031.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1848_corner_lift_024.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1818_corner_lift_021.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2018_corner_lift_041.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1978_corner_lift_037.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1998_corner_lift_039.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1698_corner_lift_009.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2098_corner_lift_049.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2058_corner_lift_045.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1778_corner_lift_017.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2038_corner_lift_043.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1908_corner_lift_030.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2008_corner_lift_040.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1638_corner_lift_003.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2088_corner_lift_048.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2078_corner_lift_047.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1668_corner_lift_006.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1988_corner_lift_038.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1769_power_steps_016.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1759_power_steps_015.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1969_power_steps_036.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "2019_power_steps_041.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1869_power_steps_026.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1809_power_steps_020.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1709_power_steps_010.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1659_power_steps_005.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1929_power_steps_032.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "2089_power_steps_048.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1849_power_steps_024.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1749_power_steps_014.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1729_power_steps_012.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1939_power_steps_033.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1789_power_steps_018.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1829_power_steps_022.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "2039_power_steps_043.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1739_power_steps_013.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1779_power_steps_017.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1909_power_steps_030.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1639_power_steps_003.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1919_power_steps_031.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "2049_power_steps_044.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1819_power_steps_021.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1669_power_steps_006.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1719_power_steps_011.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1619_power_steps_001.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1989_power_steps_038.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1859_power_steps_025.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1899_power_steps_029.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1889_power_steps_028.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1999_power_steps_039.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1799_power_steps_019.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "2009_power_steps_040.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1689_power_steps_008.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1760_complex_bends_015.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2090_complex_bends_048.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1890_complex_bends_028.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1990_complex_bends_038.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1680_complex_bends_007.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1770_complex_bends_016.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1840_complex_bends_023.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2050_complex_bends_044.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1950_complex_bends_034.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2030_complex_bends_042.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2010_complex_bends_040.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1670_complex_bends_006.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1810_complex_bends_020.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2080_complex_bends_047.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1700_complex_bends_009.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1930_complex_bends_032.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1880_complex_bends_027.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1720_complex_bends_011.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1740_complex_bends_013.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1920_complex_bends_031.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2000_complex_bends_039.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2100_complex_bends_049.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1790_complex_bends_018.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1660_complex_bends_005.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1690_complex_bends_008.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1640_complex_bends_003.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1610_complex_bends_000.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1710_complex_bends_010.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1940_complex_bends_033.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1870_complex_bends_026.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1970_complex_bends_036.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1980_complex_bends_037.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2040_complex_bends_043.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1960_complex_bends_035.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1650_complex_bends_004.csv",
+      "scenario": "complex_bends"
+    }
+  ],
+  "validation": [
+    {
+      "file": "2091_long_sweep_049.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2071_long_sweep_047.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1621_long_sweep_002.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1871_long_sweep_027.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1971_long_sweep_037.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1651_long_sweep_005.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1941_long_sweep_034.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2042_multi_stop_044.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1742_multi_stop_014.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1622_multi_stop_002.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1642_multi_stop_004.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1722_multi_stop_012.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1962_multi_stop_036.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1832_multi_stop_023.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1953_linked_hairpins_035.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1753_linked_hairpins_015.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1683_linked_hairpins_008.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1763_linked_hairpins_016.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1693_linked_hairpins_009.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1893_linked_hairpins_029.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2043_linked_hairpins_044.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1834_double_avoid_023.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1694_double_avoid_009.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1724_double_avoid_012.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "2024_double_avoid_042.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1794_double_avoid_019.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "2004_double_avoid_040.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1664_double_avoid_006.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1605_coast_recovery_000.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1985_coast_recovery_038.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "2005_coast_recovery_040.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "2045_coast_recovery_044.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1955_coast_recovery_035.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1975_coast_recovery_037.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1615_coast_recovery_001.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1646_variable_slalom_004.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "2096_variable_slalom_049.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1896_variable_slalom_029.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1776_variable_slalom_017.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1716_variable_slalom_011.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1876_variable_slalom_027.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1686_variable_slalom_008.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1967_brake_release_036.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1647_brake_release_004.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1717_brake_release_011.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1657_brake_release_005.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "2037_brake_release_043.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "2067_brake_release_046.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1707_brake_release_010.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1958_corner_lift_035.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1608_corner_lift_000.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1938_corner_lift_033.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1798_corner_lift_019.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1948_corner_lift_034.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1888_corner_lift_028.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1708_corner_lift_010.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "2079_power_steps_047.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "2029_power_steps_042.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "2069_power_steps_046.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1979_power_steps_037.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1839_power_steps_023.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1629_power_steps_002.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1949_power_steps_034.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1780_complex_bends_017.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1820_complex_bends_021.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1860_complex_bends_025.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2060_complex_bends_045.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1620_complex_bends_001.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2020_complex_bends_041.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "2070_complex_bends_046.csv",
+      "scenario": "complex_bends"
+    }
+  ],
+  "test": [
+    {
+      "file": "1661_long_sweep_006.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1681_long_sweep_008.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1741_long_sweep_014.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1751_long_sweep_015.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1771_long_sweep_017.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1611_long_sweep_001.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1671_long_sweep_007.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "2001_long_sweep_040.csv",
+      "scenario": "long_sweep"
+    },
+    {
+      "file": "1992_multi_stop_039.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "2002_multi_stop_040.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1782_multi_stop_018.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1952_multi_stop_035.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1652_multi_stop_005.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1842_multi_stop_024.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1672_multi_stop_007.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1942_multi_stop_034.csv",
+      "scenario": "multi_stop"
+    },
+    {
+      "file": "1853_linked_hairpins_025.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1913_linked_hairpins_031.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2013_linked_hairpins_041.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2093_linked_hairpins_049.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1803_linked_hairpins_020.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2053_linked_hairpins_045.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1963_linked_hairpins_036.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "1733_linked_hairpins_013.csv",
+      "scenario": "linked_hairpins"
+    },
+    {
+      "file": "2044_double_avoid_044.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1714_double_avoid_011.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1924_double_avoid_032.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1764_double_avoid_016.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "2064_double_avoid_046.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1604_double_avoid_000.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1894_double_avoid_029.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1704_double_avoid_010.csv",
+      "scenario": "double_avoid"
+    },
+    {
+      "file": "1815_coast_recovery_021.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1645_coast_recovery_004.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1745_coast_recovery_014.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1755_coast_recovery_015.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1675_coast_recovery_007.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "2095_coast_recovery_049.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1935_coast_recovery_033.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1885_coast_recovery_028.csv",
+      "scenario": "coast_recovery"
+    },
+    {
+      "file": "1886_variable_slalom_028.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1946_variable_slalom_034.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "2056_variable_slalom_045.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1726_variable_slalom_012.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1756_variable_slalom_015.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1666_variable_slalom_006.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1816_variable_slalom_021.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "2066_variable_slalom_046.csv",
+      "scenario": "variable_slalom"
+    },
+    {
+      "file": "1937_brake_release_033.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1927_brake_release_032.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1907_brake_release_030.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1977_brake_release_037.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "2097_brake_release_049.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1637_brake_release_003.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1807_brake_release_020.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "2077_brake_release_047.csv",
+      "scenario": "brake_release"
+    },
+    {
+      "file": "1788_corner_lift_018.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1838_corner_lift_023.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1758_corner_lift_015.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1648_corner_lift_004.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1828_corner_lift_022.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1688_corner_lift_008.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1768_corner_lift_016.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1928_corner_lift_032.csv",
+      "scenario": "corner_lift"
+    },
+    {
+      "file": "1699_power_steps_009.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1649_power_steps_004.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1679_power_steps_007.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1609_power_steps_000.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "2099_power_steps_049.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1879_power_steps_027.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "2059_power_steps_045.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1959_power_steps_035.csv",
+      "scenario": "power_steps"
+    },
+    {
+      "file": "1800_complex_bends_019.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1830_complex_bends_022.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1900_complex_bends_029.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1730_complex_bends_012.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1750_complex_bends_014.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1910_complex_bends_030.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1630_complex_bends_002.csv",
+      "scenario": "complex_bends"
+    },
+    {
+      "file": "1850_complex_bends_024.csv",
+      "scenario": "complex_bends"
+    }
+  ]
+}
