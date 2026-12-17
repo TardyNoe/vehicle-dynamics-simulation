@@ -1,0 +1,292 @@
+{
+  "models": {
+    "lstm BMW only": {
+      "episodes": 20,
+      "ade_m": 67.87591552734375,
+      "fde_m": 135.88919067382812,
+      "fde_p95_m": 212.42971801757812,
+      "worst_fde_m": 239.8070831298828,
+      "heading_final_mae_deg": 19.973636627197266,
+      "state_mae": {
+        "body_roll_rad": 0.0058676027692854404,
+        "body_pitch_rad": 0.010792816057801247,
+        "yaw_rate_body_rad_s": 0.06511654704809189,
+        "v_longitudinal_m_s": 5.562467098236084,
+        "v_lateral_m_s": 0.03837819769978523
+      },
+      "fde_median_m": 138.31658935546875,
+      "fraction_endpoint_under_1m": 0.0
+    },
+    "lstm fine-tuned": {
+      "episodes": 20,
+      "ade_m": 4.25862979888916,
+      "fde_m": 8.65293025970459,
+      "fde_p95_m": 15.145895004272461,
+      "worst_fde_m": 18.93831443786621,
+      "heading_final_mae_deg": 3.299943208694458,
+      "state_mae": {
+        "body_roll_rad": 0.007009479217231274,
+        "body_pitch_rad": 0.010852870531380177,
+        "yaw_rate_body_rad_s": 0.020955560728907585,
+        "v_longitudinal_m_s": 0.6789988875389099,
+        "v_lateral_m_s": 0.0307823047041893
+      },
+      "fde_median_m": 8.196266174316406,
+      "fraction_endpoint_under_1m": 0.05
+    },
+    "lstm bus only": {
+      "episodes": 20,
+      "ade_m": 8.37331485748291,
+      "fde_m": 12.020227432250977,
+      "fde_p95_m": 22.51019287109375,
+      "worst_fde_m": 25.584638595581055,
+      "heading_final_mae_deg": 16.400911331176758,
+      "state_mae": {
+        "body_roll_rad": 0.015957636758685112,
+        "body_pitch_rad": 0.0034537380561232567,
+        "yaw_rate_body_rad_s": 0.08125052601099014,
+        "v_longitudinal_m_s": 0.8588931560516357,
+        "v_lateral_m_s": 0.0749676451086998
+      },
+      "fde_median_m": 10.842143058776855,
+      "fraction_endpoint_under_1m": 0.0
+    },
+    "transformer BMW only": {
+      "episodes": 20,
+      "ade_m": 69.45600128173828,
+      "fde_m": 123.56382751464844,
+      "fde_p95_m": 174.59642028808594,
+      "worst_fde_m": 197.08993530273438,
+      "heading_final_mae_deg": 84.1815185546875,
+      "state_mae": {
+        "body_roll_rad": 0.01303104218095541,
+        "body_pitch_rad": 0.018622081726789474,
+        "yaw_rate_body_rad_s": 0.08990418165922165,
+        "v_longitudinal_m_s": 4.889313697814941,
+        "v_lateral_m_s": 0.17232197523117065
+      },
+      "fde_median_m": 127.85150146484375,
+      "fraction_endpoint_under_1m": 0.0
+    },
+    "transformer fine-tuned": {
+      "episodes": 20,
+      "ade_m": 3.73716139793396,
+      "fde_m": 7.1286139488220215,
+      "fde_p95_m": 17.022436141967773,
+      "worst_fde_m": 19.947954177856445,
+      "heading_final_mae_deg": 8.672740936279297,
+      "state_mae": {
+        "body_roll_rad": 0.007041594013571739,
+        "body_pitch_rad": 0.003406956559047103,
+        "yaw_rate_body_rad_s": 0.04113484546542168,
+        "v_longitudinal_m_s": 0.4730531871318817,
+        "v_lateral_m_s": 0.06484206020832062
+      },
+      "fde_median_m": 5.810599327087402,
+      "fraction_endpoint_under_1m": 0.0
+    },
+    "transformer bus only": {
+      "episodes": 20,
+      "ade_m": 6.1700239181518555,
+      "fde_m": 8.697096824645996,
+      "fde_p95_m": 18.434043884277344,
+      "worst_fde_m": 20.673629760742188,
+      "heading_final_mae_deg": 12.935720443725586,
+      "state_mae": {
+        "body_roll_rad": 0.010415006428956985,
+        "body_pitch_rad": 0.003555070608854294,
+        "yaw_rate_body_rad_s": 0.06566797941923141,
+        "v_longitudinal_m_s": 0.5131886601448059,
+        "v_lateral_m_s": 0.05313599109649658
+      },
+      "fde_median_m": 7.43201208114624,
+      "fraction_endpoint_under_1m": 0.0
+    }
+  },
+  "validation": {
+    "lstm fine-tuned": {
+      "chosen": "lstm_finetune_lr0.0005",
+      "runs": {
+        "lstm_finetune_lr0.0005": {
+          "score": 7.487811088562012,
+          "epoch": 150,
+          "last_epoch": 150,
+          "fde_m": 6.893130302429199
+        },
+        "lstm_finetune_lr0.002": {
+          "score": 8.610422849655151,
+          "epoch": 90,
+          "last_epoch": 150,
+          "fde_m": 7.458605766296387
+        }
+      }
+    },
+    "lstm bus only": {
+      "chosen": "lstm_scratch_lr0.002",
+      "runs": {
+        "lstm_scratch_lr0.0005": {
+          "score": 19.34341917037964,
+          "epoch": 140,
+          "last_epoch": 150,
+          "fde_m": 10.597638130187988
+        },
+        "lstm_scratch_lr0.002": {
+          "score": 12.425286102294923,
+          "epoch": 110,
+          "last_epoch": 150,
+          "fde_m": 7.831084251403809
+        }
+      }
+    },
+    "transformer fine-tuned": {
+      "chosen": "transformer_finetune_lr0.002",
+      "runs": {
+        "transformer_finetune_lr0.0005": {
+          "score": 8.834769010543823,
+          "epoch": 150,
+          "last_epoch": 150,
+          "fde_m": 8.027575492858887
+        },
+        "transformer_finetune_lr0.002": {
+          "score": 8.339348745346069,
+          "epoch": 150,
+          "last_epoch": 150,
+          "fde_m": 6.998434543609619
+        }
+      }
+    },
+    "transformer bus only": {
+      "chosen": "transformer_scratch_lr0.0005",
+      "runs": {
+        "transformer_scratch_lr0.0005": {
+          "score": 11.31098575592041,
+          "epoch": 150,
+          "last_epoch": 150,
+          "fde_m": 8.109891891479492
+        },
+        "transformer_scratch_lr0.002": {
+          "score": 12.04792423248291,
+          "epoch": 150,
+          "last_epoch": 150,
+          "fde_m": 8.984086990356445
+        }
+      }
+    }
+  },
+  "paired_fde_m": {
+    "lstm fine-tuned minus lstm bus only": {
+      "mean": -3.3672962188720703,
+      "ci95": [
+        -6.569183123111725,
+        -0.08948300369083995
+      ],
+      "first_better": 12
+    },
+    "transformer fine-tuned minus transformer bus only": {
+      "mean": -1.5684832334518433,
+      "ci95": [
+        -3.260396218299866,
+        0.07800176627933832
+      ],
+      "first_better": 12
+    },
+    "transformer fine-tuned minus lstm fine-tuned": {
+      "mean": -1.5243160724639893,
+      "ci95": [
+        -4.31670583486557,
+        1.2440783083438869
+      ],
+      "first_better": 11
+    },
+    "transformer bus only minus lstm bus only": {
+      "mean": -3.323129177093506,
+      "ci95": [
+        -6.4036154508590695,
+        -0.3927198328077795
+      ],
+      "first_better": 12
+    }
+  },
+  "per_scenario_fde_m": {
+    "brake_release": {
+      "lstm BMW only": 32.976959228515625,
+      "lstm fine-tuned": 15.55296802520752,
+      "lstm bus only": 10.51226806640625,
+      "transformer BMW only": 91.07209777832031,
+      "transformer fine-tuned": 7.304615020751953,
+      "transformer bus only": 10.782062530517578
+    },
+    "coast_recovery": {
+      "lstm BMW only": 203.6218719482422,
+      "lstm fine-tuned": 9.873136520385742,
+      "lstm bus only": 10.932390213012695,
+      "transformer BMW only": 132.62518310546875,
+      "transformer fine-tuned": 2.9375758171081543,
+      "transformer bus only": 3.3424501419067383
+    },
+    "complex_bends": {
+      "lstm BMW only": 155.92945861816406,
+      "lstm fine-tuned": 6.911001205444336,
+      "lstm bus only": 13.96740436553955,
+      "transformer BMW only": 150.20623779296875,
+      "transformer fine-tuned": 5.491637229919434,
+      "transformer bus only": 4.092294692993164
+    },
+    "corner_lift": {
+      "lstm BMW only": 205.23516845703125,
+      "lstm fine-tuned": 4.233667373657227,
+      "lstm bus only": 13.741510391235352,
+      "transformer BMW only": 173.42996215820312,
+      "transformer fine-tuned": 9.461071014404297,
+      "transformer bus only": 11.56092357635498
+    },
+    "double_avoid": {
+      "lstm BMW only": 120.50398254394531,
+      "lstm fine-tuned": 9.244678497314453,
+      "lstm bus only": 13.726459503173828,
+      "transformer BMW only": 119.54409790039062,
+      "transformer fine-tuned": 12.996591567993164,
+      "transformer bus only": 9.32715129852295
+    },
+    "linked_hairpins": {
+      "lstm BMW only": 107.6849365234375,
+      "lstm fine-tuned": 9.970073699951172,
+      "lstm bus only": 17.098636627197266,
+      "transformer BMW only": 136.28079223632812,
+      "transformer fine-tuned": 14.470010757446289,
+      "transformer bus only": 17.699417114257812
+    },
+    "long_sweep": {
+      "lstm BMW only": 103.50527954101562,
+      "lstm fine-tuned": 3.10199236869812,
+      "lstm bus only": 13.688434600830078,
+      "transformer BMW only": 80.1229248046875,
+      "transformer fine-tuned": 4.5629072189331055,
+      "transformer bus only": 7.174595832824707
+    },
+    "multi_stop": {
+      "lstm BMW only": 78.02818298339844,
+      "lstm fine-tuned": 13.418493270874023,
+      "lstm bus only": 6.6976423263549805,
+      "transformer BMW only": 76.457275390625,
+      "transformer fine-tuned": 3.929378032684326,
+      "transformer bus only": 8.178143501281738
+    },
+    "power_steps": {
+      "lstm BMW only": 179.3961944580078,
+      "lstm fine-tuned": 3.62884259223938,
+      "lstm bus only": 6.074350357055664,
+      "transformer BMW only": 168.48190307617188,
+      "transformer fine-tuned": 4.963657855987549,
+      "transformer bus only": 7.381929874420166
+    },
+    "variable_slalom": {
+      "lstm BMW only": 172.00997924804688,
+      "lstm fine-tuned": 10.59445571899414,
+      "lstm bus only": 13.763177871704102,
+      "transformer BMW only": 107.41789245605469,
+      "transformer fine-tuned": 5.168704986572266,
+      "transformer bus only": 7.43201208114624
+    }
+  }
+}
