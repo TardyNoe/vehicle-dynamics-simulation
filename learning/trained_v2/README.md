@@ -1,6 +1,6 @@
 # LSTM v2
 
-The 64-unit LSTM was fine-tuned for 80 epochs from [the original checkpoint](../trained/best.npz). The combined dataset contains 770 training, 154 validation and 176 test episodes. The original episode assignments are preserved. Validation performance selected epoch 80.
+The 64-unit LSTM was fine-tuned for 80 epochs from an earlier checkpoint trained on the first 600 runs. The combined dataset contains 770 training, 154 validation and 176 test episodes. The original episode assignments are preserved. Validation performance selected epoch 80.
 
 The model receives one initial measurement followed by driver commands and its own predictions. We integrate both five-state trajectories with the same flat-road kinematics. Mean endpoint error measures how far apart the cars finish after ten seconds.
 
@@ -25,11 +25,10 @@ The [gallery](gallery/) uses the five matched CSV pairs in [examples](examples/)
 
 ## Reproduce the training and comparison
 
-Run from the repository root. The final command compares the two published checkpoints using the bundled split.
+Run from the repository root. The first checkpoint comes from training on `datasets/batch_600_20261208_01` as described in [learning/README.md](../README.md).
 
 ```sh
 python -m pip install -r learning/requirements.txt
-python learning/train_numpy.py --dataset datasets --output learning/runs/v2 --epochs 80 --hidden 64 --feedback --seed 42 --lr 0.0003 --resume learning/trained/best.npz
+python learning/train_numpy.py --dataset datasets --output learning/runs/v2 --epochs 80 --hidden 64 --feedback --seed 42 --lr 0.0003 --resume path/to/first_checkpoint.npz
 python learning/evaluate_numpy.py --dataset datasets --run learning/runs/v2
-python learning/trained_v2/compare_runs.py
 ```

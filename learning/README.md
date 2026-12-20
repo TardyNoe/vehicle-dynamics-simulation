@@ -41,32 +41,20 @@ error, 2.766 m 95th-percentile endpoint error and 9.572 m worst endpoint error o
 acceleration/coasting case. These results do not establish longer-horizon or
 new-vehicle generalization.
 
-## Included trained model and visual comparisons
+## Included trained models
 
-The selected 64-unit state-feedback LSTM has 19,781 parameters. Its weights and
-normalization are in `learning/trained/best.npz`. The held-out metrics, episode
-split, training curve and trajectory plots are in `learning/trained/`.
+The selected 64-unit state-feedback LSTM (19,781 parameters) is in
+[`trained_v2/`](trained_v2/), with its weights, held-out metrics, split and plots.
+The transformer and the bus transfer models are in
+[`trained_transformer/`](trained_transformer/), [`trained_transformer_mixed/`](trained_transformer_mixed/),
+[`trained_lstm_mixed/`](trained_lstm_mixed/) and [`trained_bus/`](trained_bus/).
 
 ```sh
-python learning/predict_numpy.py --checkpoint learning/trained/best.npz \
+python learning/predict_numpy.py --checkpoint learning/trained_v2/best.npz \
   --csv datasets/batch_600_20261208_01/003_left_turn_000.csv --output prediction.csv
 
-python learning/evaluate_numpy.py --dataset datasets/batch_600_20261208_01 \
-  --run learning/trained
-
-python viz/compare_lstm.py --examples learning/examples --autoplay --start-case 0
+python viz/compare_lstm.py --examples learning/trained_v2/examples --autoplay --start-case 0
 ```
 
-The supplied comparison CSVs cover all twelve scenario families: one median-ranked
-test episode from each, plus the worst test episode. To regenerate them:
-
-```sh
-python learning/generate_comparisons.py --checkpoint learning/trained/best.npz \
-  --dataset datasets/batch_600_20261208_01 --split learning/trained/split.json \
-  --output learning/examples
-```
-
-Weights stayed frozen during held-out evaluation. A small tilted-body projection
-correction was made after training; reported test metrics and the comparison
-viewer both use the corrected inversion. The source now uses it for training as
-well, so retraining does not reproduce the archived v1 weights bit-for-bit.
+`generate_comparisons.py` exports one median-ranked test episode per scenario
+family, plus the worst one, as ground-truth / prediction CSV pairs for the viewer.

@@ -84,7 +84,7 @@ That comparison is approximate: the replay integrates COM motion.
 From the repository root:
 
 ```sh
-python viz/compare_lstm.py --examples learning/examples --autoplay --start-case 0
+python viz/compare_lstm.py --examples learning/trained_v2/examples --autoplay --start-case 0
 ```
 
 Green is the integrated ground-truth CSV. Orange is the integrated learned
@@ -97,10 +97,8 @@ recorded input commands shared by both cars. Pedals use percentages and steering
 uses a signed normalized value (positive left). The wheel rotation is schematic.
 State-only CSVs remain supported, with a commands-unavailable label.
 
-The included comparisons contain one median-ranked held-out run per scenario
-family plus the worst held-out endpoint error. This gives thirteen cases across
-twelve families, rather than only favourable examples. The viewer sorts them
-by final position error, ending with the worst run.
+The included comparisons are five held-out runs from the LSTM v2 test set.
+The viewer sorts them by final position error.
 
 Comparison controls differ slightly from the single-car viewer:
 

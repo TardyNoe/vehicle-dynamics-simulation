@@ -7,8 +7,9 @@ Tools for recording, learning and reconstructing vehicle motion:
 - **[`viz/`](viz/)**: a lightweight Pygame 3D viewer that reconstructs a car's
   trajectory using only pitch, roll, body yaw rate, and forward/lateral speeds.
   The viewer does not require PyChrono.
-- **[`learning/`](learning/)**: a NumPy LSTM trained on full recursive rollouts,
-  with the selected weights, evaluation results and comparison CSVs included.
+- **[`learning/`](learning/)**: a NumPy LSTM and a causal PyTorch transformer,
+  both trained on full recursive rollouts, plus transfer learning to a UAZ bus.
+  Weights, evaluation results and comparison CSVs are included.
 
 ## BMW E90 simulator
 
@@ -58,9 +59,13 @@ viz/
 learning/
   train_numpy.py            LSTM training with cumulative trajectory loss
   predict_numpy.py          Streaming prediction from the initial state + commands
-  trained/                  Original checkpoint, metrics, split and plots
-  trained_v2/               Fine-tuned checkpoint, comparisons and five replays
-  examples/                 Thirteen held-out ground-truth / prediction pairs
+  trained_v2/               LSTM checkpoint, comparisons and five replays
+  transformer.py            Causal transformer
+  train_mixed.py            Training on 10 s and 30 s drives (LSTM or transformer)
+  train_bus.py              Transfer learning to the UAZ bus
+  trained_transformer*/     Transformer checkpoints and results
+  trained_lstm_mixed/       LSTM trained on 10 s and 30 s drives
+  trained_bus/              Bus checkpoints and results
 record_and_replay.py        Record a drive, then open its CSV in the viewer
 ```
 
@@ -121,20 +126,19 @@ Install the viewer requirements, then run from the repository root:
 
 ```sh
 python -m pip install -r viz/requirements.txt
-python viz/compare_lstm.py --examples learning/examples --autoplay --start-case 0
+python viz/compare_lstm.py --examples learning/trained_v2/examples --autoplay --start-case 0
 ```
 
 The green car follows the integrated ground-truth CSV; the orange car follows
 the LSTM prediction. Both share the same coordinates, initial pose and clock.
 The sidebar shows live position error, the state values and a shared XY map.
-Thirteen cases cover all twelve scenario families and the worst held-out run.
+The five cases are held-out ten-second runs from the LSTM v2 test set.
 The sequence advances automatically; A toggles autoplay, N/P switches cases,
 Space pauses, and T switches the predicted car between ghost and solid.
 
-The original model uses only one initial measured state followed by driver
-commands and its own predictions. On 96 held-out ten-second runs, average path
-error is 0.358 m and mean endpoint drift is 1.062 m, with a 2.766 m 95th percentile
-and a 9.572 m worst case. Some cumulative errors remain large.
+The model uses only one initial measured state followed by driver commands and
+its own predictions. On 176 held-out ten-second runs, average path error is
+0.99 m and mean endpoint drift is 1.98 m. Some cumulative errors remain large.
 See [training, inference and reproduction instructions](learning/README.md).
 
 ## Drive the LSTM in your browser
@@ -155,3 +159,15 @@ These three held-out 40-second drives compare the retrained LSTM with PyChrono. 
 | 36.2 m final drift | 60.2 m final drift | 104.5 m final drift |
 
 The examples show lower, typical, and higher final drift on the new maneuver combinations. Click a preview to play the GIF. [See the gallery and case details](docs/comparisons/heading-distance/README.md).
+
+## Causal transformer and transfer to a bus
+
+A causal transformer (4 layers, 64 units, 4 heads, 5-second attention window) uses
+the same protocol as the LSTM: one measured initial state, then driver commands only.
+Each layer corrects the state derivative and passes the integrated state to the next
+layer, so all time steps are computed in parallel.
+[See the transformer results](learning/trained_transformer/README.md).
+
+Both models were also fine-tuned from the BMW to a UAZ bus using only 70 bus drives,
+which cuts the 30-second endpoint error compared with training on the bus from
+scratch. [See the bus transfer results](learning/trained_bus/README.md).

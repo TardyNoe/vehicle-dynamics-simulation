@@ -1,6 +1,5 @@
 # Vehicle dynamics datasets
 
-- `pilot_20261208_01/`: six visually reviewed 10-second scenarios.
 - `batch_600_20261208_01/`: 600 ten-second runs across 12 scenario families, with seeded variations in command amplitudes and timing.
 - `batch_500_20261214_01/` contains 500 additional runs across ten new families. Each has 25 left-first and 25 right-first variants with independently sampled timing, steering magnitude and pedal levels.
 
@@ -8,7 +7,7 @@ The new batch covers tight arcs, tightening and opening bends, chicanes, double 
 
 ## Training on both batches
 
-Use `--dataset datasets --seed 42` with `learning/train_numpy.py`. The top-level manifest indexes 1,100 CSVs (550,000 samples) and excludes the six pilot runs. The new family names have a `v2_` prefix in this index so that they sort after the original families. With seed 42 this preserves the original episode assignments and adds 350 training, 70 validation and 80 test runs. Report the two test sets separately when comparing with the original model.
+Use `--dataset datasets --seed 42` with `learning/train_numpy.py`. The top-level manifest indexes 1,100 CSVs (550,000 samples). The new family names have a `v2_` prefix in this index so that they sort after the original families. With seed 42 this preserves the original episode assignments and adds 350 training, 70 validation and 80 test runs. Report the two test sets separately when comparing with the original model.
 
 To regenerate the additional runs, copy the new batch's `source/` into an empty batch directory and run `python source/run_batch.py` from there with the simulator environment. The script uses six workers and reuses any existing output CSVs.
 
