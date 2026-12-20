@@ -1,0 +1,594 @@
+{
+  "test": {
+    "10s": {
+      "LSTM 64, no 40 s (baseline)": {
+        "fde_m_per_seed": [
+          1.7710484266281128
+        ],
+        "ade_m_per_seed": [
+          0.7800049781799316
+        ]
+      },
+      "LSTM 64, with 40 s": {
+        "fde_m_per_seed": [
+          1.6719894409179688,
+          1.7197048664093018,
+          1.7130341529846191
+        ],
+        "ade_m_per_seed": [
+          0.7414560317993164,
+          0.767246425151825,
+          0.7585182785987854
+        ]
+      },
+      "LSTM 64, with 40 s (ensemble of 3)": {
+        "episodes": 176,
+        "ade_m": 0.7139827609062195,
+        "fde_m": 1.5298737287521362,
+        "fde_p95_m": 6.535186767578125,
+        "worst_fde_m": 11.797605514526367,
+        "heading_final_mae_deg": 2.1594767570495605,
+        "state_mae": {
+          "body_roll_rad": 0.0025591300800442696,
+          "body_pitch_rad": 0.00435661431401968,
+          "yaw_rate_body_rad_s": 0.024301230907440186,
+          "v_longitudinal_m_s": 0.27267932891845703,
+          "v_lateral_m_s": 0.032441146671772
+        },
+        "fde_median_m": 0.8634910583496094,
+        "fraction_endpoint_under_1m": 0.5511363636363636
+      },
+      "LSTM 128, with 40 s": {
+        "fde_m_per_seed": [
+          1.646844744682312,
+          1.6409436464309692,
+          1.5955700874328613
+        ],
+        "ade_m_per_seed": [
+          0.744530439376831,
+          0.7025434374809265,
+          0.7046478986740112
+        ]
+      },
+      "LSTM 128, with 40 s (ensemble of 3)": {
+        "episodes": 176,
+        "ade_m": 0.6779221892356873,
+        "fde_m": 1.4767348766326904,
+        "fde_p95_m": 6.140456676483154,
+        "worst_fde_m": 11.797739028930664,
+        "heading_final_mae_deg": 2.051064968109131,
+        "state_mae": {
+          "body_roll_rad": 0.002389128552749753,
+          "body_pitch_rad": 0.004296886269003153,
+          "yaw_rate_body_rad_s": 0.022799232974648476,
+          "v_longitudinal_m_s": 0.26158979535102844,
+          "v_lateral_m_s": 0.030683474615216255
+        },
+        "fde_median_m": 0.7775958776473999,
+        "fraction_endpoint_under_1m": 0.6477272727272727
+      },
+      "Transformer, no 40 s": {
+        "episodes": 176,
+        "ade_m": 0.7071722149848938,
+        "fde_m": 1.693902611732483,
+        "fde_p95_m": 4.9396748542785645,
+        "worst_fde_m": 16.324777603149414,
+        "heading_final_mae_deg": 2.651109457015991,
+        "state_mae": {
+          "body_roll_rad": 0.0019527862314134836,
+          "body_pitch_rad": 0.0024904715828597546,
+          "yaw_rate_body_rad_s": 0.02883205935359001,
+          "v_longitudinal_m_s": 0.323022723197937,
+          "v_lateral_m_s": 0.02502988837659359
+        },
+        "fde_median_m": 1.062116026878357,
+        "fraction_endpoint_under_1m": 0.4772727272727273
+      },
+      "Transformer, with 40 s": {
+        "episodes": 176,
+        "ade_m": 0.7414431571960449,
+        "fde_m": 1.609046459197998,
+        "fde_p95_m": 5.9601006507873535,
+        "worst_fde_m": 14.916086196899414,
+        "heading_final_mae_deg": 2.9766321182250977,
+        "state_mae": {
+          "body_roll_rad": 0.0022153432946652174,
+          "body_pitch_rad": 0.002737472765147686,
+          "yaw_rate_body_rad_s": 0.032997168600559235,
+          "v_longitudinal_m_s": 0.33104145526885986,
+          "v_lateral_m_s": 0.028941836208105087
+        },
+        "fde_median_m": 1.024146318435669,
+        "fraction_endpoint_under_1m": 0.4943181818181818
+      }
+    },
+    "30s": {
+      "LSTM 64, no 40 s (baseline)": {
+        "fde_m_per_seed": [
+          9.005617141723633
+        ],
+        "ade_m_per_seed": [
+          4.423614501953125
+        ]
+      },
+      "LSTM 64, with 40 s": {
+        "fde_m_per_seed": [
+          7.734227180480957,
+          8.147092819213867,
+          7.919615268707275
+        ],
+        "ade_m_per_seed": [
+          3.9879202842712402,
+          4.046046257019043,
+          3.8343141078948975
+        ]
+      },
+      "LSTM 64, with 40 s (ensemble of 3)": {
+        "episodes": 80,
+        "ade_m": 3.6229193210601807,
+        "fde_m": 7.214419364929199,
+        "fde_p95_m": 17.112834930419922,
+        "worst_fde_m": 25.71476936340332,
+        "heading_final_mae_deg": 3.190610408782959,
+        "state_mae": {
+          "body_roll_rad": 0.0042862845584750175,
+          "body_pitch_rad": 0.004963197745382786,
+          "yaw_rate_body_rad_s": 0.021268285810947418,
+          "v_longitudinal_m_s": 0.44140350818634033,
+          "v_lateral_m_s": 0.05250557139515877
+        },
+        "fde_median_m": 5.406095504760742,
+        "fraction_endpoint_under_1m": 0.025
+      },
+      "LSTM 128, with 40 s": {
+        "fde_m_per_seed": [
+          7.851926326751709,
+          7.273853302001953,
+          8.12269401550293
+        ],
+        "ade_m_per_seed": [
+          3.625277280807495,
+          3.5320775508880615,
+          3.765043258666992
+        ]
+      },
+      "LSTM 128, with 40 s (ensemble of 3)": {
+        "episodes": 80,
+        "ade_m": 3.4148895740509033,
+        "fde_m": 7.139642238616943,
+        "fde_p95_m": 18.859914779663086,
+        "worst_fde_m": 28.1563777923584,
+        "heading_final_mae_deg": 2.953117609024048,
+        "state_mae": {
+          "body_roll_rad": 0.004167971666902304,
+          "body_pitch_rad": 0.005079653114080429,
+          "yaw_rate_body_rad_s": 0.019796794280409813,
+          "v_longitudinal_m_s": 0.4167745113372803,
+          "v_lateral_m_s": 0.05004062131047249
+        },
+        "fde_median_m": 4.99252986907959,
+        "fraction_endpoint_under_1m": 0.075
+      },
+      "Transformer, no 40 s": {
+        "episodes": 80,
+        "ade_m": 4.417392730712891,
+        "fde_m": 9.105840682983398,
+        "fde_p95_m": 18.972091674804688,
+        "worst_fde_m": 27.978553771972656,
+        "heading_final_mae_deg": 6.430820465087891,
+        "state_mae": {
+          "body_roll_rad": 0.005391775164753199,
+          "body_pitch_rad": 0.004878309555351734,
+          "yaw_rate_body_rad_s": 0.04158557578921318,
+          "v_longitudinal_m_s": 0.5906897783279419,
+          "v_lateral_m_s": 0.07354303449392319
+        },
+        "fde_median_m": 7.593174934387207,
+        "fraction_endpoint_under_1m": 0.0125
+      },
+      "Transformer, with 40 s": {
+        "episodes": 80,
+        "ade_m": 4.346233367919922,
+        "fde_m": 8.422407150268555,
+        "fde_p95_m": 22.097640991210938,
+        "worst_fde_m": 25.575775146484375,
+        "heading_final_mae_deg": 5.506140232086182,
+        "state_mae": {
+          "body_roll_rad": 0.004663997329771519,
+          "body_pitch_rad": 0.005086321383714676,
+          "yaw_rate_body_rad_s": 0.03995900601148605,
+          "v_longitudinal_m_s": 0.5834707021713257,
+          "v_lateral_m_s": 0.07228285819292068
+        },
+        "fde_median_m": 7.294150352478027,
+        "fraction_endpoint_under_1m": 0.0125
+      }
+    },
+    "40s": {
+      "LSTM 64, no 40 s (baseline)": {
+        "fde_m_per_seed": [
+          19.961994171142578
+        ],
+        "ade_m_per_seed": [
+          6.909446716308594
+        ]
+      },
+      "LSTM 64, with 40 s": {
+        "fde_m_per_seed": [
+          11.696057319641113,
+          11.4217529296875,
+          11.450811386108398
+        ],
+        "ade_m_per_seed": [
+          5.777868270874023,
+          5.683912754058838,
+          5.625760078430176
+        ]
+      },
+      "LSTM 64, with 40 s (ensemble of 3)": {
+        "episodes": 80,
+        "ade_m": 5.26605749130249,
+        "fde_m": 10.56207275390625,
+        "fde_p95_m": 27.1475887298584,
+        "worst_fde_m": 43.501617431640625,
+        "heading_final_mae_deg": 4.569491386413574,
+        "state_mae": {
+          "body_roll_rad": 0.004829450510442257,
+          "body_pitch_rad": 0.005594773218035698,
+          "yaw_rate_body_rad_s": 0.02406504563987255,
+          "v_longitudinal_m_s": 0.47555872797966003,
+          "v_lateral_m_s": 0.06472477316856384
+        },
+        "fde_median_m": 7.6218366622924805,
+        "fraction_endpoint_under_1m": 0.025
+      },
+      "LSTM 128, with 40 s": {
+        "fde_m_per_seed": [
+          11.255142211914062,
+          10.831811904907227,
+          11.576777458190918
+        ],
+        "ade_m_per_seed": [
+          5.4388275146484375,
+          5.37160062789917,
+          5.588416576385498
+        ]
+      },
+      "LSTM 128, with 40 s (ensemble of 3)": {
+        "episodes": 80,
+        "ade_m": 5.168553352355957,
+        "fde_m": 10.566238403320312,
+        "fde_p95_m": 24.44178009033203,
+        "worst_fde_m": 43.67789077758789,
+        "heading_final_mae_deg": 4.253328800201416,
+        "state_mae": {
+          "body_roll_rad": 0.004750923719257116,
+          "body_pitch_rad": 0.005711975507438183,
+          "yaw_rate_body_rad_s": 0.02307426556944847,
+          "v_longitudinal_m_s": 0.4514463245868683,
+          "v_lateral_m_s": 0.06257854402065277
+        },
+        "fde_median_m": 8.402076721191406,
+        "fraction_endpoint_under_1m": 0.0625
+      },
+      "Transformer, no 40 s": {
+        "episodes": 80,
+        "ade_m": 8.770425796508789,
+        "fde_m": 42.22822189331055,
+        "fde_p95_m": 111.0956802368164,
+        "worst_fde_m": 179.0494384765625,
+        "heading_final_mae_deg": 33.87922286987305,
+        "state_mae": {
+          "body_roll_rad": 0.00831690151244402,
+          "body_pitch_rad": 0.009974836371839046,
+          "yaw_rate_body_rad_s": 0.0553070567548275,
+          "v_longitudinal_m_s": 1.0264191627502441,
+          "v_lateral_m_s": 0.172164186835289
+        },
+        "fde_median_m": 37.28402328491211,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "Transformer, with 40 s": {
+        "episodes": 80,
+        "ade_m": 6.010016918182373,
+        "fde_m": 13.466140747070312,
+        "fde_p95_m": 34.09966278076172,
+        "worst_fde_m": 61.530723571777344,
+        "heading_final_mae_deg": 9.649721145629883,
+        "state_mae": {
+          "body_roll_rad": 0.00595397362485528,
+          "body_pitch_rad": 0.006721656769514084,
+          "yaw_rate_body_rad_s": 0.046125058084726334,
+          "v_longitudinal_m_s": 0.6656691431999207,
+          "v_lateral_m_s": 0.10027066618204117
+        },
+        "fde_median_m": 10.926919937133789,
+        "fraction_endpoint_under_1m": 0.0125
+      }
+    },
+    "40c": {
+      "LSTM 64, no 40 s (baseline)": {
+        "fde_m_per_seed": [
+          73.8172607421875
+        ],
+        "ade_m_per_seed": [
+          25.76896095275879
+        ]
+      },
+      "LSTM 64, with 40 s": {
+        "fde_m_per_seed": [
+          39.02110290527344,
+          33.21430587768555,
+          31.186243057250977
+        ],
+        "ade_m_per_seed": [
+          13.694165229797363,
+          12.147653579711914,
+          11.321526527404785
+        ]
+      },
+      "LSTM 64, with 40 s (ensemble of 3)": {
+        "episodes": 80,
+        "ade_m": 11.376201629638672,
+        "fde_m": 31.77608871459961,
+        "fde_p95_m": 62.689876556396484,
+        "worst_fde_m": 179.40264892578125,
+        "heading_final_mae_deg": 6.497321128845215,
+        "state_mae": {
+          "body_roll_rad": 0.00453733466565609,
+          "body_pitch_rad": 0.005770877469331026,
+          "yaw_rate_body_rad_s": 0.04155383259057999,
+          "v_longitudinal_m_s": 0.5938454866409302,
+          "v_lateral_m_s": 0.0682981088757515
+        },
+        "fde_median_m": 28.002243041992188,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM 128, with 40 s": {
+        "fde_m_per_seed": [
+          33.595489501953125,
+          35.238487243652344,
+          32.478126525878906
+        ],
+        "ade_m_per_seed": [
+          12.189303398132324,
+          12.16637134552002,
+          11.357821464538574
+        ]
+      },
+      "LSTM 128, with 40 s (ensemble of 3)": {
+        "episodes": 80,
+        "ade_m": 11.010429382324219,
+        "fde_m": 31.288965225219727,
+        "fde_p95_m": 73.79627227783203,
+        "worst_fde_m": 142.13096618652344,
+        "heading_final_mae_deg": 7.2713117599487305,
+        "state_mae": {
+          "body_roll_rad": 0.0044700102880597115,
+          "body_pitch_rad": 0.005970728117972612,
+          "yaw_rate_body_rad_s": 0.039159465581178665,
+          "v_longitudinal_m_s": 0.5818029046058655,
+          "v_lateral_m_s": 0.06761714816093445
+        },
+        "fde_median_m": 24.804548263549805,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "Transformer, no 40 s": {
+        "episodes": 80,
+        "ade_m": 42.49010467529297,
+        "fde_m": 170.207275390625,
+        "fde_p95_m": 316.1770324707031,
+        "worst_fde_m": 389.1230163574219,
+        "heading_final_mae_deg": 175.9945526123047,
+        "state_mae": {
+          "body_roll_rad": 0.018431415781378746,
+          "body_pitch_rad": 0.01694934442639351,
+          "yaw_rate_body_rad_s": 0.1237478032708168,
+          "v_longitudinal_m_s": 1.534538745880127,
+          "v_lateral_m_s": 0.6421810388565063
+        },
+        "fde_median_m": 156.7158660888672,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "Transformer, with 40 s": {
+        "episodes": 80,
+        "ade_m": 15.688945770263672,
+        "fde_m": 48.344459533691406,
+        "fde_p95_m": 106.81476593017578,
+        "worst_fde_m": 167.77798461914062,
+        "heading_final_mae_deg": 15.196113586425781,
+        "state_mae": {
+          "body_roll_rad": 0.006397495046257973,
+          "body_pitch_rad": 0.008072790689766407,
+          "yaw_rate_body_rad_s": 0.06173230707645416,
+          "v_longitudinal_m_s": 0.7759575247764587,
+          "v_lateral_m_s": 0.15687844157218933
+        },
+        "fde_median_m": 37.3304443359375,
+        "fraction_endpoint_under_1m": 0.0
+      }
+    }
+  },
+  "paired": {
+    "10s: LSTM 64, with 40 s - LSTM 64, no 40 s (baseline)": {
+      "fde_diff_m": -0.069,
+      "ci95": [
+        -0.2,
+        0.057
+      ],
+      "a_better": 83,
+      "n": 176
+    },
+    "10s: LSTM 128, with 40 s - LSTM 64, with 40 s": {
+      "fde_diff_m": -0.074,
+      "ci95": [
+        -0.157,
+        0.01
+      ],
+      "a_better": 109,
+      "n": 176
+    },
+    "10s: LSTM 128, with 40 s (ensemble of 3) - LSTM 64, with 40 s (ensemble of 3)": {
+      "fde_diff_m": -0.053,
+      "ci95": [
+        -0.135,
+        0.033
+      ],
+      "a_better": 104,
+      "n": 176
+    },
+    "10s: Transformer, with 40 s - Transformer, no 40 s": {
+      "fde_diff_m": -0.085,
+      "ci95": [
+        -0.203,
+        0.031
+      ],
+      "a_better": 87,
+      "n": 176
+    },
+    "10s: LSTM 128, with 40 s - Transformer, with 40 s": {
+      "fde_diff_m": 0.019,
+      "ci95": [
+        -0.147,
+        0.191
+      ],
+      "a_better": 85,
+      "n": 176
+    },
+    "30s: LSTM 64, with 40 s - LSTM 64, no 40 s (baseline)": {
+      "fde_diff_m": -1.072,
+      "ci95": [
+        -1.937,
+        -0.216
+      ],
+      "a_better": 46,
+      "n": 80
+    },
+    "30s: LSTM 128, with 40 s - LSTM 64, with 40 s": {
+      "fde_diff_m": -0.184,
+      "ci95": [
+        -0.659,
+        0.291
+      ],
+      "a_better": 40,
+      "n": 80
+    },
+    "30s: LSTM 128, with 40 s (ensemble of 3) - LSTM 64, with 40 s (ensemble of 3)": {
+      "fde_diff_m": -0.075,
+      "ci95": [
+        -0.578,
+        0.42
+      ],
+      "a_better": 39,
+      "n": 80
+    },
+    "30s: Transformer, with 40 s - Transformer, no 40 s": {
+      "fde_diff_m": -0.683,
+      "ci95": [
+        -1.76,
+        0.453
+      ],
+      "a_better": 43,
+      "n": 80
+    },
+    "30s: LSTM 128, with 40 s - Transformer, with 40 s": {
+      "fde_diff_m": -0.673,
+      "ci95": [
+        -1.488,
+        0.122
+      ],
+      "a_better": 46,
+      "n": 80
+    },
+    "40s: LSTM 64, with 40 s - LSTM 64, no 40 s (baseline)": {
+      "fde_diff_m": -8.439,
+      "ci95": [
+        -10.962,
+        -6.132
+      ],
+      "a_better": 61,
+      "n": 80
+    },
+    "40s: LSTM 128, with 40 s - LSTM 64, with 40 s": {
+      "fde_diff_m": -0.302,
+      "ci95": [
+        -1.054,
+        0.454
+      ],
+      "a_better": 40,
+      "n": 80
+    },
+    "40s: LSTM 128, with 40 s (ensemble of 3) - LSTM 64, with 40 s (ensemble of 3)": {
+      "fde_diff_m": 0.004,
+      "ci95": [
+        -0.861,
+        0.881
+      ],
+      "a_better": 41,
+      "n": 80
+    },
+    "40s: Transformer, with 40 s - Transformer, no 40 s": {
+      "fde_diff_m": -28.762,
+      "ci95": [
+        -36.279,
+        -22.021
+      ],
+      "a_better": 68,
+      "n": 80
+    },
+    "40s: LSTM 128, with 40 s - Transformer, with 40 s": {
+      "fde_diff_m": -2.245,
+      "ci95": [
+        -3.869,
+        -0.61
+      ],
+      "a_better": 55,
+      "n": 80
+    },
+    "40c: LSTM 64, with 40 s - LSTM 64, no 40 s (baseline)": {
+      "fde_diff_m": -39.343,
+      "ci95": [
+        -49.12,
+        -30.265
+      ],
+      "a_better": 68,
+      "n": 80
+    },
+    "40c: LSTM 128, with 40 s - LSTM 64, with 40 s": {
+      "fde_diff_m": -0.703,
+      "ci95": [
+        -3.503,
+        2.069
+      ],
+      "a_better": 41,
+      "n": 80
+    },
+    "40c: LSTM 128, with 40 s (ensemble of 3) - LSTM 64, with 40 s (ensemble of 3)": {
+      "fde_diff_m": -0.487,
+      "ci95": [
+        -3.452,
+        2.368
+      ],
+      "a_better": 44,
+      "n": 80
+    },
+    "40c: Transformer, with 40 s - Transformer, no 40 s": {
+      "fde_diff_m": -121.863,
+      "ci95": [
+        -138.683,
+        -105.03
+      ],
+      "a_better": 78,
+      "n": 80
+    },
+    "40c: LSTM 128, with 40 s - Transformer, with 40 s": {
+      "fde_diff_m": -14.574,
+      "ci95": [
+        -21.944,
+        -7.167
+      ],
+      "a_better": 54,
+      "n": 80
+    }
+  }
+}

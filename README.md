@@ -65,7 +65,9 @@ learning/
   train_bus.py              Transfer learning to the UAZ bus
   trained_transformer*/     Transformer checkpoints and results
   trained_lstm_mixed/       LSTM trained on 10 s and 30 s drives
-  trained_bus/              Bus checkpoints and results
+  trained_bus/              Early bus transfer runs
+  report_runs/              Checkpoints, scripts and results of the project report
+benchmark/                  PyChrono versus LSTM speed benchmark
 record_and_replay.py        Record a drive, then open its CSV in the viewer
 ```
 
@@ -152,14 +154,22 @@ These three held-out 40-second drives compare the retrained LSTM with PyChrono. 
 
 The examples show lower, typical, and higher final drift on the new maneuver combinations. Click a preview to play the GIF. [See the gallery and case details](docs/comparisons/heading-distance/README.md).
 
-## Causal transformer and transfer to a bus
+## Final results: LSTM and causal transformer
 
 A causal transformer (4 layers, 64 units, 4 heads, 5-second attention window) uses
 the same protocol as the LSTM: one measured initial state, then driver commands only.
 Each layer corrects the state derivative and passes the integrated state to the next
 layer, so all time steps are computed in parallel.
-[See the transformer results](learning/trained_transformer/README.md).
 
-Both models were also fine-tuned from the BMW to a UAZ bus using only 70 bus drives,
-which cuts the 30-second endpoint error compared with training on the bus from
-scratch. [See the bus transfer results](learning/trained_bus/README.md).
+Both models are trained on all four BMW groups (2,600 drives). Mean final position
+error on the test drives:
+
+| Model | Parameters | 10 s | 30 s | 40 s | 40 s combinations |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| LSTM, mean of 3 seeds | 19,781 | 1.70 m | 7.93 m | 11.52 m | 34.47 m |
+| Transformer, 200 epochs | 203,028 | 1.61 m | 8.42 m | 13.47 m | 48.34 m |
+
+The LSTM runs 159 times faster than PyChrono ([benchmark](benchmark/)). Fine-tuned from
+the BMW with only 70 bus drives, it reaches 9.14 m after 30 s on the UAZ bus, against
+14.38 m when trained on the bus from scratch.
+[See all checkpoints, ablations and commands](learning/report_runs/README.md).

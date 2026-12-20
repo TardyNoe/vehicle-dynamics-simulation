@@ -1,0 +1,2008 @@
+{
+  "train": [
+    {
+      "file": "2581_trail_brake_exit_096.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2241_trail_brake_exit_028.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2141_trail_brake_exit_008.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2261_trail_brake_exit_032.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2481_trail_brake_exit_076.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2201_trail_brake_exit_020.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2361_trail_brake_exit_052.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2541_trail_brake_exit_088.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2341_trail_brake_exit_048.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2561_trail_brake_exit_092.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2301_trail_brake_exit_040.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2521_trail_brake_exit_084.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2161_trail_brake_exit_012.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2401_trail_brake_exit_060.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2501_trail_brake_exit_080.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2101_trail_brake_exit_000.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2121_trail_brake_exit_004.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2421_trail_brake_exit_064.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2566_trail_brake_exit_093.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2266_trail_brake_exit_033.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2446_trail_brake_exit_069.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2226_trail_brake_exit_025.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2346_trail_brake_exit_049.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2206_trail_brake_exit_021.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2146_trail_brake_exit_009.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2466_trail_brake_exit_073.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2286_trail_brake_exit_037.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2406_trail_brake_exit_061.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2186_trail_brake_exit_017.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2106_trail_brake_exit_001.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2386_trail_brake_exit_057.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2306_trail_brake_exit_041.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2426_trail_brake_exit_065.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2506_trail_brake_exit_081.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2126_trail_brake_exit_005.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2231_trail_brake_exit_026.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2271_trail_brake_exit_034.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2331_trail_brake_exit_046.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2411_trail_brake_exit_062.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2491_trail_brake_exit_078.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2391_trail_brake_exit_058.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2371_trail_brake_exit_054.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2431_trail_brake_exit_066.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2451_trail_brake_exit_070.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2131_trail_brake_exit_006.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2191_trail_brake_exit_018.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2291_trail_brake_exit_038.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2171_trail_brake_exit_014.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2551_trail_brake_exit_090.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2531_trail_brake_exit_086.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2591_trail_brake_exit_098.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2151_trail_brake_exit_010.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2351_trail_brake_exit_050.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2316_trail_brake_exit_043.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2416_trail_brake_exit_063.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2516_trail_brake_exit_083.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2336_trail_brake_exit_047.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2556_trail_brake_exit_091.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2576_trail_brake_exit_095.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2156_trail_brake_exit_011.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2196_trail_brake_exit_019.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2116_trail_brake_exit_003.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2496_trail_brake_exit_079.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2536_trail_brake_exit_087.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2456_trail_brake_exit_071.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2256_trail_brake_exit_031.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2396_trail_brake_exit_059.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2216_trail_brake_exit_023.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2136_trail_brake_exit_007.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2596_trail_brake_exit_099.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2362_hairpin_switchback_052.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2582_hairpin_switchback_096.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2462_hairpin_switchback_072.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2202_hairpin_switchback_020.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2342_hairpin_switchback_048.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2422_hairpin_switchback_064.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2262_hairpin_switchback_032.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2302_hairpin_switchback_040.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2242_hairpin_switchback_028.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2482_hairpin_switchback_076.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2442_hairpin_switchback_068.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2502_hairpin_switchback_080.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2522_hairpin_switchback_084.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2162_hairpin_switchback_012.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2142_hairpin_switchback_008.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2402_hairpin_switchback_060.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2562_hairpin_switchback_092.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2382_hairpin_switchback_056.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2247_hairpin_switchback_029.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2447_hairpin_switchback_069.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2107_hairpin_switchback_001.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2327_hairpin_switchback_045.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2207_hairpin_switchback_021.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2547_hairpin_switchback_089.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2147_hairpin_switchback_009.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2267_hairpin_switchback_033.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2427_hairpin_switchback_065.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2167_hairpin_switchback_013.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2287_hairpin_switchback_037.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2347_hairpin_switchback_049.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2227_hairpin_switchback_025.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2387_hairpin_switchback_057.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2567_hairpin_switchback_093.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2467_hairpin_switchback_073.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2367_hairpin_switchback_053.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2112_hairpin_switchback_002.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2232_hairpin_switchback_026.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2212_hairpin_switchback_022.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2512_hairpin_switchback_082.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2252_hairpin_switchback_030.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2452_hairpin_switchback_070.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2572_hairpin_switchback_094.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2152_hairpin_switchback_010.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2372_hairpin_switchback_054.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2592_hairpin_switchback_098.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2492_hairpin_switchback_078.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2552_hairpin_switchback_090.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2392_hairpin_switchback_058.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2192_hairpin_switchback_018.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2272_hairpin_switchback_034.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2472_hairpin_switchback_074.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2532_hairpin_switchback_086.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2352_hairpin_switchback_050.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2197_hairpin_switchback_019.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2337_hairpin_switchback_047.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2417_hairpin_switchback_063.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2537_hairpin_switchback_087.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2317_hairpin_switchback_043.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2597_hairpin_switchback_099.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2397_hairpin_switchback_059.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2177_hairpin_switchback_015.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2497_hairpin_switchback_079.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2437_hairpin_switchback_067.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2577_hairpin_switchback_095.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2357_hairpin_switchback_051.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2477_hairpin_switchback_075.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2557_hairpin_switchback_091.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2217_hairpin_switchback_023.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2517_hairpin_switchback_083.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2137_hairpin_switchback_007.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2463_brake_release_apex_072.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2303_brake_release_apex_040.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2543_brake_release_apex_088.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2283_brake_release_apex_036.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2143_brake_release_apex_008.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2503_brake_release_apex_080.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2403_brake_release_apex_060.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2363_brake_release_apex_052.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2223_brake_release_apex_024.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2563_brake_release_apex_092.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2423_brake_release_apex_064.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2243_brake_release_apex_028.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2103_brake_release_apex_000.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2163_brake_release_apex_012.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2483_brake_release_apex_076.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2583_brake_release_apex_096.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2263_brake_release_apex_032.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2123_brake_release_apex_004.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2368_brake_release_apex_053.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2408_brake_release_apex_061.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2528_brake_release_apex_085.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2288_brake_release_apex_037.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2328_brake_release_apex_045.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2508_brake_release_apex_081.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2248_brake_release_apex_029.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2128_brake_release_apex_005.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2588_brake_release_apex_097.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2228_brake_release_apex_025.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2188_brake_release_apex_017.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2348_brake_release_apex_049.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2168_brake_release_apex_013.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2268_brake_release_apex_033.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2548_brake_release_apex_089.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2388_brake_release_apex_057.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2428_brake_release_apex_065.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2153_brake_release_apex_010.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2233_brake_release_apex_026.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2113_brake_release_apex_002.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2593_brake_release_apex_098.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2573_brake_release_apex_094.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2293_brake_release_apex_038.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2313_brake_release_apex_042.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2553_brake_release_apex_090.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2213_brake_release_apex_022.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2433_brake_release_apex_066.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2453_brake_release_apex_070.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2133_brake_release_apex_006.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2193_brake_release_apex_018.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2353_brake_release_apex_050.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2513_brake_release_apex_082.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2533_brake_release_apex_086.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2473_brake_release_apex_074.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2333_brake_release_apex_046.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2578_brake_release_apex_095.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2598_brake_release_apex_099.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2518_brake_release_apex_083.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2118_brake_release_apex_003.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2418_brake_release_apex_063.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2538_brake_release_apex_087.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2358_brake_release_apex_051.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2398_brake_release_apex_059.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2198_brake_release_apex_019.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2238_brake_release_apex_027.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2478_brake_release_apex_075.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2138_brake_release_apex_007.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2378_brake_release_apex_055.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2158_brake_release_apex_011.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2318_brake_release_apex_043.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2438_brake_release_apex_067.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2338_brake_release_apex_047.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2284_brake_avoid_recover_036.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2484_brake_avoid_recover_076.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2324_brake_avoid_recover_044.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2124_brake_avoid_recover_004.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2164_brake_avoid_recover_012.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2144_brake_avoid_recover_008.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2184_brake_avoid_recover_016.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2244_brake_avoid_recover_028.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2564_brake_avoid_recover_092.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2384_brake_avoid_recover_056.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2364_brake_avoid_recover_052.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2344_brake_avoid_recover_048.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2544_brake_avoid_recover_088.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2504_brake_avoid_recover_080.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2104_brake_avoid_recover_000.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2224_brake_avoid_recover_024.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2304_brake_avoid_recover_040.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2584_brake_avoid_recover_096.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2329_brake_avoid_recover_045.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2489_brake_avoid_recover_077.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2309_brake_avoid_recover_041.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2209_brake_avoid_recover_021.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2289_brake_avoid_recover_037.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2149_brake_avoid_recover_009.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2429_brake_avoid_recover_065.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2269_brake_avoid_recover_033.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2249_brake_avoid_recover_029.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2529_brake_avoid_recover_085.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2549_brake_avoid_recover_089.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2369_brake_avoid_recover_053.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2469_brake_avoid_recover_073.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2409_brake_avoid_recover_061.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2169_brake_avoid_recover_013.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2349_brake_avoid_recover_049.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2129_brake_avoid_recover_005.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2374_brake_avoid_recover_054.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2474_brake_avoid_recover_074.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2274_brake_avoid_recover_034.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2134_brake_avoid_recover_006.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2114_brake_avoid_recover_002.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2574_brake_avoid_recover_094.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2394_brake_avoid_recover_058.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2334_brake_avoid_recover_046.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2214_brake_avoid_recover_022.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2294_brake_avoid_recover_038.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2154_brake_avoid_recover_010.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2174_brake_avoid_recover_014.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2454_brake_avoid_recover_070.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2194_brake_avoid_recover_018.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2254_brake_avoid_recover_030.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2314_brake_avoid_recover_042.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2354_brake_avoid_recover_050.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2594_brake_avoid_recover_098.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2339_brake_avoid_recover_047.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2179_brake_avoid_recover_015.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2519_brake_avoid_recover_083.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2579_brake_avoid_recover_095.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2319_brake_avoid_recover_043.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2559_brake_avoid_recover_091.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2379_brake_avoid_recover_055.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2299_brake_avoid_recover_039.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2419_brake_avoid_recover_063.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2159_brake_avoid_recover_011.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2219_brake_avoid_recover_023.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2459_brake_avoid_recover_071.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2359_brake_avoid_recover_051.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2599_brake_avoid_recover_099.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2499_brake_avoid_recover_079.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2539_brake_avoid_recover_087.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2259_brake_avoid_recover_031.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2205_lift_power_bend_020.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2105_lift_power_bend_000.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2185_lift_power_bend_016.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2165_lift_power_bend_012.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2485_lift_power_bend_076.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2345_lift_power_bend_048.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2465_lift_power_bend_072.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2565_lift_power_bend_092.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2365_lift_power_bend_052.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2545_lift_power_bend_088.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2505_lift_power_bend_080.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2145_lift_power_bend_008.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2305_lift_power_bend_040.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2405_lift_power_bend_060.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2285_lift_power_bend_036.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2585_lift_power_bend_096.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2445_lift_power_bend_068.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2225_lift_power_bend_024.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2430_lift_power_bend_065.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2150_lift_power_bend_009.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2110_lift_power_bend_001.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2450_lift_power_bend_069.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2290_lift_power_bend_037.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2590_lift_power_bend_097.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2410_lift_power_bend_061.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2570_lift_power_bend_093.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2170_lift_power_bend_013.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2210_lift_power_bend_021.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2130_lift_power_bend_005.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2350_lift_power_bend_049.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2550_lift_power_bend_089.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2270_lift_power_bend_033.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2510_lift_power_bend_081.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2390_lift_power_bend_057.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2330_lift_power_bend_045.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2495_lift_power_bend_078.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2475_lift_power_bend_074.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2255_lift_power_bend_030.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2415_lift_power_bend_062.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2135_lift_power_bend_006.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2315_lift_power_bend_042.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2115_lift_power_bend_002.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2175_lift_power_bend_014.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2515_lift_power_bend_082.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2195_lift_power_bend_018.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2535_lift_power_bend_086.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2595_lift_power_bend_098.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2395_lift_power_bend_058.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2335_lift_power_bend_046.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2555_lift_power_bend_090.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2375_lift_power_bend_054.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2275_lift_power_bend_034.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2235_lift_power_bend_026.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2440_lift_power_bend_067.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2120_lift_power_bend_003.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2400_lift_power_bend_059.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2320_lift_power_bend_043.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2540_lift_power_bend_087.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2600_lift_power_bend_099.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2220_lift_power_bend_023.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2340_lift_power_bend_047.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2560_lift_power_bend_091.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2140_lift_power_bend_007.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2280_lift_power_bend_035.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2240_lift_power_bend_027.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2520_lift_power_bend_083.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2200_lift_power_bend_019.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2160_lift_power_bend_011.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2500_lift_power_bend_079.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2420_lift_power_bend_063.csv",
+      "scenario": "lift_power_bend"
+    }
+  ],
+  "validation": [
+    {
+      "file": "2441_trail_brake_exit_068.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2461_trail_brake_exit_072.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2321_trail_brake_exit_044.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2246_trail_brake_exit_029.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2366_trail_brake_exit_053.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2546_trail_brake_exit_089.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2166_trail_brake_exit_013.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2511_trail_brake_exit_082.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2211_trail_brake_exit_022.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2571_trail_brake_exit_094.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2356_trail_brake_exit_051.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2176_trail_brake_exit_015.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2276_trail_brake_exit_035.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2296_trail_brake_exit_039.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2122_hairpin_switchback_004.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2282_hairpin_switchback_036.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2222_hairpin_switchback_024.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2487_hairpin_switchback_077.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2527_hairpin_switchback_085.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2127_hairpin_switchback_005.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2407_hairpin_switchback_061.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2412_hairpin_switchback_062.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2292_hairpin_switchback_038.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2432_hairpin_switchback_066.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2157_hairpin_switchback_011.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2117_hairpin_switchback_003.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2377_hairpin_switchback_055.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2237_hairpin_switchback_027.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2523_brake_release_apex_084.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2203_brake_release_apex_020.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2323_brake_release_apex_044.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2208_brake_release_apex_021.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2308_brake_release_apex_041.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2488_brake_release_apex_077.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2568_brake_release_apex_093.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2373_brake_release_apex_054.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2413_brake_release_apex_062.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2393_brake_release_apex_058.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2218_brake_release_apex_023.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2278_brake_release_apex_035.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2558_brake_release_apex_091.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2298_brake_release_apex_039.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2404_brake_avoid_recover_060.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2204_brake_avoid_recover_020.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2524_brake_avoid_recover_084.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2589_brake_avoid_recover_097.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2509_brake_avoid_recover_081.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2229_brake_avoid_recover_025.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2189_brake_avoid_recover_017.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2494_brake_avoid_recover_078.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2434_brake_avoid_recover_066.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2534_brake_avoid_recover_086.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2119_brake_avoid_recover_003.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2279_brake_avoid_recover_035.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2239_brake_avoid_recover_027.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2139_brake_avoid_recover_007.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2245_lift_power_bend_028.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2125_lift_power_bend_004.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2325_lift_power_bend_044.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2230_lift_power_bend_025.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2530_lift_power_bend_085.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2470_lift_power_bend_073.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2370_lift_power_bend_053.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2575_lift_power_bend_094.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2295_lift_power_bend_038.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2355_lift_power_bend_050.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2460_lift_power_bend_071.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2360_lift_power_bend_051.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2580_lift_power_bend_095.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2300_lift_power_bend_039.csv",
+      "scenario": "lift_power_bend"
+    }
+  ],
+  "test": [
+    {
+      "file": "2221_trail_brake_exit_024.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2281_trail_brake_exit_036.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2381_trail_brake_exit_056.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2181_trail_brake_exit_016.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2486_trail_brake_exit_077.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2526_trail_brake_exit_085.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2326_trail_brake_exit_045.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2586_trail_brake_exit_097.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2311_trail_brake_exit_042.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2251_trail_brake_exit_030.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2111_trail_brake_exit_002.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2471_trail_brake_exit_074.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2236_trail_brake_exit_027.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2476_trail_brake_exit_075.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2436_trail_brake_exit_067.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2376_trail_brake_exit_055.csv",
+      "scenario": "trail_brake_exit"
+    },
+    {
+      "file": "2322_hairpin_switchback_044.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2182_hairpin_switchback_016.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2542_hairpin_switchback_088.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2102_hairpin_switchback_000.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2307_hairpin_switchback_041.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2187_hairpin_switchback_017.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2507_hairpin_switchback_081.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2587_hairpin_switchback_097.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2132_hairpin_switchback_006.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2332_hairpin_switchback_046.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2312_hairpin_switchback_042.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2172_hairpin_switchback_014.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2297_hairpin_switchback_039.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2457_hairpin_switchback_071.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2277_hairpin_switchback_035.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2257_hairpin_switchback_031.csv",
+      "scenario": "hairpin_switchback"
+    },
+    {
+      "file": "2443_brake_release_apex_068.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2383_brake_release_apex_056.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2343_brake_release_apex_048.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2183_brake_release_apex_016.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2448_brake_release_apex_069.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2148_brake_release_apex_009.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2468_brake_release_apex_073.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2108_brake_release_apex_001.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2253_brake_release_apex_030.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2493_brake_release_apex_078.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2173_brake_release_apex_014.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2273_brake_release_apex_034.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2178_brake_release_apex_015.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2498_brake_release_apex_079.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2458_brake_release_apex_071.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2258_brake_release_apex_031.csv",
+      "scenario": "brake_release_apex"
+    },
+    {
+      "file": "2444_brake_avoid_recover_068.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2424_brake_avoid_recover_064.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2264_brake_avoid_recover_032.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2464_brake_avoid_recover_072.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2389_brake_avoid_recover_057.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2569_brake_avoid_recover_093.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2449_brake_avoid_recover_069.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2109_brake_avoid_recover_001.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2514_brake_avoid_recover_082.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2554_brake_avoid_recover_090.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2414_brake_avoid_recover_062.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2234_brake_avoid_recover_026.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2439_brake_avoid_recover_067.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2479_brake_avoid_recover_075.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2199_brake_avoid_recover_019.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2399_brake_avoid_recover_059.csv",
+      "scenario": "brake_avoid_recover"
+    },
+    {
+      "file": "2265_lift_power_bend_032.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2425_lift_power_bend_064.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2525_lift_power_bend_084.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2385_lift_power_bend_056.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2190_lift_power_bend_017.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2490_lift_power_bend_077.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2250_lift_power_bend_029.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2310_lift_power_bend_041.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2435_lift_power_bend_066.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2155_lift_power_bend_010.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2215_lift_power_bend_022.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2455_lift_power_bend_070.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2260_lift_power_bend_031.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2180_lift_power_bend_015.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2480_lift_power_bend_075.csv",
+      "scenario": "lift_power_bend"
+    },
+    {
+      "file": "2380_lift_power_bend_055.csv",
+      "scenario": "lift_power_bend"
+    }
+  ]
+}

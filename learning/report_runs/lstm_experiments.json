@@ -1,0 +1,768 @@
+{
+  "test": {
+    "10s": {
+      "LSTM 80 ep (baseline)": {
+        "episodes": 176,
+        "ade_m": 0.7800049781799316,
+        "fde_m": 1.771048665046692,
+        "fde_p95_m": 5.2272539138793945,
+        "worst_fde_m": 12.687684059143066,
+        "heading_final_mae_deg": 2.3943593502044678,
+        "state_mae": {
+          "body_roll_rad": 0.002548724412918091,
+          "body_pitch_rad": 0.004100889898836613,
+          "yaw_rate_body_rad_s": 0.025675106793642044,
+          "v_longitudinal_m_s": 0.2997278571128845,
+          "v_lateral_m_s": 0.03115425445139408
+        },
+        "fde_median_m": 1.063745141029358,
+        "fraction_endpoint_under_1m": 0.4772727272727273
+      },
+      "LSTM 200 ep": {
+        "episodes": 176,
+        "ade_m": 0.6796668171882629,
+        "fde_m": 1.717983603477478,
+        "fde_p95_m": 6.9294891357421875,
+        "worst_fde_m": 15.216836929321289,
+        "heading_final_mae_deg": 1.8881968259811401,
+        "state_mae": {
+          "body_roll_rad": 0.00207517109811306,
+          "body_pitch_rad": 0.003610629355534911,
+          "yaw_rate_body_rad_s": 0.02019468881189823,
+          "v_longitudinal_m_s": 0.26367101073265076,
+          "v_lateral_m_s": 0.025331487879157066
+        },
+        "fde_median_m": 0.9502931237220764,
+        "fraction_endpoint_under_1m": 0.5340909090909091
+      },
+      "LSTM noise 0.03": {
+        "episodes": 176,
+        "ade_m": 0.7691959142684937,
+        "fde_m": 1.7022361755371094,
+        "fde_p95_m": 5.791714191436768,
+        "worst_fde_m": 12.343125343322754,
+        "heading_final_mae_deg": 2.1202173233032227,
+        "state_mae": {
+          "body_roll_rad": 0.0025719935074448586,
+          "body_pitch_rad": 0.004222176503390074,
+          "yaw_rate_body_rad_s": 0.025538548827171326,
+          "v_longitudinal_m_s": 0.3094024360179901,
+          "v_lateral_m_s": 0.03070622682571411
+        },
+        "fde_median_m": 0.905657172203064,
+        "fraction_endpoint_under_1m": 0.5284090909090909
+      },
+      "LSTM noise 0.10": {
+        "episodes": 176,
+        "ade_m": 0.7903741002082825,
+        "fde_m": 1.8007266521453857,
+        "fde_p95_m": 6.336217880249023,
+        "worst_fde_m": 13.343032836914062,
+        "heading_final_mae_deg": 2.4003546237945557,
+        "state_mae": {
+          "body_roll_rad": 0.0025478058960288763,
+          "body_pitch_rad": 0.004212594125419855,
+          "yaw_rate_body_rad_s": 0.02594567835330963,
+          "v_longitudinal_m_s": 0.3058253228664398,
+          "v_lateral_m_s": 0.03142411261796951
+        },
+        "fde_median_m": 1.0103046894073486,
+        "fraction_endpoint_under_1m": 0.5
+      },
+      "LSTM noise 0.20": {
+        "episodes": 176,
+        "ade_m": 0.7660387754440308,
+        "fde_m": 1.693338394165039,
+        "fde_p95_m": 5.467440605163574,
+        "worst_fde_m": 12.684659957885742,
+        "heading_final_mae_deg": 2.43172287940979,
+        "state_mae": {
+          "body_roll_rad": 0.0025337550323456526,
+          "body_pitch_rad": 0.004140049684792757,
+          "yaw_rate_body_rad_s": 0.025357142090797424,
+          "v_longitudinal_m_s": 0.3014993965625763,
+          "v_lateral_m_s": 0.031323809176683426
+        },
+        "fde_median_m": 0.9622852802276611,
+        "fraction_endpoint_under_1m": 0.5397727272727273
+      },
+      "LSTM noise 0.10, 200 ep": {
+        "episodes": 176,
+        "ade_m": 0.7185549736022949,
+        "fde_m": 1.7361518144607544,
+        "fde_p95_m": 6.333560466766357,
+        "worst_fde_m": 15.546355247497559,
+        "heading_final_mae_deg": 1.7489467859268188,
+        "state_mae": {
+          "body_roll_rad": 0.0021744559053331614,
+          "body_pitch_rad": 0.003863051300868392,
+          "yaw_rate_body_rad_s": 0.020748939365148544,
+          "v_longitudinal_m_s": 0.2655830383300781,
+          "v_lateral_m_s": 0.026470903307199478
+        },
+        "fde_median_m": 0.9693620204925537,
+        "fraction_endpoint_under_1m": 0.5170454545454546
+      },
+      "LSTM seed 1": {
+        "episodes": 176,
+        "ade_m": 0.7854646444320679,
+        "fde_m": 1.7046641111373901,
+        "fde_p95_m": 6.588897228240967,
+        "worst_fde_m": 14.679367065429688,
+        "heading_final_mae_deg": 2.0807931423187256,
+        "state_mae": {
+          "body_roll_rad": 0.002560938708484173,
+          "body_pitch_rad": 0.0041987779550254345,
+          "yaw_rate_body_rad_s": 0.025096336379647255,
+          "v_longitudinal_m_s": 0.32809409499168396,
+          "v_lateral_m_s": 0.0307051632553339
+        },
+        "fde_median_m": 0.966077983379364,
+        "fraction_endpoint_under_1m": 0.5397727272727273
+      },
+      "LSTM seed 2": {
+        "episodes": 176,
+        "ade_m": 0.7730963230133057,
+        "fde_m": 1.7340691089630127,
+        "fde_p95_m": 5.743707656860352,
+        "worst_fde_m": 13.987324714660645,
+        "heading_final_mae_deg": 2.2751784324645996,
+        "state_mae": {
+          "body_roll_rad": 0.0025656295474618673,
+          "body_pitch_rad": 0.0041674100793898106,
+          "yaw_rate_body_rad_s": 0.026059165596961975,
+          "v_longitudinal_m_s": 0.3084647059440613,
+          "v_lateral_m_s": 0.030971355736255646
+        },
+        "fde_median_m": 0.9771438837051392,
+        "fraction_endpoint_under_1m": 0.5284090909090909
+      },
+      "LSTM seed 3": {
+        "episodes": 176,
+        "ade_m": 0.7658398151397705,
+        "fde_m": 1.685201644897461,
+        "fde_p95_m": 6.248404026031494,
+        "worst_fde_m": 13.664521217346191,
+        "heading_final_mae_deg": 2.1942453384399414,
+        "state_mae": {
+          "body_roll_rad": 0.002544021001085639,
+          "body_pitch_rad": 0.0041913134045898914,
+          "yaw_rate_body_rad_s": 0.025594118982553482,
+          "v_longitudinal_m_s": 0.30822014808654785,
+          "v_lateral_m_s": 0.031257741153240204
+        },
+        "fde_median_m": 0.9478362798690796,
+        "fraction_endpoint_under_1m": 0.5170454545454546
+      },
+      "LSTM seed 4": {
+        "episodes": 176,
+        "ade_m": 0.7753039002418518,
+        "fde_m": 1.7219493389129639,
+        "fde_p95_m": 6.9238691329956055,
+        "worst_fde_m": 12.082669258117676,
+        "heading_final_mae_deg": 2.3086318969726562,
+        "state_mae": {
+          "body_roll_rad": 0.002525781048461795,
+          "body_pitch_rad": 0.004203764256089926,
+          "yaw_rate_body_rad_s": 0.025450589135289192,
+          "v_longitudinal_m_s": 0.31096968054771423,
+          "v_lateral_m_s": 0.030820723623037338
+        },
+        "fde_median_m": 0.9373524188995361,
+        "fraction_endpoint_under_1m": 0.5284090909090909
+      },
+      "LSTM ensemble of 5": {
+        "episodes": 176,
+        "ade_m": 0.7461954951286316,
+        "fde_m": 1.588276982307434,
+        "fde_p95_m": 5.850755214691162,
+        "worst_fde_m": 12.972160339355469,
+        "heading_final_mae_deg": 2.1084113121032715,
+        "state_mae": {
+          "body_roll_rad": 0.0024984413757920265,
+          "body_pitch_rad": 0.004050810355693102,
+          "yaw_rate_body_rad_s": 0.02459537610411644,
+          "v_longitudinal_m_s": 0.2996501624584198,
+          "v_lateral_m_s": 0.030380241572856903
+        },
+        "fde_median_m": 0.8296535015106201,
+        "fraction_endpoint_under_1m": 0.5852272727272727
+      },
+      "Transformer 200 ep": {
+        "episodes": 176,
+        "ade_m": 0.7071722149848938,
+        "fde_m": 1.6938996315002441,
+        "fde_p95_m": 4.939686298370361,
+        "worst_fde_m": 16.324750900268555,
+        "heading_final_mae_deg": 2.6511054039001465,
+        "state_mae": {
+          "body_roll_rad": 0.0019527863478288054,
+          "body_pitch_rad": 0.00249047065153718,
+          "yaw_rate_body_rad_s": 0.02883206680417061,
+          "v_longitudinal_m_s": 0.3230228126049042,
+          "v_lateral_m_s": 0.025029899552464485
+        },
+        "fde_median_m": 1.062103271484375,
+        "fraction_endpoint_under_1m": 0.4772727272727273
+      }
+    },
+    "30s": {
+      "LSTM 80 ep (baseline)": {
+        "episodes": 80,
+        "ade_m": 4.423615455627441,
+        "fde_m": 9.005613327026367,
+        "fde_p95_m": 19.23687171936035,
+        "worst_fde_m": 28.970300674438477,
+        "heading_final_mae_deg": 4.659792423248291,
+        "state_mae": {
+          "body_roll_rad": 0.004200680647045374,
+          "body_pitch_rad": 0.004866778384894133,
+          "yaw_rate_body_rad_s": 0.02447710745036602,
+          "v_longitudinal_m_s": 0.5731034278869629,
+          "v_lateral_m_s": 0.0514802411198616
+        },
+        "fde_median_m": 7.214292526245117,
+        "fraction_endpoint_under_1m": 0.025
+      },
+      "LSTM 200 ep": {
+        "episodes": 80,
+        "ade_m": 3.956157922744751,
+        "fde_m": 9.387248039245605,
+        "fde_p95_m": 22.53038215637207,
+        "worst_fde_m": 33.76943588256836,
+        "heading_final_mae_deg": 3.5547890663146973,
+        "state_mae": {
+          "body_roll_rad": 0.0035434304736554623,
+          "body_pitch_rad": 0.0041932612657547,
+          "yaw_rate_body_rad_s": 0.02000947669148445,
+          "v_longitudinal_m_s": 0.4837142527103424,
+          "v_lateral_m_s": 0.04715575650334358
+        },
+        "fde_median_m": 7.256505966186523,
+        "fraction_endpoint_under_1m": 0.0125
+      },
+      "LSTM noise 0.03": {
+        "episodes": 80,
+        "ade_m": 4.564034938812256,
+        "fde_m": 10.177972793579102,
+        "fde_p95_m": 21.790761947631836,
+        "worst_fde_m": 25.466995239257812,
+        "heading_final_mae_deg": 4.981697082519531,
+        "state_mae": {
+          "body_roll_rad": 0.004355456214398146,
+          "body_pitch_rad": 0.005102206487208605,
+          "yaw_rate_body_rad_s": 0.025157738476991653,
+          "v_longitudinal_m_s": 0.5794488191604614,
+          "v_lateral_m_s": 0.05167979747056961
+        },
+        "fde_median_m": 9.094316482543945,
+        "fraction_endpoint_under_1m": 0.025
+      },
+      "LSTM noise 0.10": {
+        "episodes": 80,
+        "ade_m": 4.495406627655029,
+        "fde_m": 9.717687606811523,
+        "fde_p95_m": 20.85087776184082,
+        "worst_fde_m": 28.279417037963867,
+        "heading_final_mae_deg": 4.943839073181152,
+        "state_mae": {
+          "body_roll_rad": 0.004221783485263586,
+          "body_pitch_rad": 0.0051614074036479,
+          "yaw_rate_body_rad_s": 0.025306109338998795,
+          "v_longitudinal_m_s": 0.5762947201728821,
+          "v_lateral_m_s": 0.05222824215888977
+        },
+        "fde_median_m": 8.598224639892578,
+        "fraction_endpoint_under_1m": 0.025
+      },
+      "LSTM noise 0.20": {
+        "episodes": 80,
+        "ade_m": 4.378612995147705,
+        "fde_m": 9.26384162902832,
+        "fde_p95_m": 19.26877212524414,
+        "worst_fde_m": 32.284061431884766,
+        "heading_final_mae_deg": 4.417163848876953,
+        "state_mae": {
+          "body_roll_rad": 0.004222323652356863,
+          "body_pitch_rad": 0.005373238120228052,
+          "yaw_rate_body_rad_s": 0.0240138191729784,
+          "v_longitudinal_m_s": 0.5618590712547302,
+          "v_lateral_m_s": 0.05218179151415825
+        },
+        "fde_median_m": 8.084342002868652,
+        "fraction_endpoint_under_1m": 0.0125
+      },
+      "LSTM noise 0.10, 200 ep": {
+        "episodes": 80,
+        "ade_m": 3.875382900238037,
+        "fde_m": 9.097186088562012,
+        "fde_p95_m": 20.924259185791016,
+        "worst_fde_m": 30.28074836730957,
+        "heading_final_mae_deg": 3.972188949584961,
+        "state_mae": {
+          "body_roll_rad": 0.0036988735664635897,
+          "body_pitch_rad": 0.0044695972464978695,
+          "yaw_rate_body_rad_s": 0.02039255015552044,
+          "v_longitudinal_m_s": 0.48322564363479614,
+          "v_lateral_m_s": 0.04789141193032265
+        },
+        "fde_median_m": 7.577693939208984,
+        "fraction_endpoint_under_1m": 0.0625
+      },
+      "LSTM seed 1": {
+        "episodes": 80,
+        "ade_m": 4.242996692657471,
+        "fde_m": 9.274566650390625,
+        "fde_p95_m": 21.088768005371094,
+        "worst_fde_m": 25.628171920776367,
+        "heading_final_mae_deg": 4.40607213973999,
+        "state_mae": {
+          "body_roll_rad": 0.004231164697557688,
+          "body_pitch_rad": 0.005045220721513033,
+          "yaw_rate_body_rad_s": 0.023899545893073082,
+          "v_longitudinal_m_s": 0.5955306887626648,
+          "v_lateral_m_s": 0.05083475634455681
+        },
+        "fde_median_m": 8.02833366394043,
+        "fraction_endpoint_under_1m": 0.025
+      },
+      "LSTM seed 2": {
+        "episodes": 80,
+        "ade_m": 3.9985435009002686,
+        "fde_m": 8.842264175415039,
+        "fde_p95_m": 19.732900619506836,
+        "worst_fde_m": 35.63080596923828,
+        "heading_final_mae_deg": 4.063040733337402,
+        "state_mae": {
+          "body_roll_rad": 0.004445724189281464,
+          "body_pitch_rad": 0.005035043228417635,
+          "yaw_rate_body_rad_s": 0.02382158860564232,
+          "v_longitudinal_m_s": 0.5699725151062012,
+          "v_lateral_m_s": 0.05196191370487213
+        },
+        "fde_median_m": 7.492603302001953,
+        "fraction_endpoint_under_1m": 0.0375
+      },
+      "LSTM seed 3": {
+        "episodes": 80,
+        "ade_m": 4.63252592086792,
+        "fde_m": 10.454145431518555,
+        "fde_p95_m": 23.39193344116211,
+        "worst_fde_m": 34.620849609375,
+        "heading_final_mae_deg": 4.649763584136963,
+        "state_mae": {
+          "body_roll_rad": 0.004318909719586372,
+          "body_pitch_rad": 0.005346402060240507,
+          "yaw_rate_body_rad_s": 0.025029659271240234,
+          "v_longitudinal_m_s": 0.6089277267456055,
+          "v_lateral_m_s": 0.052692100405693054
+        },
+        "fde_median_m": 9.073145866394043,
+        "fraction_endpoint_under_1m": 0.0125
+      },
+      "LSTM seed 4": {
+        "episodes": 80,
+        "ade_m": 4.295743465423584,
+        "fde_m": 9.649515151977539,
+        "fde_p95_m": 21.136016845703125,
+        "worst_fde_m": 25.5322208404541,
+        "heading_final_mae_deg": 3.9666740894317627,
+        "state_mae": {
+          "body_roll_rad": 0.004162834957242012,
+          "body_pitch_rad": 0.005166121758520603,
+          "yaw_rate_body_rad_s": 0.02400101162493229,
+          "v_longitudinal_m_s": 0.5548434257507324,
+          "v_lateral_m_s": 0.05174815654754639
+        },
+        "fde_median_m": 9.059257507324219,
+        "fraction_endpoint_under_1m": 0.0375
+      },
+      "LSTM ensemble of 5": {
+        "episodes": 80,
+        "ade_m": 3.9746217727661133,
+        "fde_m": 8.61987018585205,
+        "fde_p95_m": 20.298145294189453,
+        "worst_fde_m": 27.94961166381836,
+        "heading_final_mae_deg": 4.010836124420166,
+        "state_mae": {
+          "body_roll_rad": 0.004152482841163874,
+          "body_pitch_rad": 0.004772230517119169,
+          "yaw_rate_body_rad_s": 0.02226855605840683,
+          "v_longitudinal_m_s": 0.5419592261314392,
+          "v_lateral_m_s": 0.05088276416063309
+        },
+        "fde_median_m": 7.051817893981934,
+        "fraction_endpoint_under_1m": 0.0125
+      },
+      "Transformer 200 ep": {
+        "episodes": 80,
+        "ade_m": 4.417410850524902,
+        "fde_m": 9.105912208557129,
+        "fde_p95_m": 18.97225570678711,
+        "worst_fde_m": 27.978679656982422,
+        "heading_final_mae_deg": 6.4308366775512695,
+        "state_mae": {
+          "body_roll_rad": 0.005391773302108049,
+          "body_pitch_rad": 0.004878311883658171,
+          "yaw_rate_body_rad_s": 0.041585538536310196,
+          "v_longitudinal_m_s": 0.5906898975372314,
+          "v_lateral_m_s": 0.07354307174682617
+        },
+        "fde_median_m": 7.593161582946777,
+        "fraction_endpoint_under_1m": 0.0125
+      }
+    },
+    "40s drive 2444": {
+      "LSTM 80 ep (baseline)": {
+        "episodes": 1,
+        "ade_m": 16.463842391967773,
+        "fde_m": 56.63080596923828,
+        "fde_p95_m": 56.63080596923828,
+        "worst_fde_m": 56.63080596923828,
+        "heading_final_mae_deg": 15.957602500915527,
+        "state_mae": {
+          "body_roll_rad": 0.00506984069943428,
+          "body_pitch_rad": 0.0046922024339437485,
+          "yaw_rate_body_rad_s": 0.06002795696258545,
+          "v_longitudinal_m_s": 1.0154523849487305,
+          "v_lateral_m_s": 0.06484382599592209
+        },
+        "fde_median_m": 56.63080596923828,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM 200 ep": {
+        "episodes": 1,
+        "ade_m": 20.449874877929688,
+        "fde_m": 62.174434661865234,
+        "fde_p95_m": 62.174434661865234,
+        "worst_fde_m": 62.174434661865234,
+        "heading_final_mae_deg": 23.144777297973633,
+        "state_mae": {
+          "body_roll_rad": 0.003831472946330905,
+          "body_pitch_rad": 0.005103601608425379,
+          "yaw_rate_body_rad_s": 0.04323422908782959,
+          "v_longitudinal_m_s": 0.9118425846099854,
+          "v_lateral_m_s": 0.05885940045118332
+        },
+        "fde_median_m": 62.174434661865234,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM noise 0.03": {
+        "episodes": 1,
+        "ade_m": 21.90226173400879,
+        "fde_m": 74.58028411865234,
+        "fde_p95_m": 74.58028411865234,
+        "worst_fde_m": 74.58028411865234,
+        "heading_final_mae_deg": 21.13043975830078,
+        "state_mae": {
+          "body_roll_rad": 0.0050836955197155476,
+          "body_pitch_rad": 0.0061163329519331455,
+          "yaw_rate_body_rad_s": 0.06254293769598007,
+          "v_longitudinal_m_s": 0.6309605240821838,
+          "v_lateral_m_s": 0.0658000037074089
+        },
+        "fde_median_m": 74.58028411865234,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM noise 0.10": {
+        "episodes": 1,
+        "ade_m": 23.796249389648438,
+        "fde_m": 72.23629760742188,
+        "fde_p95_m": 72.23629760742188,
+        "worst_fde_m": 72.23629760742188,
+        "heading_final_mae_deg": 20.155088424682617,
+        "state_mae": {
+          "body_roll_rad": 0.004781685769557953,
+          "body_pitch_rad": 0.005698574241250753,
+          "yaw_rate_body_rad_s": 0.06269092857837677,
+          "v_longitudinal_m_s": 0.7607685327529907,
+          "v_lateral_m_s": 0.06829479336738586
+        },
+        "fde_median_m": 72.23629760742188,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM noise 0.20": {
+        "episodes": 1,
+        "ade_m": 19.283123016357422,
+        "fde_m": 74.99552917480469,
+        "fde_p95_m": 74.99552917480469,
+        "worst_fde_m": 74.99552917480469,
+        "heading_final_mae_deg": 23.3431339263916,
+        "state_mae": {
+          "body_roll_rad": 0.005141349043697119,
+          "body_pitch_rad": 0.005252308677881956,
+          "yaw_rate_body_rad_s": 0.06436615437269211,
+          "v_longitudinal_m_s": 0.49039602279663086,
+          "v_lateral_m_s": 0.06624049693346024
+        },
+        "fde_median_m": 74.99552917480469,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM noise 0.10, 200 ep": {
+        "episodes": 1,
+        "ade_m": 18.73488426208496,
+        "fde_m": 59.94354248046875,
+        "fde_p95_m": 59.94354248046875,
+        "worst_fde_m": 59.94354248046875,
+        "heading_final_mae_deg": 22.485071182250977,
+        "state_mae": {
+          "body_roll_rad": 0.004322427324950695,
+          "body_pitch_rad": 0.005397062748670578,
+          "yaw_rate_body_rad_s": 0.04729234427213669,
+          "v_longitudinal_m_s": 1.0309937000274658,
+          "v_lateral_m_s": 0.06050131842494011
+        },
+        "fde_median_m": 59.94354248046875,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM seed 1": {
+        "episodes": 1,
+        "ade_m": 15.111431121826172,
+        "fde_m": 57.10605239868164,
+        "fde_p95_m": 57.10605239868164,
+        "worst_fde_m": 57.10605239868164,
+        "heading_final_mae_deg": 15.054555892944336,
+        "state_mae": {
+          "body_roll_rad": 0.005201276857405901,
+          "body_pitch_rad": 0.00598450331017375,
+          "yaw_rate_body_rad_s": 0.06319916993379593,
+          "v_longitudinal_m_s": 0.5610406994819641,
+          "v_lateral_m_s": 0.06793282926082611
+        },
+        "fde_median_m": 57.10605239868164,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM seed 2": {
+        "episodes": 1,
+        "ade_m": 26.862403869628906,
+        "fde_m": 92.94275665283203,
+        "fde_p95_m": 92.94275665283203,
+        "worst_fde_m": 92.94275665283203,
+        "heading_final_mae_deg": 30.158185958862305,
+        "state_mae": {
+          "body_roll_rad": 0.0049767266027629375,
+          "body_pitch_rad": 0.006192004308104515,
+          "yaw_rate_body_rad_s": 0.06196262314915657,
+          "v_longitudinal_m_s": 0.8179340362548828,
+          "v_lateral_m_s": 0.06549674272537231
+        },
+        "fde_median_m": 92.94275665283203,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM seed 3": {
+        "episodes": 1,
+        "ade_m": 15.56736946105957,
+        "fde_m": 57.49784469604492,
+        "fde_p95_m": 57.49784469604492,
+        "worst_fde_m": 57.49784469604492,
+        "heading_final_mae_deg": 19.166349411010742,
+        "state_mae": {
+          "body_roll_rad": 0.00465401541441679,
+          "body_pitch_rad": 0.005925028584897518,
+          "yaw_rate_body_rad_s": 0.0580909326672554,
+          "v_longitudinal_m_s": 0.9528915286064148,
+          "v_lateral_m_s": 0.0640680268406868
+        },
+        "fde_median_m": 57.49784469604492,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM seed 4": {
+        "episodes": 1,
+        "ade_m": 9.492142677307129,
+        "fde_m": 30.2973575592041,
+        "fde_p95_m": 30.2973575592041,
+        "worst_fde_m": 30.2973575592041,
+        "heading_final_mae_deg": 8.614555358886719,
+        "state_mae": {
+          "body_roll_rad": 0.005360153969377279,
+          "body_pitch_rad": 0.005784494336694479,
+          "yaw_rate_body_rad_s": 0.0630933865904808,
+          "v_longitudinal_m_s": 0.8345088362693787,
+          "v_lateral_m_s": 0.0653679221868515
+        },
+        "fde_median_m": 30.2973575592041,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "LSTM ensemble of 5": {
+        "episodes": 1,
+        "ade_m": 16.439167022705078,
+        "fde_m": 57.699649810791016,
+        "fde_p95_m": 57.699649810791016,
+        "worst_fde_m": 57.699649810791016,
+        "heading_final_mae_deg": 17.79090690612793,
+        "state_mae": {
+          "body_roll_rad": 0.004882414359599352,
+          "body_pitch_rad": 0.005492604803293943,
+          "yaw_rate_body_rad_s": 0.05974380671977997,
+          "v_longitudinal_m_s": 0.7207320928573608,
+          "v_lateral_m_s": 0.06417685002088547
+        },
+        "fde_median_m": 57.699649810791016,
+        "fraction_endpoint_under_1m": 0.0
+      },
+      "Transformer 200 ep": {
+        "episodes": 1,
+        "ade_m": 28.472429275512695,
+        "fde_m": 193.90234375,
+        "fde_p95_m": 193.90234375,
+        "worst_fde_m": 193.90234375,
+        "heading_final_mae_deg": 160.52096557617188,
+        "state_mae": {
+          "body_roll_rad": 0.006414822768419981,
+          "body_pitch_rad": 0.00961108598858118,
+          "yaw_rate_body_rad_s": 0.11699864268302917,
+          "v_longitudinal_m_s": 0.46661728620529175,
+          "v_lateral_m_s": 0.5243058204650879
+        },
+        "fde_median_m": 193.90234375,
+        "fraction_endpoint_under_1m": 0.0
+      }
+    }
+  },
+  "paired": {
+    "10s: LSTM ensemble of 5 - LSTM 80 ep (baseline)": {
+      "fde_diff_m": -0.1827717274427414,
+      "ci95": [
+        -0.269,
+        -0.097
+      ],
+      "a_better": 118,
+      "n": 176
+    },
+    "10s: LSTM 200 ep - LSTM 80 ep (baseline)": {
+      "fde_diff_m": -0.05306510999798775,
+      "ci95": [
+        -0.187,
+        0.081
+      ],
+      "a_better": 96,
+      "n": 176
+    },
+    "10s: LSTM noise 0.03 - LSTM 80 ep (baseline)": {
+      "fde_diff_m": -0.06881239265203476,
+      "ci95": [
+        -0.174,
+        0.035
+      ],
+      "a_better": 99,
+      "n": 176
+    },
+    "10s: LSTM noise 0.10 - LSTM 80 ep (baseline)": {
+      "fde_diff_m": 0.02967793494462967,
+      "ci95": [
+        -0.08,
+        0.14
+      ],
+      "a_better": 87,
+      "n": 176
+    },
+    "10s: LSTM noise 0.20 - LSTM 80 ep (baseline)": {
+      "fde_diff_m": -0.0777103453874588,
+      "ci95": [
+        -0.187,
+        0.029
+      ],
+      "a_better": 79,
+      "n": 176
+    },
+    "10s: LSTM noise 0.10, 200 ep - LSTM 80 ep (baseline)": {
+      "fde_diff_m": -0.03489689901471138,
+      "ci95": [
+        -0.16,
+        0.093
+      ],
+      "a_better": 88,
+      "n": 176
+    },
+    "10s: LSTM noise 0.10, 200 ep - Transformer 200 ep": {
+      "fde_diff_m": 0.04225214943289757,
+      "ci95": [
+        -0.129,
+        0.221
+      ],
+      "a_better": 85,
+      "n": 176
+    },
+    "10s: LSTM ensemble of 5 - Transformer 200 ep": {
+      "fde_diff_m": -0.10562267154455185,
+      "ci95": [
+        -0.285,
+        0.076
+      ],
+      "a_better": 104,
+      "n": 176
+    },
+    "30s: LSTM ensemble of 5 - LSTM 80 ep (baseline)": {
+      "fde_diff_m": -0.3857438266277313,
+      "ci95": [
+        -1.006,
+        0.22
+      ],
+      "a_better": 44,
+      "n": 80
+    },
+    "30s: LSTM 200 ep - LSTM 80 ep (baseline)": {
+      "fde_diff_m": 0.3816346824169159,
+      "ci95": [
+        -0.673,
+        1.421
+      ],
+      "a_better": 35,
+      "n": 80
+    },
+    "30s: LSTM noise 0.03 - LSTM 80 ep (baseline)": {
+      "fde_diff_m": 1.172359824180603,
+      "ci95": [
+        0.085,
+        2.231
+      ],
+      "a_better": 28,
+      "n": 80
+    },
+    "30s: LSTM noise 0.10 - LSTM 80 ep (baseline)": {
+      "fde_diff_m": 0.7120749950408936,
+      "ci95": [
+        -0.161,
+        1.612
+      ],
+      "a_better": 35,
+      "n": 80
+    },
+    "30s: LSTM noise 0.20 - LSTM 80 ep (baseline)": {
+      "fde_diff_m": 0.2582288086414337,
+      "ci95": [
+        -0.825,
+        1.347
+      ],
+      "a_better": 35,
+      "n": 80
+    },
+    "30s: LSTM noise 0.10, 200 ep - LSTM 80 ep (baseline)": {
+      "fde_diff_m": 0.09157247841358185,
+      "ci95": [
+        -0.982,
+        1.17
+      ],
+      "a_better": 42,
+      "n": 80
+    },
+    "30s: LSTM noise 0.10, 200 ep - Transformer 200 ep": {
+      "fde_diff_m": -0.008725929073989391,
+      "ci95": [
+        -1.176,
+        1.145
+      ],
+      "a_better": 43,
+      "n": 80
+    },
+    "30s: LSTM ensemble of 5 - Transformer 200 ep": {
+      "fde_diff_m": -0.48604217171669006,
+      "ci95": [
+        -1.459,
+        0.488
+      ],
+      "a_better": 45,
+      "n": 80
+    }
+  }
+}

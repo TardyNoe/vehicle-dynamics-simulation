@@ -13,11 +13,11 @@ CONTROLS=['throttle','brake','steering']
 DT=.02
 
 
-def load_episode(path):
+def load_episode(path, samples=500):
     with Path(path).open(newline='') as f: rows=list(csv.DictReader(f))
     u=np.array([[float(r[k]) for k in CONTROLS] for r in rows],np.float32)
     s=np.array([[float(r[k]) for k in STATES] for r in rows],np.float32)
-    if len(rows)!=500 or not np.isfinite(u).all() or not np.isfinite(s).all():
+    if len(rows)!=samples or not np.isfinite(u).all() or not np.isfinite(s).all():
         raise ValueError(f'Invalid episode: {path}')
     if not np.allclose(np.diff([float(r['time_s']) for r in rows]),DT,atol=1e-7):
         raise ValueError('Expected 50 Hz data.')
@@ -61,15 +61,36 @@ def reverse_sum(a):
     return np.cumsum(a[:,::-1],axis=1)[:,::-1]
 
 
-def trajectory_loss_gradient(states,target_xy,target_heading,weight=1.):
+def window_loss_gradient(error, scale):
+    """Mean squared change in cumulative error over 2, 5 and 10 second windows."""
+    gradient = np.zeros_like(error)
+    loss = 0.
+    for width in (100, 250, 500):
+        width = min(width, error.shape[1] - 1)
+        starts = np.arange(0, error.shape[1] - width, 50)
+        starts = np.unique(np.append(starts, error.shape[1] - 1 - width))
+        ends = starts + width
+        delta = (error[:, ends] - error[:, starts]) / scale
+        loss += float(np.mean(delta**2)) / 3
+        derivative = 2 * delta / (3 * delta.size * scale)
+        gradient[:, ends] += derivative
+        gradient[:, starts] -= derivative
+    return loss, gradient
+
+
+def trajectory_loss_gradient(states,target_xy,target_heading,weight=1., *, endpoints=None, heading_multiplier=1.,
+                             window_heading_weight=0., window_distance_weight=0., target_distance=None):
     xy,heading,c=geometry(states)
     roll,pitch,r,u,v,cr,cp,tr,tp,dp,cy,sy,A,B,raw_roll,raw_pitch=c
     batch,length,_=states.shape
     error=xy-target_xy;heading_error=heading-target_heading
-    loss=weight*(5*(np.mean(error**2)+np.mean(error[:,-1]**2))/25+
-                 .1*np.mean(heading_error**2)/.04)
-    dposition=weight*5*error/(25*batch*length)
-    dposition[:,-1]+=weight*5*error[:,-1]/(25*batch)
+    if endpoints is None:
+        endpoints=np.array([length-1])
+    endpoint_error=error[:,endpoints]
+    loss=weight*(.2*(np.mean(error**2)+np.mean(endpoint_error**2))+
+                 2.5*heading_multiplier*np.mean(heading_error**2))
+    dposition=weight*.2*error/(batch*length)
+    dposition[:,endpoints]+=weight*.2*endpoint_error/(batch*len(endpoints))
     dvelocity=DT*reverse_sum(dposition[:,1:])
     dx,dy=dvelocity[:,:,0],dvelocity[:,:,1]
     dyaw=dx*(-sy*A-cy*B)+dy*(cy*A-sy*B)
@@ -77,8 +98,17 @@ def trajectory_loss_gradient(states,target_xy,target_heading,weight=1.):
     du=dA/cp-dB*tr*tp;dv=dB/cr
     droll=dB*(v*tr/cr-u*(1+tr**2)*tp)
     dpitch=dA*u*tp/cp-dB*u*tr*(1+tp**2)
-    dheading=weight*.2*heading_error/(.04*batch*length)
+    dheading=weight*5*heading_multiplier*heading_error/(batch*length)
+    if window_heading_weight:
+        window_loss, gradient = window_loss_gradient(heading_error, .15)
+        loss += window_heading_weight * window_loss
+        dheading += window_heading_weight * gradient
     dstep=reverse_sum(dyaw)-.5*dyaw+reverse_sum(dheading[:,1:])
+    if window_distance_weight:
+        distance = np.concatenate([np.zeros_like(u[:, :1]), np.cumsum(u*DT, axis=1)], 1)
+        window_loss, gradient = window_loss_gradient(distance-target_distance, 2.)
+        loss += window_distance_weight * window_loss
+        du += window_distance_weight * DT * reverse_sum(gradient[:, 1:])
     dr=dstep*DT/(cr*cp)
     droll+=dstep*(DT*r*tr/(cr*cp)+dp*(1+tr**2)/cp)
     dpitch+=dstep*(DT*r*tp/(cr*cp)+dp*tr*tp/cp)

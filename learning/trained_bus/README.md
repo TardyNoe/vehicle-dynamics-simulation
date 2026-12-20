@@ -1,5 +1,7 @@
 # Transfer to the UAZ Bus
 
+These are early transfer runs, started from short BMW checkpoints. The LSTM transfer reported in the project report is in [`../report_runs/`](../report_runs/README.md#transfer-to-the-uaz-bus).
+
 Both models on the 20 held-out 30-second drives of `Bus_dataset/split.json` (70 training, 10 validation). Each rollout uses one measured initial state, then driver commands only.
 
 | Model | Mean path error | Mean endpoint error |

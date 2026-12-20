@@ -1,5 +1,7 @@
 # Causal transformer
 
+These are the first transformer runs. The final transformer, trained for 200 epochs on all four BMW groups, is in [`../report_runs/tf40_200`](../report_runs/README.md).
+
 A transformer counterpart of the LSTM, using the same protocol: one measured initial state, then driver commands only.
 
 Each of the 4 layers (64 units, 4 heads) attends to the last 5 seconds of commands through a causal sliding window with rotary position embeddings. Each layer also corrects the state derivative. The integrated state is passed to the next layer, so all time steps are trained in parallel.

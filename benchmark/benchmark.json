@@ -1,0 +1,54 @@
+{
+  "machine": "arm64",
+  "os": "Darwin",
+  "simulated_seconds": 40,
+  "physics_hz": 500,
+  "outputs_hz": 50,
+  "cases": [
+    {
+      "file": "2155_lift_power_bend_010.csv",
+      "pychrono_s": [
+        7.574508625024464,
+        7.475342457997613,
+        7.991590833000373
+      ],
+      "lstm_s": [
+        0.047774082981050014,
+        0.047638459014706314,
+        0.04781045799609274
+      ]
+    },
+    {
+      "file": "2444_brake_avoid_recover_068.csv",
+      "pychrono_s": [
+        7.776466041977983,
+        7.56508270901395,
+        7.616699874983169
+      ],
+      "lstm_s": [
+        0.04781512502813712,
+        0.047941791999619454,
+        0.04756058397470042
+      ]
+    },
+    {
+      "file": "2178_brake_release_apex_015.csv",
+      "pychrono_s": [
+        7.5488947500125505,
+        7.68349904200295,
+        7.76734583301004
+      ],
+      "lstm_s": [
+        0.047849750029854476,
+        0.04796387499663979,
+        0.04784383304649964
+      ]
+    }
+  ],
+  "median_pychrono_s": 7.616699874983169,
+  "median_lstm_s": 0.04781512502813712,
+  "speedup": 159.2947811074649,
+  "pychrono_times_realtime": 5.251618241041483,
+  "lstm_times_realtime": 836.5553781666731,
+  "checkpoint": "learning/report_runs/loss_heading_distance_mixed_start/best.npz"
+}

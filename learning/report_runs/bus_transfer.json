@@ -1,0 +1,246 @@
+{
+  "validation_selected": "alternate_bmw_start",
+  "test_count": 20,
+  "results": {
+    "previous_transfer": {
+      "ade_m": 5.729158401489258,
+      "fde_m": 12.436132431030273,
+      "fde_p95_m": 29.506256103515625,
+      "worst_fde_m": 30.114519119262695,
+      "fde_by_horizon_m": [
+        3.8504364490509033,
+        7.271852016448975,
+        12.436132431030273
+      ],
+      "checkpoint": "learning/report_runs/bus_previous_transfer/best.npz",
+      "epoch": 85,
+      "endpoint_by_run_m": {
+        "091_long_sweep_09.csv": 8.369122505187988,
+        "071_long_sweep_07.csv": 10.06248664855957,
+        "082_multi_stop_08.csv": 16.073827743530273,
+        "042_multi_stop_04.csv": 12.643749237060547,
+        "023_linked_hairpins_02.csv": 8.30075740814209,
+        "043_linked_hairpins_04.csv": 18.031700134277344,
+        "054_double_avoid_05.csv": 1.9616106748580933,
+        "004_double_avoid_00.csv": 16.567157745361328,
+        "015_coast_recovery_01.csv": 29.4742431640625,
+        "045_coast_recovery_04.csv": 8.022315979003906,
+        "046_variable_slalom_04.csv": 8.893993377685547,
+        "026_variable_slalom_02.csv": 11.217787742614746,
+        "087_brake_release_08.csv": 10.648850440979004,
+        "077_brake_release_07.csv": 9.874728202819824,
+        "008_corner_lift_00.csv": 12.81264877319336,
+        "078_corner_lift_07.csv": 9.534552574157715,
+        "099_power_steps_09.csv": 7.56819486618042,
+        "059_power_steps_05.csv": 30.114519119262695,
+        "060_complex_bends_05.csv": 10.838594436645508,
+        "080_complex_bends_07.csv": 7.711804389953613
+      }
+    },
+    "scratch": {
+      "ade_m": 8.111183166503906,
+      "fde_m": 14.384126663208008,
+      "fde_p95_m": 27.975730895996094,
+      "worst_fde_m": 63.359825134277344,
+      "fde_by_horizon_m": [
+        7.658773899078369,
+        9.969651222229004,
+        14.384126663208008
+      ],
+      "checkpoint": "learning/report_runs/bus_scratch/best.npz",
+      "epoch": 135,
+      "endpoint_by_run_m": {
+        "091_long_sweep_09.csv": 15.394646644592285,
+        "071_long_sweep_07.csv": 2.417293071746826,
+        "082_multi_stop_08.csv": 14.882153511047363,
+        "042_multi_stop_04.csv": 14.757988929748535,
+        "023_linked_hairpins_02.csv": 7.984519004821777,
+        "043_linked_hairpins_04.csv": 26.113439559936523,
+        "054_double_avoid_05.csv": 5.957946300506592,
+        "004_double_avoid_00.csv": 10.519399642944336,
+        "015_coast_recovery_01.csv": 9.06965160369873,
+        "045_coast_recovery_04.csv": 6.1850786209106445,
+        "046_variable_slalom_04.csv": 11.752915382385254,
+        "026_variable_slalom_02.csv": 3.9570741653442383,
+        "087_brake_release_08.csv": 23.997251510620117,
+        "077_brake_release_07.csv": 8.579883575439453,
+        "008_corner_lift_00.csv": 63.359825134277344,
+        "078_corner_lift_07.csv": 11.24150562286377,
+        "099_power_steps_09.csv": 8.433520317077637,
+        "059_power_steps_05.csv": 8.9058837890625,
+        "060_complex_bends_05.csv": 21.699100494384766,
+        "080_complex_bends_07.csv": 12.473444938659668
+      }
+    },
+    "unadapted_bmw": {
+      "ade_m": 66.46440124511719,
+      "fde_m": 135.8654327392578,
+      "fde_p95_m": 207.0858154296875,
+      "worst_fde_m": 232.00918579101562,
+      "fde_by_horizon_m": [
+        39.145835876464844,
+        97.51641082763672,
+        135.8654327392578
+      ],
+      "checkpoint": "learning/report_runs/loss_heading_distance_mixed_start/best.npz",
+      "epoch": 32,
+      "endpoint_by_run_m": {
+        "091_long_sweep_09.csv": 108.48221588134766,
+        "071_long_sweep_07.csv": 96.44340515136719,
+        "082_multi_stop_08.csv": 78.43653869628906,
+        "042_multi_stop_04.csv": 79.50753021240234,
+        "023_linked_hairpins_02.csv": 107.07209777832031,
+        "043_linked_hairpins_04.csv": 90.47904968261719,
+        "054_double_avoid_05.csv": 129.1090087890625,
+        "004_double_avoid_00.csv": 128.7062530517578,
+        "015_coast_recovery_01.csv": 205.77407836914062,
+        "045_coast_recovery_04.csv": 185.1322021484375,
+        "046_variable_slalom_04.csv": 187.11239624023438,
+        "026_variable_slalom_02.csv": 173.12376403808594,
+        "087_brake_release_08.csv": 41.28129959106445,
+        "077_brake_release_07.csv": 42.768524169921875,
+        "008_corner_lift_00.csv": 180.67059326171875,
+        "078_corner_lift_07.csv": 232.00918579101562,
+        "099_power_steps_09.csv": 163.76034545898438,
+        "059_power_steps_05.csv": 185.76995849609375,
+        "060_complex_bends_05.csv": 153.06509399414062,
+        "080_complex_bends_07.csv": 148.60507202148438
+      }
+    },
+    "original_loss": {
+      "ade_m": 5.526369571685791,
+      "fde_m": 10.380350112915039,
+      "fde_p95_m": 15.287492752075195,
+      "worst_fde_m": 25.396623611450195,
+      "fde_by_horizon_m": [
+        3.7611331939697266,
+        7.721623420715332,
+        10.380350112915039
+      ],
+      "checkpoint": "learning/report_runs/bus_original_loss/best.npz",
+      "epoch": 65,
+      "endpoint_by_run_m": {
+        "091_long_sweep_09.csv": 14.755441665649414,
+        "071_long_sweep_07.csv": 10.238073348999023,
+        "082_multi_stop_08.csv": 12.60774040222168,
+        "042_multi_stop_04.csv": 11.670760154724121,
+        "023_linked_hairpins_02.csv": 14.164172172546387,
+        "043_linked_hairpins_04.csv": 9.677314758300781,
+        "054_double_avoid_05.csv": 7.9839677810668945,
+        "004_double_avoid_00.csv": 9.773695945739746,
+        "015_coast_recovery_01.csv": 11.50084114074707,
+        "045_coast_recovery_04.csv": 8.89002799987793,
+        "046_variable_slalom_04.csv": 7.779684066772461,
+        "026_variable_slalom_02.csv": 8.018606185913086,
+        "087_brake_release_08.csv": 7.001269817352295,
+        "077_brake_release_07.csv": 25.396623611450195,
+        "008_corner_lift_00.csv": 8.060317039489746,
+        "078_corner_lift_07.csv": 10.44044303894043,
+        "099_power_steps_09.csv": 6.200604438781738,
+        "059_power_steps_05.csv": 3.2778518199920654,
+        "060_complex_bends_05.csv": 11.405832290649414,
+        "080_complex_bends_07.csv": 8.763725280761719
+      },
+      "validation_score": 12.37927541732788
+    },
+    "window_loss": {
+      "ade_m": 5.891448020935059,
+      "fde_m": 11.539119720458984,
+      "fde_p95_m": 18.31361961364746,
+      "worst_fde_m": 22.571136474609375,
+      "fde_by_horizon_m": [
+        4.335196495056152,
+        8.381071090698242,
+        11.539119720458984
+      ],
+      "checkpoint": "learning/report_runs/bus_window_loss/best.npz",
+      "epoch": 60,
+      "endpoint_by_run_m": {
+        "091_long_sweep_09.csv": 11.80245590209961,
+        "071_long_sweep_07.csv": 2.5775094032287598,
+        "082_multi_stop_08.csv": 11.211583137512207,
+        "042_multi_stop_04.csv": 11.885560035705566,
+        "023_linked_hairpins_02.csv": 14.984460830688477,
+        "043_linked_hairpins_04.csv": 16.636390686035156,
+        "054_double_avoid_05.csv": 13.989063262939453,
+        "004_double_avoid_00.csv": 22.571136474609375,
+        "015_coast_recovery_01.csv": 7.293127536773682,
+        "045_coast_recovery_04.csv": 6.748761177062988,
+        "046_variable_slalom_04.csv": 12.380204200744629,
+        "026_variable_slalom_02.csv": 15.51821517944336,
+        "087_brake_release_08.csv": 0.4686519503593445,
+        "077_brake_release_07.csv": 7.136072158813477,
+        "008_corner_lift_00.csv": 15.12781047821045,
+        "078_corner_lift_07.csv": 5.532590389251709,
+        "099_power_steps_09.csv": 5.050887107849121,
+        "059_power_steps_05.csv": 18.089542388916016,
+        "060_complex_bends_05.csv": 16.256593704223633,
+        "080_complex_bends_07.csv": 15.521791458129883
+      },
+      "validation_score": 11.51761827468872
+    },
+    "alternate_bmw_start": {
+      "ade_m": 5.379785060882568,
+      "fde_m": 9.141880989074707,
+      "fde_p95_m": 17.9095458984375,
+      "worst_fde_m": 19.523984909057617,
+      "fde_by_horizon_m": [
+        4.64564323425293,
+        6.735925197601318,
+        9.141880989074707
+      ],
+      "checkpoint": "learning/report_runs/bus_alternate_bmw_start/best.npz",
+      "epoch": 35,
+      "endpoint_by_run_m": {
+        "091_long_sweep_09.csv": 7.507025241851807,
+        "071_long_sweep_07.csv": 4.854388236999512,
+        "082_multi_stop_08.csv": 11.425402641296387,
+        "042_multi_stop_04.csv": 12.884628295898438,
+        "023_linked_hairpins_02.csv": 8.153742790222168,
+        "043_linked_hairpins_04.csv": 13.736574172973633,
+        "054_double_avoid_05.csv": 10.343536376953125,
+        "004_double_avoid_00.csv": 17.82457733154297,
+        "015_coast_recovery_01.csv": 10.793746948242188,
+        "045_coast_recovery_04.csv": 7.587799549102783,
+        "046_variable_slalom_04.csv": 7.24806022644043,
+        "026_variable_slalom_02.csv": 5.372572422027588,
+        "087_brake_release_08.csv": 3.263988733291626,
+        "077_brake_release_07.csv": 8.523443222045898,
+        "008_corner_lift_00.csv": 19.523984909057617,
+        "078_corner_lift_07.csv": 7.532796859741211,
+        "099_power_steps_09.csv": 9.895524024963379,
+        "059_power_steps_05.csv": 2.4383187294006348,
+        "060_complex_bends_05.csv": 4.741085529327393,
+        "080_complex_bends_07.csv": 9.186423301696777
+      },
+      "validation_score": 10.720366859436036
+    }
+  },
+  "paired_vs_previous_transfer": {
+    "original_loss": {
+      "mean_change_m": -2.0557825565338135,
+      "improved_drives": 11,
+      "ci95_m": [
+        -5.965904378890992,
+        1.5835053056478492
+      ]
+    },
+    "window_loss": {
+      "mean_change_m": -0.897011935710907,
+      "improved_drives": 11,
+      "ci95_m": [
+        -4.48700121641159,
+        2.3003746509552
+      ]
+    },
+    "alternate_bmw_start": {
+      "mean_change_m": -3.2942512035369873,
+      "improved_drives": 14,
+      "ci95_m": [
+        -7.012017798423767,
+        -0.19491562768816983
+      ]
+    }
+  },
+  "replay_file": "023_linked_hairpins_02.csv"
+}

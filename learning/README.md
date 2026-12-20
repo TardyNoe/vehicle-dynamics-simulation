@@ -41,6 +41,10 @@ error, 2.766 m 95th-percentile endpoint error and 9.572 m worst endpoint error o
 acceleration/coasting case. These results do not establish longer-horizon or
 new-vehicle generalization.
 
+## Report experiments
+
+The checkpoints, scripts and results behind every table of the project report are in [`report_runs/`](report_runs/README.md): the final LSTM and transformer trained on all four BMW groups, the ablations, the loss ablation and the LSTM transfer to the UAZ bus.
+
 ## Included trained models
 
 The selected 64-unit state-feedback LSTM (19,781 parameters) is in
