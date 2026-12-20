@@ -141,14 +141,6 @@ its own predictions. On 176 held-out ten-second runs, average path error is
 0.99 m and mean endpoint drift is 1.98 m. Some cumulative errors remain large.
 See [training, inference and reproduction instructions](learning/README.md).
 
-## Drive the LSTM in your browser
-
-**[Drive the LSTM in your browser →](https://tardynoe.github.io/vehicle-dynamics-simulation/)**
-
-Use the arrow keys or touch controls to drive, or select a replay to compare the LSTM prediction with a recorded PyChrono run.
-
-[![Open the live simulator showing the LSTM and PyChrono cars on a hairpin turn](docs/live-demo.jpg)](https://tardynoe.github.io/vehicle-dynamics-simulation/)
-
 ## BMW E90 comparisons with heading and distance loss
 
 These three held-out 40-second drives compare the retrained LSTM with PyChrono. The steering wheel and pedal gauges show the recorded commands shared by both cars. Each clip plays at 2× speed.
